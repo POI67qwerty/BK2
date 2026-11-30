@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>商業簿記① 仕訳の基礎力 | 簿記2級 合格まとめノート</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<div class="topbar">
+<h1>簿記2級 合格まとめノート</h1>
+<p>商業簿記・工業簿記の論点を「仕訳・公式・ひっかけポイント」で整理した学習サイト(日商簿記2級 / 2026年11月時点の区分表に準拠)</p>
+</div>
+<nav class="tabs" data-root="../" data-current="pages/sho-boki-1.html"></nav>
+<main>
+<nav class="crumb"><a href="../index.html">ホーム</a> › 商業簿記① 仕訳の基礎力</nav>
+<h2><span class="chip c">商業簿記①</span> 仕訳の基礎力(第1問=20点の生命線)</h2>
+<p class="lead">第1問(仕訳5題)・第4問(1)(工業簿記仕訳)と合わせて<b>32点</b>が仕訳問題。ここを固めるだけで合格率が激変します。</p>
+<div class="chips">
+<a href="#c1-shohin">商品売買</a><a href="#c1-syueki">収益認識</a><a href="#c1-tegata">手形・電子記録債権</a><a href="#c1-kaido">貸倒・引当金(債権)</a><a href="#c1-hosho">債務の保証</a><a href="#c1-quiz2">この章の要点クイズ</a>
+</div>
+
+<div class="card acc" id="c1-shohin">
+<div class="cardhead"><h3>商品売買(三分法・売上原価対立法)</h3><span class="freq s3">頻出★★★</span></div>
+<p>期中は「三分法(仕入・売上・売上原価)」か「売上原価対立法(販売のつど売上原価勘定へ)」のどちらか。<b>問題文の指示を必ず確認</b>。</p>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">仕入</td><td class="amt">¥500,000</td><td class="credt">買掛金</td><td class="amt">¥500,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 商品仕入(三分法・諸掛は付随費用も仕入に加算)</td></tr>
+<tr><td class="dept">売掛金</td><td class="amt">¥400,000</td><td class="credt">売上</td><td class="amt">¥400,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 商品売上(三分法)</td></tr>
+<tr><td class="dept">売掛金</td><td class="amt">¥400,000</td><td class="credt">売上</td><td class="amt">¥400,000</td></tr>
+<tr><td class="dept">売上原価</td><td class="amt">¥300,000</td><td class="credt">繰越商品</td><td class="amt">¥300,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 商品売上(売上原価対立法:売上と同時に原価も記録)</td></tr>
+</table>
+<p><b>決算整理仕訳(三分法)</b></p>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">売上原価</td><td class="amt">¥2,000,000</td><td class="credt">仕入</td><td class="amt">¥2,000,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 当期商品仕入高の売上原価への振替</td></tr>
+<tr><td class="dept">仕入</td><td class="amt">¥180,000</td><td class="credt">繰越商品</td><td class="amt">¥180,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 期末商品棚卸高の繰越</td></tr>
+</table>
+<div class="formula"><b>売上原価</b> = 期首商品棚卸高 + 当期商品仕入高 − 期末商品棚卸高</div>
+<h4>棚卸減耗・商品評価損(決算整理)</h4>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">棚卸減耗損</td><td class="amt">¥20,000</td><td class="credt">繰越商品</td><td class="amt">¥20,000</td></tr>
+<tr><td class="dept">商品評価損</td><td class="amt">¥30,000</td><td class="credt">繰越商品</td><td class="amt">¥30,000</td></tr>
+</table>
+<div class="warn">⚠️ <b>表示の区分が試験のカギ</b>:商品評価損は<b>必ず売上原価に含めて表示</b>(精算表では「借方 仕入 / 貸方 商品評価損」で売上原価の内訳に組み込む)。棚卸減耗損は<b>売上原価に含める方法</b>か<b>販売費および一般管理費</b>のどちらか(問題の指示に従う)。組み込む場合は同様に「借方 仕入 / 貸方 棚卸減耗損」と振り替える。</div>
+<h4>割戻・割引(変動対価)</h4>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">買掛金</td><td class="amt">¥30,000</td><td class="credt">仕入割戻</td><td class="amt">¥30,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 仕入割戻の請求(仕入割引は支払期日に:借方 買掛金 / 貸方 仕入割引)</td></tr>
+</table>
+<div class="tip">💡 売上側の割戻・割引は<b>変動対価</b>として「売上の控減+返金負債(後述の収益認識)」で処理します。仕入割戻・仕入割引は<b>売上原価から控除して表示</b>します。</div>
+
+<div class="example">
+<div class="ex-head"><span class="ex-tag">例題</span><b>売上原価の計算と決算整理仕訳</b></div>
+<div class="ex-body">
+<p class="ex-q">期首商品棚卸高90,000円、当期商品仕入高530,000円。期末商品棚卸高は110,000円だが、このうち正味売却価額が帳簿価額より10,000円低い商品がある。三分法を採用し、商品評価損は売上原価に含める方法で処理する。</p>
+<details class="ansbox"><summary>解答・解説を見る</summary>
+<div class="ansbox-body">
+<ol class="ex-step">
+<li>当期商品仕入高を売上原価へ振り替える:「借方 売上原価530,000/貸方 仕入530,000」</li>
+<li>期末商品棚卸高を繰り越す:「借方 仕入110,000/貸方 繰越商品110,000」</li>
+<li>商品評価損を計上する:「借方 商品評価損10,000/貸方 繰越商品10,000」</li>
+<li>損益計算書の売上原価の区分に、期首繰越商品90,000円を移記して内訳を組み立てる</li>
+</ol>
+<div class="formula">売上原価 = 期首商品棚卸高90,000 + 当期商品仕入高530,000 − 期末商品棚卸高110,000 − 商品評価損10,000</div>
+<p class="ex-ans">売上原価 500,000円</p>
+<p class="ex-why">商品評価損を「売上原価に含める方法」では、評価損を<b>売上原価の内訳科目</b>として計算に組み込む。精算表では「借方 仕入10,000/貸方 商品評価損10,000」と仕入に振り替えて内訳化する点もセットで覚えておく。</p>
+</div>
+</details>
+</div>
+</div>
+</div>
+
+<div class="card acc" id="c1-syueki">
+<div class="cardhead"><h3>収益認識(契約資産・契約負債・返金負債)</h3><span class="freq s2">頻出★★</span></div>
+<p>「請求権が先か、義務が先か」で仕訳が決まる。3級の前受金・未収金が新科目に変わったイメージ。</p>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">売掛金</td><td class="amt">¥300,000</td><td class="credt">売上</td><td class="amt">¥300,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 出荷・検収など履行義務を充足したが請求権未発生 → 資産側は「契約資産」に計上(売掛金の代わり)</td></tr>
+<tr><td class="dept">現金</td><td class="amt">¥500,000</td><td class="credt">契約負債</td><td class="amt">¥500,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 先に代金を受領(前受金の代わり)→ 役務提供時に「借方 契約負債 / 貸方 売上」</td></tr>
+<tr><td class="dept">売上</td><td class="amt">¥80,000</td><td class="credt">返金負債</td><td class="amt">¥80,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 返品・割戻の見積計上。後日実際に返品されたら「借方 返金負債 / 貸方 売掛金」、返品商品は「借方 商品 / 貸方 売上原価」</td></tr>
+</table>
+<div class="tip">💡 「契約資産=収益は認識済み・まだ請求できない」「契約負債=代金受領済み・まだ提供していない」。返金負債は<b>収益の控減額の見積負債</b>。</div>
+</div>
+
+<div class="card acc" id="c1-tegata">
+<div class="cardhead"><h3>手形(受取・支払・裏書・割引・不渡・更改)と電子記録債権</h3><span class="freq s3">頻出★★★</span></div>
+<p><b>裏書譲渡・割引は「対照勘定」を使う</b>のが2級の定番。受け取った時点で手持ちから消える仕組みを正確に。</p>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">受取手形</td><td class="amt">¥600,000</td><td class="credt">売掛金</td><td class="amt">¥600,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 売掛金の代わりに手形を受取。為替手形の引受人(支払人)は振出・引受時に記帳せず、満期日に「借方 買掛金 / 貸方 当座預金」</td></tr>
+<tr><td class="dept">買掛金</td><td class="amt">¥500,000</td><td class="credt">受取手形裏書</td><td class="amt">¥500,000</td></tr>
+<tr><td class="dept">受取手形裏書</td><td class="amt">¥500,000</td><td class="credt">受取手形</td><td class="amt">¥500,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 手形の裏書譲渡(対照勘定方式)。縦形式では「借方 買掛金・受取手形裏書 / 貸方 受取手形裏書・受取手形」</td></tr>
+<tr><td class="dept">当座預金</td><td class="amt">¥972,000</td><td class="credt">割引手形</td><td class="amt">¥1,000,000</td></tr>
+<tr><td class="dept">割引料</td><td class="amt">¥28,000</td><td class="credt"></td><td class="amt"></td></tr>
+<tr><td class="dept">割引手形</td><td class="amt">¥1,000,000</td><td class="credt">受取手形</td><td class="amt">¥1,000,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 手形の割引(対照勘定方式)。満期日に支払人から取立て済みになったら「借方 割引手形 / 貸方 受取手形」で両建てを解消</td></tr>
+<tr><td class="dept">不渡手形</td><td class="amt">¥1,015,000</td><td class="credt">受取手形</td><td class="amt">¥1,000,000</td></tr>
+<tr><td></td><td></td><td class="credt">当座預金</td><td class="amt">¥15,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 不渡手形(額面+拒絶証書作成費)。その後回収できれば「借方 当座預金 / 貸方 不渡手形」、回収不能なら貸倒れ処理</td></tr>
+</table>
+<div class="formula"><b>割引料</b> = 額面 × 割引率 × 割引日数 ÷ 365　/　<b>手取額</b> = 額面 − 割引料</div>
+<div class="tip">💡 縦形式(借方・貸方を1行ずつ書く形式)でも<b>対照勘定の両建てを同じ行に書く</b>だけなので、「買掛金→受取手形裏書→受取手形」の流れを壊さないこと。支払側の対照勘定は「支払手形裏書」(当社が裏書きした自分の手形が不渡りになった場合の偶発債務)。手形の更改は「旧手形を支払手形から下ろし新手形を計上」(利息付きなら借方に支払利息を追加)。補助簿は受取手形記入帳・支払手形記入帳。</div>
+<h4>電子記録債権・電子記録債務</h4>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">電子記録債権</td><td class="amt">¥800,000</td><td class="credt">売上</td><td class="amt">¥800,000</td></tr>
+<tr><td class="dept">買掛金</td><td class="amt">¥600,000</td><td class="credt">電子記録債務</td><td class="amt">¥600,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 上段:代金の受取を電子記録債権で受けた場合。下段:支払を電子記録債務で行った場合。決済は「借方 当座預金 / 貸方 電子記録債権」「借方 電子記録債務 / 貸方 当座預金」</td></tr>
+</table>
+<div class="warn">⚠️ 電子記録債権も手形と同じく<b>裏書・割引が可能</b>(受取手形と同じ対照勘定方式)。2027年の改定で手形関連が出題されなくなる方向のため、電子記録債権の重要度は上がる見込みです。</div>
+
+<div class="example">
+<div class="ex-head"><span class="ex-tag">例題</span><b>手形の割引(割引料の計算)</b></div>
+<div class="ex-body">
+<p class="ex-q">額面730,000円の受取手形を、満期日まであと30日の段階で割り引いた。割引率は年5%とし、日割計算は365日で行う。</p>
+<details class="ansbox"><summary>解答・解説を見る</summary>
+<div class="ansbox-body">
+<ol class="ex-step">
+<li>割引料を計算する:額面 × 割引率 × 割引日数 ÷ 365</li>
+<li>手取額を計算する:額面 − 割引料</li>
+<li>割引時の仕訳(対照勘定方式)を書く</li>
+<li>満期日に銀行が取立てたら、両建てを解消する</li>
+</ol>
+<div class="formula">割引料 = 730,000 × 0.05 × 30 ÷ 365 = 3,000円　/　手取額 = 730,000 − 3,000 = 727,000円</div>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">当座預金</td><td class="amt">¥727,000</td><td class="credt">割引手形</td><td class="amt">¥730,000</td></tr>
+<tr><td class="dept">割引料</td><td class="amt">¥3,000</td><td class="credt"></td><td class="amt"></td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 割引時。手取額は「額面−割引料」ではなく<b>当座預金が727,000円</b>になる点に注意</td></tr>
+<tr><td class="dept">割引手形</td><td class="amt">¥730,000</td><td class="credt">受取手形</td><td class="amt">¥730,000</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 満期日に取立て済みになったら、対照勘定を解消</td></tr>
+</table>
+<p class="ex-ans">割引料3,000円・手取額727,000円</p>
+<p class="ex-why">「割引手形」は偶発債務を示す対照勘定。割引した時点では受取手形を落とさず、満期日に支払人から取立てられて初めて消す。<b>貸倒引当金の計算対象からも外れる</b>。</p>
+</div>
+</details>
+</div>
+</div>
+</div>
+
+<div class="card acc" id="c1-kaido">
+<div class="cardhead"><h3>貸倒れ・貸倒引当金(個別評価・一括評価)</h3><span class="freq s3">頻出★★★</span></div>
+<p>決算整理として<b>差額補充法</b>で調整。売上債権と営業外債権で<b>PLの表示区分が違う</b>点まで押さえる。</p>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">貸倒損失</td><td class="amt">¥150,000</td><td class="credt">売掛金</td><td class="amt">¥150,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 期中の貸倒れ(貸倒引当金があれば「借方 貸倒引当金 / 貸方 売掛金」で消す)</td></tr>
+<tr><td class="dept">貸倒引当金繰入</td><td class="amt">¥180,000</td><td class="credt">貸倒引当金</td><td class="amt">¥180,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 決算整理:差額補充法で必要額を設定(必要額=期末売上債権×貸倒実績率 等)</td></tr>
+<tr><td class="dept">貸倒引当金</td><td class="amt">¥50,000</td><td class="credt">貸倒引当金戻入</td><td class="amt">¥50,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 必要額が前期繰越残高より小さい場合の戻入(縦形式)</td></tr>
+</table>
+<div class="formula"><b>当期繰入額</b> = 期末必要額 − 貸倒引当金前期繰越残高(マイナスなら戻入)</div>
+<div class="warn">⚠️ ①<b>表示区分</b>:売上債権(売掛金・受取手形等)に係る繰入額→<b>販売費および一般管理費</b>、営業外債権(貸付金・長期貸付金等)→<b>営業外費用</b>。②貸倒引当金の設定は<b>個別評価</b>(特定債権の回収不能見込額)と<b>一括評価</b>(残り×実績率)の2段階で計算する問題が増えている。③必要額計算の対象から「割引手形・裏書手形(対照勘定)」は外れる。</div>
+
+<div class="example">
+<div class="ex-head"><span class="ex-tag">例題</span><b>個別評価+一括評価の2段階計算</b></div>
+<div class="ex-body">
+<p class="ex-q">期末の売掛金1,200,000円のうち40,000円は回収不能と見込まれる(個別評価)。残りの債権に対しては貸倒実績率3%で一括評価を行う。前期繰越の貸倒引当金残高は50,000円。決算整理仕訳を示しなさい。</p>
+<details class="ansbox"><summary>解答・解説を見る</summary>
+<div class="ansbox-body">
+<ol class="ex-step">
+<li>個別評価分を算定する:回収不能見込の特定債権 = 40,000円</li>
+<li>一括評価分を算定する:個別評価を除いた残りに実績率を掛ける</li>
+<li>期末必要額の合計を求める:個別評価 + 一括評価</li>
+<li>前期繰越残高との差額を繰入(または戻入)する</li>
+</ol>
+<div class="formula">一括評価分 =(1,200,000 − 40,000)× 3% = 34,800円　/　期末必要額 = 40,000 + 34,800 = 74,800円<br>当期繰入額 = 74,800 − 50,000(前期繰越)= 24,800円</div>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">貸倒引当金繰入</td><td class="amt">¥24,800</td><td class="credt">貸倒引当金</td><td class="amt">¥24,800</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 決算整理(売上債権に係るものなので、繰入額は販売費および一般管理費に表示)</td></tr>
+</table>
+<p class="ex-ans">貸倒引当金繰入24,800円(販管費に表示)</p>
+<p class="ex-why">個別評価した債権は一括評価の<b>対象から除外</b>してから実績率を掛けるのがポイント(二重計上を防ぐ)。必要額が前期繰越より小さい場合は、逆に「借方 貸倒引当金/貸方 貸倒引当金戻入」となる。</p>
+</div>
+</details>
+</div>
+</div>
+</div>
+
+<div class="card acc" id="c1-hosho">
+<div class="cardhead"><h3>債務の保証・クレジット売掛金</h3><span class="freq s1">頻出★</span></div>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">債務保証義務見返</td><td class="amt">¥2,000,000</td><td class="credt">債務保証義務</td><td class="amt">¥2,000,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 保証引受時(対照勘定。備忘録に記載するだけの場合もある)</td></tr>
+<tr><td class="dept">不渡手形</td><td class="amt">¥2,000,000</td><td class="credt">当座預金</td><td class="amt">¥2,000,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 保証債務の履行(代位弁済)→ 被保証人への求償権。対照勘定を逆仕訳で消す。回収時「借方 当座預金 / 貸方 不渡手形」</td></tr>
+<tr><td class="dept">クレジット売掛金</td><td class="amt">¥330,000</td><td class="credt">売上</td><td class="amt">¥330,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ クレジット売上。入金時「借方 当座預金・クレジット手数料 / 貸方 クレジット売掛金」</td></tr>
+</table>
+<div class="tip">💡 債務の保証を<b>引き受けた時点では財務状態は変わらない</b>(対照勘定または備忘録)。履行して現金を払った時点で初めて資産・負債が動きます。</div>
+</div>
+<div class="card acc" id="c1-yuka">
+<div class="cardhead"><h3>有価証券(売買目的・その他有価証券・満期保有目的債券)</h3><span class="freq s3">頻出★★★</span></div>
+<p>保有目的で処理が変わる。<b>売買目的=時価法(PL)</b>、<b>その他有価証券=時価法(純資産+税効果)</b>、<b>満期保有目的債券=償却原価法</b>。</p>
+<h4>① 売買目的有価証券(時価法・分記法)</h4>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">有価証券</td><td class="amt">¥1,010,000</td><td class="credt">当座預金</td><td class="amt">¥1,010,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 取得(取得価額=購入代金+諸掛)。同一銘柄を複数回取得したら<b>移動平均法</b></td></tr>
+<tr><td class="dept">当座預金</td><td class="amt">¥1,180,000</td><td class="credt">有価証券</td><td class="amt">¥1,010,000</td></tr>
+<tr><td></td><td></td><td class="credt">有価証券売却益</td><td class="amt">¥170,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 売却(売却代金から諸掛を控除、帳簿価額との差が売却損益)</td></tr>
+<tr><td class="dept">有価証券</td><td class="amt">¥90,000</td><td class="credt">有価証券評価差額</td><td class="amt">¥90,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 決算整理:時価への評価替(評価差額は<b>損益計算書</b>に表示。時価が下落したら逆仕訳)</td></tr>
+</table>
+<h4>② その他有価証券(時価法・部分純資産直接法+税効果)</h4>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">その他有価証券</td><td class="amt">¥200,000</td><td class="credt">その他有価証券評価差額金</td><td class="amt">¥200,000</td></tr>
+<tr><td class="dept">その他有価証券評価差額金</td><td class="amt">¥60,000</td><td class="credt">繰延税金負債</td><td class="amt">¥60,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 決算整理:時価評価+税効果(法定実効税率30%)。<b>評価差額金は評価差額−繰延税金負債</b>を純資産に計上</td></tr>
+<tr><td class="dept">その他有価証券評価損</td><td class="amt">¥150,000</td><td class="credt">その他有価証券</td><td class="amt">¥150,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 時価が著しく下落した場合(BS価額を時価に引き下げ、評価損は営業外費用)</td></tr>
+<tr><td class="dept">当座預金</td><td class="amt">¥1,300,000</td><td class="credt">その他有価証券</td><td class="amt">¥1,200,000</td></tr>
+<tr><td></td><td></td><td class="credt">その他有価証券売却益</td><td class="amt">¥100,000</td></tr>
+<tr><td class="dept">その他有価証券評価差額金</td><td class="amt">¥200,000</td><td class="credt">その他有価証券売却益</td><td class="amt">¥200,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 売却時:売却損益の計上+評価差額金の消去(合計して売却価額−取得原価の損益になる)</td></tr>
+</table>
+<h4>③ 満期保有目的債券(償却原価法・定額法)と端数利息</h4>
+<div class="formula"><b>償還差益年額(アコー)</b> =(額面 − 取得価額)÷ 残存年数<br><b>受取利息</b> = 額面×表面利率 <b>+</b> 償還差益年額(アコー)/ <b>−</b> 償還差損年額(プレミアム)<br>(アコー=額面>取得価額、プレミアム=額面&lt;取得価額)</div>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">社債</td><td class="amt">¥980,000</td><td class="credt">当座預金</td><td class="amt">¥992,000</td></tr>
+<tr><td class="dept">前払利息</td><td class="amt">¥12,000</td><td class="credt"></td><td class="amt"></td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 途中取得(額面1,000,000円を額面100円あたり98円で取得・経過利息12,000円)。端数利息=前回利払日からの経過利息は前払利息で資産計上</td></tr>
+<tr><td class="dept">当座預金</td><td class="amt">¥20,000</td><td class="credt">前払利息</td><td class="amt">¥12,000</td></tr>
+<tr><td></td><td></td><td class="credt">受取利息</td><td class="amt">¥8,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 次の利払時(名目利息=額面×表面利率2%=20,000円):前払利息を消去して受取利息を計上</td></tr>
+<tr><td class="dept">当座預金</td><td class="amt">¥20,000</td><td class="credt">受取利息</td><td class="amt">¥30,000</td></tr>
+<tr><td class="dept">社債</td><td class="amt">¥10,000</td><td class="credt"></td><td class="amt"></td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 決算時の償却原価法(アコー・残存2年):償還差益年額20,000÷2=10,000円を社債に加算し、受取利息=名目20,000+10,000=30,000円。社債は取得価額から額面へ向かって増える</td></tr>
+<tr><td class="dept">当座預金</td><td class="amt">¥1,000,000</td><td class="credt">社債</td><td class="amt">¥1,000,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 満期償還(社債は額面に到達している。プレミアムの場合は社債が減っていく)</td></tr>
+</table>
+<div class="warn">⚠️ その他有価証券の評価差額は「時価−取得原価」から<b>税効果(繰延税金負債)を控除</b>した額を純資産計上。売却時には評価差額金を消去して<b>取得原価基準の売却損益</b>に組み戻す。時価が著しく下落した有価証券の評価損は営業外費用に表示(簿記検定の処理)。</div>
+
+<div class="example">
+<div class="ex-head"><span class="ex-tag">例題</span><b>その他有価証券の評価替+税効果</b></div>
+<div class="ex-body">
+<p class="ex-q">その他有価証券(取得原価1,000,000円)の期末時価は1,150,000円。法定実効税率30%で税効果会計を適用して評価替えする。</p>
+<details class="ansbox"><summary>解答・解説を見る</summary>
+<div class="ansbox-body">
+<ol class="ex-step">
+<li>評価差額を計算する:時価 − 取得原価</li>
+<li>評価差額に法定実効税率を掛けて繰延税金負債を算定</li>
+<li>評価差額 − 繰延税金負債 を純資産(その他有価証券評価差額金)に計上</li>
+</ol>
+<div class="formula">評価差額 = 1,150,000 − 1,000,000 = 150,000円<br>繰延税金負債 = 150,000 × 30% = 45,000円<br>純資産計上額 = 150,000 − 45,000 = 105,000円</div>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">その他有価証券</td><td class="amt">¥150,000</td><td class="credt">その他有価証券評価差額金</td><td class="amt">¥105,000</td></tr>
+<tr><td></td><td></td><td class="credt">繰延税金負債</td><td class="amt">¥45,000</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 決算整理。評価差額金は純資産、繰延税金負債は負債に計上</td></tr>
+</table>
+<p class="ex-ans">その他有価証券評価差額金105,000円(純資産)・繰延税金負債45,000円</p>
+<p class="ex-why">含み益は「売却するまで税務上の所得にならない」ため、将来加算一時差異として<b>繰延税金負債</b>を先に認識し、残りだけ純資産に乗せる。この税効果はPLの法人税等調整額には<b>載せない</b>(純資産側で完結)。</p>
+</div>
+</details>
+</div>
+</div>
+</div>
+
+<div class="card acc" id="c1-kotei">
+<div class="cardhead"><h3>固定資産と減価償却(取得・償却・除却・売却・割賦購入・圧縮記帳)</h3><span class="freq s3">頻出★★★</span></div>
+<h4>取得(付随費用・建設仮勘定)</h4>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">建物</td><td class="amt">¥52,000,000</td><td class="credt">当座預金</td><td class="amt">¥50,000,000</td></tr>
+<tr><td></td><td></td><td class="credt">未払金</td><td class="amt">¥2,000,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 取得価額=購入代金+付随費用(不動産登記費・仲介手数料・建付け費など)</td></tr>
+<tr><td class="dept">建設仮勘定</td><td class="amt">¥30,000,000</td><td class="credt">諸口</td><td class="amt"></td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 建設中の支出(材料・給料・借入利息など)。完成時「借方 建物 / 貸方 建設仮勘定」</td></tr>
+</table>
+<h4>減価償却(決算整理)</h4>
+<div class="formula"><b>定額法</b>:(取得原価 − 残存価額) ÷ 耐用年数<br><b>定率法</b>:期首(または期末)帳簿価額 × 償却率(残存価額ゼロの前提、償却率は問題で与えられる)<br><b>生産高比例法</b>:(取得原価 − 残存価額) × 当期利用量 ÷ 総利用可能量<br><b>月割償却</b>:年額 × 使用月数 ÷ 12(期中取得・除却)</div>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">減価償却費</td><td class="amt">¥2,000,000</td><td class="credt">減価償却累計額</td><td class="amt">¥2,000,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 間接法(3級)。2級では直接法「借方 減価償却費 / 貸方 建物」も出題される</td></tr>
+</table>
+<h4>除却・売却</h4>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">減価償却累計額</td><td class="amt">¥1,200,000</td><td class="credt">備品</td><td class="amt">¥2,000,000</td></tr>
+<tr><td class="dept">固定資産除却損</td><td class="amt">¥800,000</td><td class="credt"></td><td class="amt"></td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 除却(除却日までの月割償却を済ませてから)</td></tr>
+<tr><td class="dept">減価償却累計額</td><td class="amt">¥1,200,000</td><td class="credt">備品</td><td class="amt">¥2,000,000</td></tr>
+<tr><td class="dept">当座預金</td><td class="amt">¥1,300,000</td><td class="credt"></td><td class="amt"></td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 売却(売却価額1,300,000円 > 帳簿価額800,000円 → 貸方に固定資産売却益500,000円。売却損なら借方)</td></tr>
+</table>
+<h4>割賦購入(利息区分・定額法)</h4>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">機械装置</td><td class="amt">¥2,400,000</td><td class="credt">未払金</td><td class="amt">¥3,000,000</td></tr>
+<tr><td class="dept">割賦未実現利息</td><td class="amt">¥600,000</td><td class="credt"></td><td class="amt"></td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 取得時(未払金=割賦販売価額総額、利息総額は割賦未実現利息で対照計上)</td></tr>
+<tr><td class="dept">未払金</td><td class="amt">¥600,000</td><td class="credt">当座預金</td><td class="amt">¥600,000</td></tr>
+<tr><td class="dept">支払利息</td><td class="amt">¥120,000</td><td class="credt">割賦未実現利息</td><td class="amt">¥120,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 支払時(利息総額600,000円を5回の支払で均等に「支払利息」として計上)</td></tr>
+</table>
+<h4>圧縮記帳(国庫補助金・工事負担金/直接控除方式)</h4>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">現金</td><td class="amt">¥10,000,000</td><td class="credt">国庫補助金</td><td class="amt">¥10,000,000</td></tr>
+<tr><td class="dept">建物</td><td class="amt">¥50,000,000</td><td class="credt">現金</td><td class="amt">¥50,000,000</td></tr>
+<tr><td class="dept">圧縮損</td><td class="amt">¥10,000,000</td><td class="credt">国庫補助金</td><td class="amt">¥10,000,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 資産計上と同時に圧縮記帳。BSでは建物から圧縮記帳額を控除した残高で表示</td></tr>
+</table>
+<h4>無形固定資産・繰延資産</h4>
+<ul>
+<li><b>のれん</b>:取得「借方 のれん / 貸方 当座預金」、償却「借方 のれん償却費 / 貸方 のれん」(20年以内・均等償却)</li>
+<li><b>ソフトウェア</b>:自社利用。内部生成は開発中「借方 ソフトウェア仮勘定 / 貸方 材料・賃金」→完成時ソフトウェアへ(開発中止は研究開発費)。償却は5年以内・均等</li>
+<li><b>繰延資産</b>:創立費・開業費・新株発行費・社債発行費・開発費など。償却「借方 繰延資産償却費 / 貸方 各繰延資産」(新株発行費・社債発行費は3年以内、その他は5年以内・均等償却)</li>
+</ul>
+<div class="warn">⚠️ 定率法は<b>残存価額ゼロ</b>が前提(償却率は表で与えられる)。期中取得なら「年額×使用月数÷12」の<b>月割</b>。生産高比例法は「残存価額」を差し引いてから利用量で按分。除却・売却の前に<b>償却漏れがないか</b>を必ずチェック。</div>
+</div>
+
+<div class="card acc" id="c1-hikkin">
+<div class="cardhead"><h3>引当金(商品保証・修繕・賞与・退職給付)</h3><span class="freq s3">頻出★★★</span></div>
+<p>決算時に「見積負債」を計上する仕訳。繰入額の<b>PL表示区分</b>がひっかけポイント。</p>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">商品保証引当金繰入</td><td class="amt">¥300,000</td><td class="credt">商品保証引当金</td><td class="amt">¥300,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 修理実施時は「借方 商品保証引当金 / 貸方 現金」(引当金から支払う)</td></tr>
+<tr><td class="dept">修繕引当金繰入</td><td class="amt">¥500,000</td><td class="credt">修繕引当金</td><td class="amt">¥500,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 当期必要額=修繕費見積額−前期繰越残高。実施時「借方 修繕引当金 / 貸方 現金」、必要額を超えた残は戻入</td></tr>
+<tr><td class="dept">賞与引当金繰入</td><td class="amt">¥800,000</td><td class="credt">賞与引当金</td><td class="amt">¥800,000</td></tr>
+<tr><td class="dept">退職給付引当金繰入</td><td class="amt">¥600,000</td><td class="credt">退職給付引当金</td><td class="amt">¥600,000</td></tr>
+</table>
+<div class="warn">⚠️ <b>表示区分</b>:商品保証引当金繰入・賞与引当金繰入 → <b>販売費および一般管理費</b>。修繕引当金繰入 → <b>営業外費用</b>(簿記検定の処理)。退職給付引当金繰入は設問の指示に従う。また賞与引当金・修繕引当金の繰入額は税法上<b>損金不算入</b>のため、税効果会計で繰延税金資産が生じる(→商業簿記②)。</div>
+</div>
+
+<div class="card acc" id="c1-zei">
+<div class="cardhead"><h3>税金(法人税・住民税・事業税・消費税)</h3><span class="freq s3">頻出★★★</span></div>
+<h4>法人税等(法人税+住民税)と事業税</h4>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">法人税等</td><td class="amt">¥1,000,000</td><td class="credt">未払法人税等</td><td class="amt">¥1,000,000</td></tr>
+<tr><td class="dept">事業税</td><td class="amt">¥400,000</td><td class="credt">事業税引当金</td><td class="amt">¥400,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 決算時の計上。納付時は「借方 未払法人税等(事業税引当金) / 貸方 現金」</td></tr>
+</table>
+<div class="formula">税引前当期純利益 − <b>法人税等</b> − <b>事業税</b> = 当期純利益<br>(法人税等は法人税+住民税+税効果の調整額。事業税は<b>事業税引当金</b>を負債計上)</div>
+<h4>消費税(税抜方式)</h4>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">売掛金</td><td class="amt">¥110,000</td><td class="credt">売上</td><td class="amt">¥100,000</td></tr>
+<tr><td></td><td></td><td class="credt">仮受消費税</td><td class="amt">¥10,000</td></tr>
+<tr><td class="dept">仕入</td><td class="amt">¥60,000</td><td class="credt">買掛金</td><td class="amt">¥66,000</td></tr>
+<tr><td class="dept">仮払消費税</td><td class="amt">¥6,000</td><td class="credt"></td><td class="amt"></td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 課税売上・課税仕入。家賃・受取利息などの<b>非課税売上は税を含めない</b></td></tr>
+<tr><td class="dept">仮受消費税</td><td class="amt">¥10,000</td><td class="credt">仮払消費税</td><td class="amt">¥10,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 決算時:仮受・仮払を相殺(少額側を消去)。納付時「借方 仮受消費税 / 貸方 現金」。期末の仮払消費税残高は売上原価または販売費および一般管理費へ</td></tr>
+</table>
+</div>
+<div class="card acc" id="c1-kabu">
+<div class="cardhead"><h3>株式会社の会計(設立・増資・自己株式・剰余金の配当・合併)</h3><span class="freq s3">頻出★★★</span></div>
+<h4>設立(募集設立)・増資</h4>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">現金</td><td class="amt">¥5,000,000</td><td class="credt">株式申込証拠金</td><td class="amt">¥5,000,000</td></tr>
+<tr><td class="dept">株式申込証拠金</td><td class="amt">¥5,000,000</td><td class="credt">資本金</td><td class="amt">¥5,000,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 払込→設立登記完了時の振替。増資は「借方 現金 / 貸方 資本金」(発行価額の1/2以上を資本金とする指示なら残りを資本準備金へ)</td></tr>
+<tr><td class="dept">創立費</td><td class="amt">¥300,000</td><td class="credt">現金</td><td class="amt">¥300,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 設立費用(募集設立=創立費、発起設立=創業費)+新株発行費。いずれも繰延資産</td></tr>
+</table>
+<h4>自己株式(取得・処分・消却)</h4>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">自己株式</td><td class="amt">¥500,000</td><td class="credt">当座預金</td><td class="amt">¥500,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 自己株式の取得(BSでは資本の<b>控除項目</b>としてマイナス表示)</td></tr>
+<tr><td class="dept">当座預金</td><td class="amt">¥700,000</td><td class="credt">自己株式</td><td class="amt">¥500,000</td></tr>
+<tr><td></td><td></td><td class="credt">その他資本剰余金</td><td class="amt">¥200,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 処分(処分益はその他資本剰余金へ。処分損はその他資本剰余金から控除、不足なら繰越利益剰余金)</td></tr>
+<tr><td class="dept">資本金</td><td class="amt">¥800,000</td><td class="credt">自己株式</td><td class="amt">¥500,000</td></tr>
+<tr><td></td><td></td><td class="credt">その他資本剰余金</td><td class="amt">¥300,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 自己株式の消却と資本金の減少(資本金減少額>自己株式帳簿価額→差額はその他資本剰余金。逆の場合は借方に繰越利益剰余金)</td></tr>
+</table>
+<h4>剰余金の配当(利益準備金積立を含む)</h4>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">繰越利益剰余金</td><td class="amt">¥110,000</td><td class="credt">未払配当金</td><td class="amt">¥100,000</td></tr>
+<tr><td></td><td></td><td class="credt">利益準備金</td><td class="amt">¥10,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 配当決定(利益準備金積立額=配当額の1/10、資本金の1/4に達するまで)。支払時「借方 未払配当金 / 貸方 現金」。財源が資本準備金なら借方は資本準備金(積立額も資本準備金)</td></tr>
+</table>
+<h4>会社の合併※(存続会社側)</h4>
+<div class="formula"><b>のれん</b> = 交付株式発行価額 − 被合併会社の純資産の時価評価額</div>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">売掛金</td><td class="amt">¥200,000</td><td class="credt">買掛金</td><td class="amt">¥150,000</td></tr>
+<tr><td class="dept">商品</td><td class="amt">¥100,000</td><td class="credt">資本金</td><td class="amt">¥1,100,000</td></tr>
+<tr><td class="dept">建物</td><td class="amt">¥900,000</td><td class="credt"></td><td class="amt"></td></tr>
+<tr><td class="dept">のれん</td><td class="amt">¥50,000</td><td class="credt"></td><td class="amt"></td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 吸収合併:被合併会社の純資産(時価1,050,000円)を取得し、対価(交付株式発行価額1,100,000円)との差額50,000円をのれんに計上</td></tr>
+</table>
+<div class="tip">💡 合併は「受け取る純資産(時価)」と「払い出す資本金(交付株式発行価額)」の差で、のれん(借方)または負ののれん=その他資本剰余金(貸方)が生じる。問題の指示(帳簿価額引継ぎ等)に従う。</div>
+</div>
+
+<div class="card acc" id="c1-lease">
+<div class="cardhead"><h3>リース取引(借手側・権限移転基準)</h3><span class="freq s2">頻出★★</span></div>
+<p>借手は「実質買ったもの」として資産・負債を計上。<b>利子込み法(総額)か利子抜き法(現価)か</b>が最初の分かれ目。</p>
+<table class="tbl">
+<tr><th></th><th>利子込み法</th><th>利子抜き法(定額法)</th></tr>
+<tr><td><b>計上額</b></td><td>リース料総額(毎期のリース料×回数)</td><td>見積現金購入価額(総額−利息総額)</td></tr>
+<tr><td><b>支払時</b></td><td>借方 リース債務(支払額全額)/貸方 現金<br>※利息は区別しない</td><td>借方 リース債務(元本分)・支払利息(利息分)/貸方 現金<br>※利息総額を定額で毎期配分</td></tr>
+<tr><td><b>償却の基礎</b></td><td>リース料総額</td><td>見積現金購入価額</td></tr>
+</table>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">リース資産</td><td class="amt">¥540,000</td><td class="credt">リース債務</td><td class="amt">¥540,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 開始時(利子抜き法:リース料総額600,000円−利息総額60,000円=見積現金購入価額540,000円)</td></tr>
+<tr><td class="dept">リース債務</td><td class="amt">¥108,000</td><td class="credt">現金</td><td class="amt">¥120,000</td></tr>
+<tr><td class="dept">支払利息</td><td class="amt">¥12,000</td><td class="credt"></td><td class="amt"></td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 年間リース料120,000円×5年=総額600,000円・利息総額60,000円→毎期の利息=60,000÷5=12,000円(定額配分)</td></tr>
+<tr><td class="dept">リース資産減価償却費</td><td class="amt">¥108,000</td><td class="credt">リース資産</td><td class="amt">¥108,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 償却(540,000÷5年=108,000円。残存価額ゼロ・定額法、耐用年数はリース期間)</td></tr>
+</table>
+<div class="warn">⚠️ 利子抜き法で<b>リース料支払日と決算日がずれる場合</b>は決算日に「借方 支払利息 / 貸方 未払利息」を計上(翌期首に振替)。利子込み法では利息を区別しないため未払利息の計上は不要。オペレーティング・リースや貸手側の処理は1級。</div>
+
+<div class="example">
+<div class="ex-head"><span class="ex-tag">例題</span><b>リース(利子抜き法)の一連の処理</b></div>
+<div class="ex-body">
+<p class="ex-q">リース期間5年、年間リース料120,000円(毎年決算時に後払い)、見積現金購入価額540,000円のファイナンス・リース取引。リース資産は利子抜き法で計上し、減価償却は残存価額ゼロ・耐用年数はリース期間の定額法。</p>
+<details class="ansbox"><summary>解答・解説を見る</summary>
+<div class="ansbox-body">
+<ol class="ex-step">
+<li>利息総額を求める:リース料総額 − 見積現金購入価額</li>
+<li>リース取引開始時:見積現金購入価額でリース資産・リース債務を計上</li>
+<li>毎年のリース料支払時:リース料を元本(リース債務)と利息(支払利息)に分ける</li>
+<li>決算時:リース資産を減価償却する</li>
+</ol>
+<div class="formula">リース料総額 = 120,000 × 5年 = 600,000円　/　利息総額 = 600,000 − 540,000 = 60,000円<br>毎期の利息 = 60,000 ÷ 5 = 12,000円(定額法)　/　毎期の償却 = 540,000 ÷ 5 = 108,000円</div>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">リース資産</td><td class="amt">¥540,000</td><td class="credt">リース債務</td><td class="amt">¥540,000</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ リース取引開始時</td></tr>
+<tr><td class="dept">リース債務</td><td class="amt">¥108,000</td><td class="credt">現金</td><td class="amt">¥120,000</td></tr>
+<tr><td class="dept">支払利息</td><td class="amt">¥12,000</td><td class="credt"></td><td class="amt"></td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 毎年のリース料支払時(元本108,000+利息12,000)</td></tr>
+<tr><td class="dept">リース資産減価償却費</td><td class="amt">¥108,000</td><td class="credt">リース資産</td><td class="amt">¥108,000</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 決算時の減価償却(直接法)</td></tr>
+</table>
+<p class="ex-ans">リース債務の年間元本返済108,000円・支払利息12,000円・減価償却費108,000円</p>
+<p class="ex-why">利子抜き法は「利息を先に抜いて計上する」ので、支払のたびに元本と利息を分けるのが特徴。償却の基礎もリース料総額ではなく<b>見積現金購入価額</b>。利子込み法なら、仕訳は「借方 リース債務120,000/貸方 現金120,000」で利息を区別せず、償却は600,000÷5=120,000円となる。</p>
+</div>
+</details>
+</div>
+</div>
+</div>
+
+<div class="card acc" id="c1-gaika">
+<div class="cardhead"><h3>外貨建取引(期末の換算と為替予約)</h3><span class="freq s2">頻出★★</span></div>
+<p>取得時は取得時レートで円貨に換算して記帳。<b>決算時に決算日レート(または予約レート)で再換算</b>し、差額は為替差損益(PL)。</p>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">売掛金</td><td class="amt">¥1,500,000</td><td class="credt">売上</td><td class="amt">¥1,500,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 輸出売上(10,000ドル×取得時レート150円)</td></tr>
+<tr><td class="dept">為替差損</td><td class="amt">¥50,000</td><td class="credt">売掛金</td><td class="amt">¥50,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 決算時(予約なし):決算日レート145円→1,450,000円に修正。円安になったら「借方 売掛金 / 貸方 為替差益」</td></tr>
+<tr><td class="dept">為替差損</td><td class="amt">¥30,000</td><td class="credt">売掛金</td><td class="amt">¥30,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 予約締結済み(振当処理):予約レート147円→1,470,000円に換算(決算日レートは使わない)</td></tr>
+</table>
+<div class="tip">💡 予約がある外貨建債権債務は<b>予約レート一発で換算</b>(2級では予約差額の期間配分をしない)。輸入の買掛金は帳簿価額が上がると「借方 仕入(為替差損) / 貸方 買掛金」ではなく「借方 為替差損 / 貸方 買掛金」。</div>
+</div>
+
+<div class="card acc" id="c1-bank">
+<div class="cardhead"><h3>銀行勘定調整表・未決算・縦形式</h3><span class="freq s3">頻出★★★</span></div>
+<h4>銀行勘定調整表</h4>
+<p>「帳簿残高」と「銀行残高」を同じ<b>調整後残高</b>まで近づける表。<b>修正仕訳は帳簿側の未記入取引だけ</b>。</p>
+<table class="tbl">
+<tr><th>帳簿残高側</th><th>金額</th><th>銀行残高側</th><th>金額</th></tr>
+<tr><td>当座預金勘定残高</td><td class="num">¥500,000</td><td>銀行の残高</td><td class="num">¥678,000</td></tr>
+<tr><td>+ 未記入預入</td><td class="num">¥80,000</td><td>− 未渡小切手</td><td class="num">¥100,000</td></tr>
+<tr><td>− 銀行手数料(帳簿未記入)</td><td class="num">¥2,000</td><td></td><td></td></tr>
+<tr><td><b>当座預金調整後残高</b></td><td class="num"><b>¥578,000</b></td><td><b>当座預金調整後残高</b></td><td class="num"><b>¥578,000</b></td></tr>
+</table>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">当座預金</td><td class="amt">¥80,000</td><td class="credt">売掛金</td><td class="amt">¥80,000</td></tr>
+<tr><td class="dept">支払手数料</td><td class="amt">¥2,000</td><td class="credt">当座預金</td><td class="amt">¥2,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 帳簿側の未記入取引のみ修正仕訳。未渡小切手は帳簿に記帳済みなので修正しない</td></tr>
+</table>
+<div class="tip">💡 記憶法:「<b>帳簿に足りないものを帳簿に足す</b>(未記入預入・利息)」「<b>銀行にまだ払ってない小切手は銀行残高から引く</b>」。当座借越(マイナス残高)の場合は「当座借越」という負債で管理し、振替仕訳に注意。</div>
+<h4>未決算(仮受金・仮払金)</h4>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">現金</td><td class="amt">¥300,000</td><td class="credt">売掛金</td><td class="amt">¥200,000</td></tr>
+<tr><td></td><td></td><td class="credt">仮受金</td><td class="amt">¥100,000</td></tr>
+<tr><td class="dept">仮受金</td><td class="amt">¥100,000</td><td class="credt">売掛金</td><td class="amt">¥100,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 売掛金の過剰入金と、後日の原因判明。仮払金は「借方 仮払金 / 貸方 現金」で前渡しし、精算時「借方 費用 / 貸方 仮払金」</td></tr>
+</table>
+<h4>縦形式(決算整理仕訳を1行ずつ書く形式)</h4>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">貸倒引当金</td><td class="amt">¥30,000</td><td class="credt">貸倒引当金戻入</td><td class="amt">¥30,000</td></tr>
+<tr><td class="dept">貸倒引当金繰入</td><td class="amt">¥40,000</td><td class="credt">貸倒引当金</td><td class="amt">¥40,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 貸倒引当金の戻入と繰入を別々の行に記載(前期残30,000円・当期必要額40,000円の例)。ネット試験・答案様式で頻出の書き方</td></tr>
+</table>
+</div>
+
+<div class="card acc" id="c1-quiz2">
+<div class="cardhead"><h3>商業簿記①の要点クイズ(すぐ答えられるか?)</h3><span class="freq s2">チェック</span></div>
+<ul>
+<li>売上原価対立法では、売上と同時に「借方 売上原価 / 貸方 繰越商品」を記帳する → <b>○</b>(期末商品は商品勘定残高がそのまま期末棚卸高)</li>
+<li>商品評価損は必ず販売費および一般管理費に表示する → <b>×</b>(売上原価に含める)</li>
+<li>裏書手形・割引手形は貸倒引当金の計算対象に含める → <b>×</b>(対照勘定なので外れる)</li>
+<li>契約負債は前受金の、契約資産は未収金の置き換え → <b>○</b></li>
+<li>手形の割引で借方になるのは「当座預金・割引料」 → <b>○</b>(額面と手取額の差=割引料)</li>
+<li>自己株式の処分益は営業外収益に計上する → <b>×</b>(その他資本剰余金。純資産部門)</li>
+<li>剰余金の配当時に利益準備金へ積み立てるのは配当額の1/10 → <b>○</b>(資本金の1/4に達するまで)</li>
+<li>リースの利子込み法では支払利息を計上しない → <b>○</b>(リース料全額がリース債務の減少)</li>
+<li>銀行勘定調整表で未渡小切手は修正仕訳を必要とする → <b>×</b>(帳簿に記帳済み)</li>
+<li>外貨建売掛金の換算差額は特別損失に表示する → <b>×</b>(為替差損益=営業外損益)</li>
+<li>満期保有目的債券のアコー分は受取利息に加算して計上する → <b>×</b>(受取利息から控除し社債に加算)</li>
+</ul>
+</div>
+<div class="pager" data-pager></div>
+</main>
+<footer>
+<div class="fwrap">
+<div class="fcol fbrand">
+<p class="fb"><span class="flogo">簿</span>簿記2級 合格まとめノート</p>
+<p class="fs">商業簿記60点+工業簿記40点を「型」で積み上げる学習ノート。2026年11月時点の出題区分表に準拠(2027年3月試験まで適用)。</p>
+</div>
+<div class="fcol">
+<p class="fh">学習ページ</p>
+<p class="fs flinks"><a href="../index.html">ホーム</a><a href="../pages/exam.html">試験の全体像</a><a href="../pages/sho-boki-1.html">商業簿記①</a><a href="../pages/sho-boki-2.html">商業簿記②</a><a href="../pages/sho-boki-3.html">商業簿記③</a><a href="../pages/ko-boki-1.html">工業簿記①</a><a href="../pages/ko-boki-2.html">工業簿記②</a><a href="../pages/ko-boki-3.html">工業簿記③</a><a href="../pages/drill.html">実戦ドリル</a><a href="../pages/shiwake.html">仕訳問題集</a><a href="../pages/term-quiz.html">用語クイズ</a><a href="../pages/strategy.html">合格戦略</a><a href="../pages/glossary.html">用語集</a></p>
+</div>
+<div class="fcol">
+<p class="fh">ご注意</p>
+<p class="fs">本サイトは学習用のまとめです。仕訳・計算例は学習用の例示であり、実務の適用や最新の試験情報は必ず日本商工会議所の公式サイトでご確認ください。2027年4月以降は出題区分表の改定予定があります(2027年6月試験以降は新区分表を確認)。</p>
+</div>
+</div>
+<p class="fc">簿記2級 合格まとめノート — 学習用まとめサイト</p>
+</footer>
+<script src="../js/common.js"></script>
+
+</body>
+</html>

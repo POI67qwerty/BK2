@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>工業簿記② 原価計算 | 簿記2級 合格まとめノート</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<div class="topbar">
+<h1>簿記2級 合格まとめノート</h1>
+<p>商業簿記・工業簿記の論点を「仕訳・公式・ひっかけポイント」で整理した学習サイト(日商簿記2級 / 2026年11月時点の区分表に準拠)</p>
+</div>
+<nav class="tabs" data-root="../" data-current="pages/ko-boki-2.html"></nav>
+<main>
+<nav class="crumb"><a href="../index.html">ホーム</a> › 工業簿記② 原価計算</nav>
+<h2><span class="chip i">工業簿記②</span> 原価計算の方法(第4問(2)=16点の本丸)</h2>
+<p class="lead">部門別計算→個別/総合原価計算。「<b>数量整理→換算→単価→差額計算</b>」の手順を機械的に回せば正解できるようになります。</p>
+<div class="chips">
+<a href="#k2-bumon">部門別計算</a><a href="#k2-haifu">製造間接費の配賦</a><a href="#k2-kobetsu">個別原価計算</a><a href="#k2-tanjun">単純総合原価計算</a><a href="#k2-shison">仕損</a><a href="#k2-kojo">工程別総合原価計算</a><a href="#k2-tokyu">等級別・組別</a><a href="#k2-fukusanbutsu">副産物</a>
+</div>
+
+<div class="card ind" id="k2-bumon">
+<div class="cardhead"><h3>部門別計算(直接配賦法・相互配賦法)</h3><span class="freq s2">頻出★★</span></div>
+<p>補助部門の費用を製造部門へ配賦する。<b>直接配賦法=補助部門間の配賦を無視</b>、<b>相互配賦法=補助部門同士も配賦</b>してから製造部門へ。</p>
+<h4>例題(相互配賦法)</h4>
+<p>部門費:第1製造部門A 600,000円・第2製造部門B 500,000円・補助部門甲 200,000円・補助部門乙 100,000円。甲の配賦:乙へ20%・Aへ40%・Bへ40%。乙の配賦:Aへ60%・Bへ40%。</p>
+<table class="tbl">
+<tr><th></th><th>製造部門A</th><th>製造部門B</th><th>補助部門甲</th><th>補助部門乙</th></tr>
+<tr><td>部門個別費</td><td class="num">600,000</td><td class="num">500,000</td><td class="num">200,000</td><td class="num">100,000</td></tr>
+<tr><td>甲の配賦(20%/40%/40%)</td><td class="num">80,000</td><td class="num">80,000</td><td class="num">−</td><td class="num">40,000</td></tr>
+<tr><td>乙の配賦(乙=100,000+40,000)</td><td class="num">84,000</td><td class="num">56,000</td><td></td><td class="num">(140,000)</td></tr>
+<tr><td><b>配賦後の製造部門費</b></td><td class="num"><b>764,000</b></td><td class="num"><b>636,000</b></td><td></td><td></td></tr>
+</table>
+<div class="tip">💡 直接配賦法なら「甲200,000円をA:B=40:40(=50:50)で配賦」「乙100,000円をA60%/B40%で配賦」→A 760,000円・B 640,000円。<b>合計1,400,000円はどちらの方法でも変わらない</b>ので合計でチェック。共通費(複数部門にまたがる費用)は配賦基準(面積・人員・機械台数など)で各部門に配賦してから始める。</div>
+</div>
+
+<div class="card ind" id="k2-haifu">
+<div class="cardhead"><h3>製造間接費の予定配賦と配賦差異</h3><span class="freq s3">頻出★★★</span></div>
+<div class="formula"><b>予定配賦率</b> = 予想製造間接費発生額 ÷ 予想操業度(配賦基準量)<br>配賦基準:直接労務費額・直接作業時間・機械作業時間など<br><b>当月配賦額</b> = 予定配賦率 × 当月の配賦基準量</div>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">製造</td><td class="amt">¥225,000</td><td class="credt">製造間接費</td><td class="amt">¥225,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 月次:予定配賦率150%(=予想間接費1,200,000÷予想直接労務費800,000)×実際直接労務費150,000円</td></tr>
+<tr><td class="dept">製造間接費配賦差異</td><td class="amt">¥5,000</td><td class="credt">製造間接費</td><td class="amt">¥5,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 期末(実際発生額220,000円で配賦不足5,000円の場合)。配賦超過なら逆仕訳</td></tr>
+</table>
+<div class="warn">⚠️ 配賦差異の処理は2通り:<b>①原価差異として当期の売上原価(または当期純利益)に賦課</b>(「借方 売上原価 / 貸方 製造間接費配賦差異」:不足の場合)、<b>②翌期に繰り越す</b>。問題の指示に従う。予定配賦を使う理由は<b>原価の速やかな計算と価格計算</b>(実際額を待たずに原価を算定)。</div>
+
+<div class="example">
+<div class="ex-head"><span class="ex-tag">例題</span><b>予定配賦と配賦差異の把握</b></div>
+<div class="ex-body">
+<p class="ex-q">予想製造間接費発生額1,200,000円、予想直接労務費額800,000円。当月の実際直接労務費額は150,000円、実際の製造間接費発生額は220,000円。</p>
+<details class="ansbox"><summary>解答・解説を見る</summary>
+<div class="ansbox-body">
+<ol class="ex-step">
+<li>予定配賦率を計算する:予想製造間接費 ÷ 予想操業度(基準は直接労務費額)</li>
+<li>当月の配賦額を計算する:予定配賦率 × 当月実際直接労務費額</li>
+<li>期末に実際発生額と配賦額の差(配賦差異)を把握する</li>
+</ol>
+<div class="formula">予定配賦率 = 1,200,000 ÷ 800,000 = 150%(直接労務費に対する)<br>当月配賦額 = 150% × 150,000 = 225,000円<br>配賦差異 = 220,000(実際)− 225,000(配賦額)= 5,000円超過</div>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">製造</td><td class="amt">¥225,000</td><td class="credt">製造間接費</td><td class="amt">¥225,000</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 月次の予定配賦</td></tr>
+<tr><td class="dept">製造間接費</td><td class="amt">¥5,000</td><td class="credt">製造間接費配賦差異</td><td class="amt">¥5,000</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 期末:配賦<b>超過</b>5,000円(配賦額220,000より実際225,000…ではなく実際220,000<配賦225,000なので超過)</td></tr>
+</table>
+<p class="ex-ans">当月配賦額225,000円・配賦超過差異5,000円(貸方=有利)</p>
+<p class="ex-why">実際発生額220,000円より配賦額225,000円のほうが大きい → <b>配賦超過</b>(製造間接費勘定は貸方残5,000円)。逆に配賦額が小さいと<b>配賦不足</b>(借方残)。把握の仕訳は「借方 製造間接費/貸方 製造間接費配賦差異」(超過時)で、勘定をゼロに締め切る。</p>
+</div>
+</details>
+</div>
+</div>
+</div>
+
+<div class="card ind" id="k2-kobetsu">
+<div class="cardhead"><h3>個別原価計算(指図書別・部門別個別)</h3><span class="freq s3">頻出★★★</span></div>
+<p>受注生産向け。<b>指図書ごとに</b>原価を集計し、完成した指図書の原価が製品へ。<b>進捗度で按分はしない</b>(未完成指図書に実際に要した累計額がそのまま月末仕掛品)。</p>
+<table class="tbl">
+<tr><th>指図書</th><th>期首仕掛品原価</th><th>直接材料費</th><th>直接労務費</th><th>製造間接費配賦</th><th>状態</th></tr>
+<tr><td>No.101</td><td class="num">200,000</td><td class="num">150,000</td><td class="num">100,000</td><td class="num">75,000</td><td>当月完成</td></tr>
+<tr><td>No.102</td><td class="num">0</td><td class="num">120,000</td><td class="num">60,000</td><td class="num">45,000</td><td>月末未完成</td></tr>
+</table>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">製品</td><td class="amt">¥525,000</td><td class="credt">製造</td><td class="amt">¥525,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ No.101の完成(200,000+150,000+100,000+75,000)。No.102の225,000円が月末仕掛品原価</td></tr>
+</table>
+<div class="formula">完成品原価 = 期首仕掛品原価 + 当月投入原価 − 月末仕掛品原価(未完成指図書の累計額)<br><b>部門別個別原価計算</b>:部門ごとの予定配賦率(予想間接費÷予想操業度)で製造間接費を配賦</div>
+</div>
+
+<div class="card ind" id="k2-tanjun">
+<div class="cardhead"><h3>単純総合原価計算(平均法・先入先出法)</h3><span class="freq s3">頻出★★★</span></div>
+<p>量産向け。月末に「完成品」と「月末仕掛品」に原価を分ける。<b>材料費と加工費で別々に</b>計算するのが鉄則。</p>
+<div class="boxfig">
+<div class="bf-col">
+<div class="bf-box in">月初仕掛品 200個<br><span style="font-size:11px;color:#8b9096">加工進捗度50%</span></div>
+<div class="bf-box in">当月投入 1,000個</div>
+</div>
+<div class="bf-mid">→</div>
+<div class="bf-col">
+<div class="bf-box">完成品 1,000個</div>
+<div class="bf-box wip">月末仕掛品 200個<br><span style="font-size:11px;color:#8b9096">材料100%・加工50%</span></div>
+</div>
+</div>
+<div class="bf-label">数量整理(ボックス図):左=投入したもの・右=結果。材料は始点投入なら月末仕掛品にも100%入っている</div>
+<ol class="steps">
+<li><b>数量整理</b>:月初仕掛品+当月投入=完成品+月末仕掛品(ボックス図)</li>
+<li><b>完成品換算量</b>:材料費は<b>始点投入なら数量そのまま</b>、加工費は<b>数量×進捗度</b></li>
+<li><b>単価計算</b>:平均法 or 先入先出法の公式</li>
+<li><b>月末仕掛品原価を先に計算</b>し、完成品原価は差額で求める</li>
+</ol>
+<div class="formula"><b>平均法</b>:月末仕掛品原価 =(期首仕掛品原価+当月製造費用)÷(完成品数量+月末仕掛品換算量)×月末仕掛品換算量<br><b>先入先出法</b>:月末仕掛品原価 =当月製造費用÷(完成品数量−期首仕掛品換算量+月末仕掛品換算量)×月末仕掛品換算量<br>(先入先出法の完成品原価 = 期首仕掛品原価+当月製造費用−月末仕掛品原価)</div>
+<h4>例題①平均法</h4>
+<p>月初仕掛品100個(材料100%・加工50%):材料費40,000円・加工費2,000円。当月投入900個:材料費320,000円・加工費93,000円。完成品900個、月末仕掛品100個(材料100%・加工50%)。</p>
+<table class="tbl">
+<tr><th></th><th>材料費</th><th>加工費</th></tr>
+<tr><td>完成品+月末仕掛品換算量</td><td class="num">1,000個(900+100)</td><td class="num">950個(900+50)</td></tr>
+<tr><td>完成品+月末換算量</td><td class="num">1,000個</td><td class="num">950個(900+50)</td></tr>
+<tr><td>単価</td><td class="num">360,000÷1,000=360</td><td class="num">95,000÷950=100</td></tr>
+<tr><td>月末仕掛品原価</td><td class="num">100×360=36,000</td><td class="num">50×100=5,000</td></tr>
+<tr><td><b>完成品原価</b></td><td class="num">324,000</td><td class="num">90,000</td></tr>
+</table>
+<p>→ <b>完成品原価414,000円(460円/個)・月末仕掛品原価41,000円</b></p>
+<h4>例題②先入先出法</h4>
+<p>月初仕掛品200個(材料100%・加工40%):材料費90,000円・加工費8,000円。当月投入1,000個:材料費350,000円・加工費204,000円。完成品1,000個、月末仕掛品200個(材料100%・加工50%)。</p>
+<table class="tbl">
+<tr><th></th><th>材料費</th><th>加工費</th></tr>
+<tr><td>当月投入換算量</td><td class="num">1,000個</td><td class="num">1,020個(1,000+100−80)</td></tr>
+<tr><td>単価(当月分のみ)</td><td class="num">350,000÷1,000=350</td><td class="num">204,000÷1,020=200</td></tr>
+<tr><td>月末仕掛品原価</td><td class="num">200×350=70,000</td><td class="num">100×200=20,000</td></tr>
+<tr><td><b>完成品原価</b></td><td class="num">90,000+350,000−70,000=370,000</td><td class="num">8,000+204,000−20,000=192,000</td></tr>
+</table>
+<p>→ <b>完成品原価562,000円(562円/個)・月末仕掛品原価90,000円</b></p>
+<div class="warn">⚠️ 先入先出法の分母は「<b>完成品数量−期首仕掛品換算量+月末仕掛品換算量</b>」=当月投入換算量。完成品のうち期初からの分は期首仕掛品原価をそのまま使う。「月末仕掛品は材料費・加工費とも<b>先に</b>計算し、完成品は差額」を忘れない。</div>
+</div>
+
+<div class="card ind" id="k2-shison">
+<div class="cardhead"><h3>総合原価計算の仕損(度外視法)</h3><span class="freq s2">頻出★★</span></div>
+<p>正常な仕損は<b>度外視法</b>:仕損品の当量を数量表に「そのまま」含めて計算し、仕損分を<b>完成品に負担</b>させる。</p>
+<div class="formula">単価 =(期首仕掛品原価+当月製造費用)÷(完成品+仕損+月末仕掛品の換算量)<br><b>完成品原価 = 単価 ×(完成品+仕損の換算量)</b></div>
+<h4>例題(平均法・終点で仕損・評価額なし)</h4>
+<p>月初仕掛品200個(材料100%・加工50%):材料費100,000円・加工費52,000円。当月投入800個:材料費400,000円・加工費224,000円。完成品800個、正常仕損40個(工程終点・評価額なし)、月末仕掛品160個(材料100%・加工50%)。</p>
+<table class="tbl">
+<tr><th></th><th>材料費</th><th>加工費</th></tr>
+<tr><td>分母(完成品+仕損+月末)</td><td class="num">1,000個</td><td class="num">920個(800+40+80)</td></tr>
+<tr><td>単価</td><td class="num">500,000÷1,000=500</td><td class="num">276,000÷920=300</td></tr>
+<tr><td>月末仕掛品原価</td><td class="num">160×500=80,000</td><td class="num">80×300=24,000</td></tr>
+<tr><td><b>完成品原価(仕損含む)</b></td><td class="num">840×500=420,000</td><td class="num">840×300=252,000</td></tr>
+</table>
+<p>→ <b>完成品原価672,000円(840円/個)・月末仕掛品原価104,000円</b>。月末仕掛品は終点を通過していないので仕損費を負担しない。</p>
+<div class="tip">💡 仕損品に売却価値がある場合は<b>評価額(売却価額−販売費および一般管理費の見積額)を控除</b>してから計算する。異常な仕損は営業外費用等として別処理(2級では主に正常仕損)。</div>
+</div>
+
+<div class="card ind" id="k2-kojo">
+<div class="cardhead"><h3>工程別総合原価計算(加工費工程別・前工程費)</h3><span class="freq s3">頻出★★★</span></div>
+<p>工程が複数ある量産。<b>材料費は第1工程の始点投入として全体で一度計算</b>し、加工費は工程ごとに計算する。第2工程では第1工程の完成品原価を<b>「前工程費」として材料費と同様に扱う</b>。</p>
+<h4>例題(平均法)</h4>
+<p>当月投入1,000個(材料は第1工程始点投入)。当月製造費用:材料費60,000円・第1工程加工費18,900円・第2工程加工費4,200円。完成品800個、第1工程月末仕掛品200個(第1工程進捗50%)、第2工程月末仕掛品80個(第2工程進捗50%)。</p>
+<ol class="steps">
+<li>材料費:60,000÷1,000=60/個 → 第1工程月末 200×60=12,000円、完成品分48,000円</li>
+<li>第1工程加工費:18,900÷(800+100)=21/当量 → 第1工程月末 100×21=2,100円、完成品分16,800円</li>
+<li><b>前工程費</b>:第1工程完成品原価=48,000+16,800=<b>64,800円</b> → 64,800÷(800+80)=72/個 → 第2工程月末 80×72=5,600円、完成品分57,600円</li>
+<li>第2工程加工費:4,200÷(800+40)=5/当量 → 第2工程月末 40×5=200円、完成品分4,000円</li>
+</ol>
+<p>→ <b>第2工程完成品原価(当期製品製造原価)=57,600+4,000=61,600円</b>。月末仕掛品計:第1工程14,100円・第2工程5,800円。</p>
+<div class="warn">⚠️ 第2工程の月末仕掛品には<b>材料費・前工程費は100%(進捗度なし)</b>で含め、第2工程加工費のみ進捗度で換算。先入先出法を指示された場合は各原価要素ごとに先入先出法の手順で。</div>
+</div>
+
+<div class="card ind" id="k2-tokyu">
+<div class="cardhead"><h3>等級別・組別総合原価計算</h3><span class="freq s2">頻出★★</span></div>
+<h4>等級別総合原価計算(等価係数による按分)</h4>
+<div class="formula">各等級の完成品換算量 = 完成品数量 × 等価係数<br>各等級の原価 = 当月総費用(または完成品原価)× 換算量の割合</div>
+<h4>例題</h4>
+<p>等価係数:A級1.0・B級1.5。完成品:A級1,000個・B級600個。当月総費用380,000円(月初・月末仕掛品なし)。</p>
+<table class="tbl">
+<tr><th></th><th>換算量</th><th>原価</th><th>単位原価</th></tr>
+<tr><td>A級</td><td class="num">1,000個</td><td class="num">380,000×1,000/1,900=200,000</td><td class="num">200円/個</td></tr>
+<tr><td>B級</td><td class="num">900個(600×1.5)</td><td class="num">380,000×900/1,900=180,000</td><td class="num">300円/個</td></tr>
+</table>
+<p>→ 期末仕掛品がある場合は、月末仕掛品の換算量も含めて按分(または「当月総費用基準」:月末仕掛品を先に評価し残りを等級間で按分)。</p>
+<h4>組別総合原価計算</h4>
+<p>種類の違う製品を並行して生産。<b>組ごとに仕掛品勘定</b>(仕掛品A組・仕掛品B組)を設け、共通費は配賦基準で配賦。計算自体は個別原価計算や単純総合原価計算と同じ。</p>
+</div>
+
+<div class="card ind" id="k2-fukusanbutsu">
+<div class="cardhead"><h3>副産物の処理</h3><span class="freq s2">頻出★★</span></div>
+<div class="formula"><b>副産物の評価額</b> = 売却価額 − 販売費および一般管理費の見積額(加工費を要する場合は+加工費)<br>副産物の評価額は<b>月末仕掛品の計算前に当月総費用から控除</b>する</div>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">副産物</td><td class="amt">¥30,000</td><td class="credt">売上原価</td><td class="amt">¥30,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 副産物評価額の計上(主産物の原価から控除)</td></tr>
+</table>
+<div class="tip">💡 手順:①副産物評価額を算定 ②当月総費用から控除 ③残りで月末仕掛品・完成品を計算。副産物の評価額は「売れると見込める額」で保守的に評価。</div>
+</div>
+<div class="pager" data-pager></div>
+</main>
+<footer>
+<div class="fwrap">
+<div class="fcol fbrand">
+<p class="fb"><span class="flogo">簿</span>簿記2級 合格まとめノート</p>
+<p class="fs">商業簿記60点+工業簿記40点を「型」で積み上げる学習ノート。2026年11月時点の出題区分表に準拠(2027年3月試験まで適用)。</p>
+</div>
+<div class="fcol">
+<p class="fh">学習ページ</p>
+<p class="fs flinks"><a href="../index.html">ホーム</a><a href="../pages/exam.html">試験の全体像</a><a href="../pages/sho-boki-1.html">商業簿記①</a><a href="../pages/sho-boki-2.html">商業簿記②</a><a href="../pages/sho-boki-3.html">商業簿記③</a><a href="../pages/ko-boki-1.html">工業簿記①</a><a href="../pages/ko-boki-2.html">工業簿記②</a><a href="../pages/ko-boki-3.html">工業簿記③</a><a href="../pages/drill.html">実戦ドリル</a><a href="../pages/shiwake.html">仕訳問題集</a><a href="../pages/term-quiz.html">用語クイズ</a><a href="../pages/strategy.html">合格戦略</a><a href="../pages/glossary.html">用語集</a></p>
+</div>
+<div class="fcol">
+<p class="fh">ご注意</p>
+<p class="fs">本サイトは学習用のまとめです。仕訳・計算例は学習用の例示であり、実務の適用や最新の試験情報は必ず日本商工会議所の公式サイトでご確認ください。2027年4月以降は出題区分表の改定予定があります(2027年6月試験以降は新区分表を確認)。</p>
+</div>
+</div>
+<p class="fc">簿記2級 合格まとめノート — 学習用まとめサイト</p>
+</footer>
+<script src="../js/common.js"></script>
+
+</body>
+</html>

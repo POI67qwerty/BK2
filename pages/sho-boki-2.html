@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>商業簿記② 連結・本支店・税効果 | 簿記2級 合格まとめノート</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<div class="topbar">
+<h1>簿記2級 合格まとめノート</h1>
+<p>商業簿記・工業簿記の論点を「仕訳・公式・ひっかけポイント」で整理した学習サイト(日商簿記2級 / 2026年11月時点の区分表に準拠)</p>
+</div>
+<nav class="tabs" data-root="../" data-current="pages/sho-boki-2.html"></nav>
+<main>
+<nav class="crumb"><a href="../index.html">ホーム</a> › 商業簿記② 連結・本支店・税効果</nav>
+<h2><span class="chip c">商業簿記②</span> 重量級論点(第2問=20点の差がつくところ)</h2>
+<p class="lead">連結会計・株主資本等変動計算書が定番。難しく見えて<b>型は少ない</b>ので、ここで仕様を丸暗記してしまいましょう。</p>
+<div class="chips">
+<a href="#c2-renketsu">連結会計</a><a href="#c2-kabunushi">株主資本等変動計算書</a><a href="#c2-honshiten">本支店会計</a><a href="#c2-zeikoka">税効果会計</a>
+</div>
+
+<div class="card acc" id="c2-renketsu">
+<div class="cardhead"><h3>連結会計(資本連結・のれん・非支配株主持分・未実現損益)</h3><span class="freq s3">頻出★★★</span></div>
+<p>親会社と子会社を<b>1つの企業グループ</b>として財務諸表を作る。連結精算表上で「親の投資と子の資本を消す」「グループ内の取引を消す」。</p>
+<div class="formula"><b>のれん</b> = 子会社株式の取得価額 − 子の純資産の時価評価額 × 親持分<br><b>非支配株主持分</b> = 子の純資産の時価評価額 × 非支配株主持分比率</div>
+<h4>例題(子会社80%取得・子の資産に時価評価差額あり)</h4>
+<p>親会社は子会社株式を600,000円で取得(親持分80%)。取得日の子会社の資本は資本金500,000円・利益剰余金150,000円。子の固定資産は帳簿価額より60,000円高い時価がある。</p>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">固定資産</td><td class="amt">¥60,000</td><td class="credt">利益剰余金</td><td class="amt">¥60,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">① 子の資産・負債を時価に評価替(子の純資産は時価評価後710,000円に)</td></tr>
+<tr><td class="dept">子会社資本金</td><td class="amt">¥500,000</td><td class="credt">子会社株式</td><td class="amt">¥600,000</td></tr>
+<tr><td class="dept">子会社利益剰余金</td><td class="amt">¥210,000</td><td class="credt">非支配株主持分</td><td class="amt">¥142,000</td></tr>
+<tr><td class="dept">のれん</td><td class="amt">¥32,000</td><td class="credt"></td><td class="amt"></td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">② 資本連結:のれん=600,000−710,000×80%=32,000円。非支配株主持分=710,000×20%=142,000円</td></tr>
+<tr><td class="dept">買掛金</td><td class="amt">¥180,000</td><td class="credt">売掛金</td><td class="amt">¥180,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">③ グループ内の債権債務の相殺</td></tr>
+<tr><td class="dept">仕入</td><td class="amt">¥20,000</td><td class="credt">商品</td><td class="amt">¥20,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">④ 未実現利益の消去(ダウンストリーム):親から子へ売った商品が子の期末在庫にあり利益20,000円を含む</td></tr>
+</table>
+<div class="warn">⚠️ <b>アップストリーム</b>(子→親への売上)の期末在庫の未実現利益は、利益が子会社側に発生しているため「借方 子会社利益剰余金(親持分分)・非支配株主持分(子持分分)/ 貸方 商品(全額)」で消去する。また現行基準では<b>のれんは償却しない</b>(減損のみ。2級では減損処理まで扱わない)。土地の未実現利益も範囲内。</div>
+</div>
+
+<div class="card acc" id="c2-kabunushi">
+<div class="cardhead"><h3>株主資本等変動計算書</h3><span class="freq s3">頻出★★★</span></div>
+<p>純資産の増減を「なぜ増えた/減ったか」で表示する表。2級では<b>株主資本とその他有価証券評価差額金</b>の増減事由に限定。</p>
+<table class="tbl">
+<tr><th>項目</th><th>資本金</th><th>資本剰余金</th><th>利益剰余金</th><th>自己株式</th><th>その他有価証券<br>評価差額金</th><th>純資産合計</th></tr>
+<tr><td><b>当期首残高</b></td><td class="num">500,000</td><td class="num">50,000</td><td class="num">300,000</td><td class="num">(40,000)</td><td class="num">28,000</td><td class="num">838,000</td></tr>
+<tr><td>新株の発行</td><td class="num">100,000</td><td></td><td></td><td></td><td></td><td class="num">100,000</td></tr>
+<tr><td>剰余金の配当</td><td></td><td></td><td class="num">(80,000)</td><td></td><td></td><td class="num">(80,000)</td></tr>
+<tr><td>自己株式の処分</td><td></td><td class="num">30,000</td><td></td><td class="num">40,000</td><td></td><td class="num">70,000</td></tr>
+<tr><td>その他有価証券評価差額金の増加</td><td></td><td></td><td></td><td></td><td class="num">14,000</td><td class="num">14,000</td></tr>
+<tr><td><b>当期株主資本増加高/減少高</b></td><td class="num">100,000</td><td class="num">30,000</td><td class="num">(80,000)</td><td class="num">40,000</td><td class="num">14,000</td><td class="num">104,000</td></tr>
+<tr><td><b>当期末残高</b></td><td class="num">600,000</td><td class="num">80,000</td><td class="num">220,000</td><td class="num">0</td><td class="num">42,000</td><td class="num">942,000</td></tr>
+</table>
+<div class="tip">💡 列ごとに縦に追えばOK。「自己株式の処分」は<b>帳簿価額分が自己株式から消え、処分価額との差がその他資本剰余金に</b>入る。「その他有価証券評価差額金の増加」は<b>税効果込み</b>(評価差額−繰延税金負債)の額を記載。</div>
+</div>
+
+<div class="card acc" id="c2-honshiten">
+<div class="cardhead"><h3>本支店会計(未達取引・本支店合併財務諸表)</h3><span class="freq s2">頻出★★</span></div>
+<p>本店と支店は独立した帳簿を持ち、相互の取引は「支店勘定(本店帳簿)」「本店勘定(支店帳簿)」で記録。決算時に<b>合併財務諸表</b>を作る。</p>
+<h4>本支店間取引の仕訳(両者の帳簿)</h4>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">支店</td><td class="amt">¥200,000</td><td class="credt">商品</td><td class="amt">¥200,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 本店帳簿:支店へ商品を送付。支店帳簿では「借方 仕入 / 貸方 本店」</td></tr>
+<tr><td class="dept">支店</td><td class="amt">¥100,000</td><td class="credt">当座預金</td><td class="amt">¥100,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 本店帳簿:支店へ現金送金。支店帳簿では「借方 当座預金 / 貸方 本店」</td></tr>
+</table>
+<h4>合併財務諸表作成の3つの調整</h4>
+<ol class="steps">
+<li><b>本店勘定と支店勘定の相殺</b>:借方 本店 / 貸方 支店(残高を突合して消去)</li>
+<li><b>未達取引の補正</b>:片側だけ記帳されている取引を、記帳されていない側に仕入れる。例:支店から本店へ50,000円送金し本店が未記帳→本店側に「借方 当座預金 / 貸方 支店」。本店が支店へ商品200,000円送付し支店未着→支店側に「借方 仕入 / 貸方 本店」</li>
+<li><b>内部利益の控除</b>:支店の期末商品に含まれる本店からの仕入に係る利益相当額→「借方 仕入 / 貸方 商品」</li>
+</ol>
+<div class="warn">⚠️ 未達取引は<b>4パターン</b>(本店→支店の商品送付・送金、支店→本店の商品送付・送金)。「商品」の未達なら相手科目は<b>仕入</b>、「現金」の未達なら<b>当座預金</b>。本店と支店の間で金額の不一致があったら必ず未達を疑う。</div>
+
+<div class="example">
+<div class="ex-head"><span class="ex-tag">例題</span><b>未達取引の補正と残高の突合</b></div>
+<div class="ex-body">
+<p class="ex-q">本店帳簿の支店勘定残高は借方1,000,000円、支店帳簿の本店勘定残高は貸方870,000円で、130,000円の差がある。調査したところ、次の未達取引が判明した。<br>(A) 支店から本店へ現金80,000円を送金したが、本店がまだ記帳していない<br>(B) 本店から支店へ商品50,000円を送付したが、支店がまだ記帳していない</p>
+<details class="ansbox"><summary>解答・解説を見る</summary>
+<div class="ansbox-body">
+<ol class="ex-step">
+<li>未達(A)を<b>記帳していない側(本店)</b>に補正する。現金の未達なので相手科目は当座預金</li>
+<li>未達(B)を<b>記帳していない側(支店)</b>に補正する。商品の未達なので相手科目は仕入</li>
+<li>両方の残高を再計算して一致することを確認する</li>
+</ol>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方(本店帳簿)</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">当座預金</td><td class="amt">¥80,000</td><td class="credt">支店</td><td class="amt">¥80,000</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 未達(A)の本店側補正</td></tr>
+<tr><th class="dh" colspan="2">借方(支店帳簿)</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">仕入</td><td class="amt">¥50,000</td><td class="credt">本店</td><td class="amt">¥50,000</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 未達(B)の支店側補正</td></tr>
+</table>
+<div class="formula">本店の支店勘定 = 1,000,000 − 80,000 = 920,000円<br>支店の本店勘定 = 870,000 + 50,000 = 920,000円 → 一致!</div>
+<p class="ex-ans">補正後、両者の残高は920,000円で一致</p>
+<p class="ex-why">未達は「商品を送った/現金を送った」側はすでに記帳済み、受け取る側がまだ記帳していない状態。<b>記帳していない側に相手科目を替えて仕入れる</b>と覚える。商品の未達なら「仕入」、現金の未達なら「当座預金」が定型。</p>
+</div>
+</details>
+</div>
+</div>
+</div>
+
+<div class="card acc" id="c2-zeikoka">
+<div class="cardhead"><h3>税効果会計(一時差異と繰延税金資産・負債)</h3><span class="freq s2">頻出★★</span></div>
+<p>会計上の利益と税務上の課税所得の差のうち、<b>将来解消するもの(一時差異)</b>を法定実効税率で税金に反映させる。2級では<b>引当金・減価償却・その他有価証券</b>の一時差異に限る(回収可能性の検討は除外)。</p>
+<div class="formula"><b>繰延税金資産</b> = 将来減算一時差異 × 法定実効税率(将来、課税所得が減る→納税が減る)<br><b>繰延税金負債</b> = 将来加算一時差異 × 法定実効税率(将来、課税所得が増える→納税が増える)</div>
+<table class="tbl">
+<tr><th>論点</th><th>状況</th><th>一時差異</th><th>計上するもの</th></tr>
+<tr><td>賞与引当金・修繕引当金の繰入額</td><td>税法上損金不算入</td><td>将来減算</td><td>繰延税金資産</td></tr>
+<tr><td>減価償却費</td><td>税務上の償却が会計上より大きい</td><td>将来加算</td><td>繰延税金負債</td></tr>
+<tr><td>その他有価証券の含み益</td><td>税務上は売却まで所得に含まれない</td><td>将来加算</td><td>繰延税金負債(純資産側の評価差額金から控除)</td></tr>
+</table>
+<h4>例題(法定実効税率30%)</h4>
+<p>税引前当期純利益500,000円。賞与引当金繰入100,000円(損金不算入)。税務上の減価償却費は会計上より50,000円多い。</p>
+<ol class="steps">
+<li>課税所得 = 500,000 + 100,000 − 50,000 = <b>550,000円</b> → 法人税等の納付額 = 550,000 × 30% = <b>165,000円</b></li>
+<li>賞与引当金100,000円は将来減算 → 繰延税金資産 30,000円:「借方 繰延税金資産 / 貸方 法人税等調整額」</li>
+<li>減価償却50,000円は将来加算 → 繰延税金負債 15,000円:「借方 法人税等調整額 / 貸方 繰延税金負債」</li>
+<li>PLの法人税等 = 165,000 − (30,000 − 15,000) = <b>150,000円</b> → 当期純利益 = 500,000 − 150,000 = <b>350,000円</b></li>
+</ol>
+<div class="warn">⚠️ その他有価証券の評価差額に係る税効果は「借方 その他有価証券評価差額金 / 貸方 繰延税金負債」で<b>純資産側の評価差額金から控除</b>する(PLの法人税等調整額には計上しない)。株主資本等変動計算書の評価差額金の増減にも反映される。</div>
+</div>
+<div class="pager" data-pager></div>
+</main>
+<footer>
+<div class="fwrap">
+<div class="fcol fbrand">
+<p class="fb"><span class="flogo">簿</span>簿記2級 合格まとめノート</p>
+<p class="fs">商業簿記60点+工業簿記40点を「型」で積み上げる学習ノート。2026年11月時点の出題区分表に準拠(2027年3月試験まで適用)。</p>
+</div>
+<div class="fcol">
+<p class="fh">学習ページ</p>
+<p class="fs flinks"><a href="../index.html">ホーム</a><a href="../pages/exam.html">試験の全体像</a><a href="../pages/sho-boki-1.html">商業簿記①</a><a href="../pages/sho-boki-2.html">商業簿記②</a><a href="../pages/sho-boki-3.html">商業簿記③</a><a href="../pages/ko-boki-1.html">工業簿記①</a><a href="../pages/ko-boki-2.html">工業簿記②</a><a href="../pages/ko-boki-3.html">工業簿記③</a><a href="../pages/drill.html">実戦ドリル</a><a href="../pages/shiwake.html">仕訳問題集</a><a href="../pages/term-quiz.html">用語クイズ</a><a href="../pages/strategy.html">合格戦略</a><a href="../pages/glossary.html">用語集</a></p>
+</div>
+<div class="fcol">
+<p class="fh">ご注意</p>
+<p class="fs">本サイトは学習用のまとめです。仕訳・計算例は学習用の例示であり、実務の適用や最新の試験情報は必ず日本商工会議所の公式サイトでご確認ください。2027年4月以降は出題区分表の改定予定があります(2027年6月試験以降は新区分表を確認)。</p>
+</div>
+</div>
+<p class="fc">簿記2級 合格まとめノート — 学習用まとめサイト</p>
+</footer>
+<script src="../js/common.js"></script>
+
+</body>
+</html>

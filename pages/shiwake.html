@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>仕訳問題集(40問) | 簿記2級 合格まとめノート</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<div class="topbar">
+<h1>簿記2級 合格まとめノート</h1>
+<p>商業簿記・工業簿記の論点を「仕訳・公式・ひっかけポイント」で整理した学習サイト(日商簿記2級 / 2026年11月時点の区分表に準拠)</p>
+</div>
+<nav class="tabs" data-root="../" data-current="pages/shiwake.html"></nav>
+<main>
+<nav class="crumb"><a href="../index.html">ホーム</a> › 仕訳問題集</nav>
+<h2><span class="chip p">仕訳問題集</span> 手で書いて仕訳を固める40問</h2>
+<p class="lead">本番の答案用紙をイメージした<b>空欄の仕訳枠</b>に、自分で科目と金額を書いてから解答を開く演習ノート形式。印刷して使うと効果的です(印刷時は解答が閉じた状態で出力されます)。</p>
+<div class="chips">
+<a href="#sw-A">A. 商品・貸倒</a><a href="#sw-B">B. 手形</a><a href="#sw-C">有価証券・固定資産</a><a href="#sw-D">引当金・税・株式会社</a><a href="#sw-E">リース・連結</a><a href="#sw-F">工業簿記</a>
+</div>
+<p><button class="btn ghost printbtn" onclick="window.print()">🖨 印刷する</button></p>
+<p class='swcat' id='sw-A'>A. 商品・売掛買掛・貸倒<span class='swcount'>7問</span></p>
+<div class='sw-ex'><div class='sw-ex-q'><span class='no'>1</span><p>商品300,000円を仕入れ、引取運賃5,000円を現金で支払った(三分法)。</p></div>
+<table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='blank'></td><td class='blank'></td><td class='blank'></td><td class='blank'></td></tr></table>
+<details class='ansbox'><summary>解答を見る</summary><div class='ansbox-body'><table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='dept'>仕入</td><td class='amt'>¥305,000</td><td class='credt'>買掛金</td><td class='amt'>¥400,000</td></tr><tr><td class='dept'></td><td class='amt'></td><td class='credt'>現金</td><td class='amt'>¥5,000</td></tr></table><p class='ex-why'>諸掛は仕入の取得価額に加算。買掛金は商品代金のみ。</p></div></details></div>
+<div class='sw-ex'><div class='sw-ex-q'><span class='no'>2</span><p>売掛金400,000円を回収し、半額は当座預金に、残りは手形で受け取った。</p></div>
+<table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='blank'></td><td class='blank'></td><td class='blank'></td><td class='blank'></td></tr></table>
+<details class='ansbox'><summary>解答を見る</summary><div class='ansbox-body'><table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='dept'>当座預金</td><td class='amt'>¥200,000</td><td class='credt'>売掛金</td><td class='amt'>¥400,000</td></tr><tr><td class='dept'>受取手形</td><td class='amt'>¥200,000</td><td class='credt'></td><td class='amt'></td></tr></table><p class='ex-why'>1つの取引で複数の入金方法が混在する定番型。</p></div></details></div>
+<div class='sw-ex'><div class='sw-ex-q'><span class='no'>3</span><p>決算にあたり、期中に売掛金180,000円が回収不能となった(貸倒引当金残高120,000円)。</p></div>
+<table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='blank'></td><td class='blank'></td><td class='blank'></td><td class='blank'></td></tr></table>
+<details class='ansbox'><summary>解答を見る</summary><div class='ansbox-body'><table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='dept'>貸倒引当金</td><td class='amt'>¥120,000</td><td class='credt'>売掛金</td><td class='amt'>¥180,000</td></tr><tr><td class='dept'>貸倒損失</td><td class='amt'>¥60,000</td><td class='credt'></td><td class='amt'></td></tr></table><p class='ex-why'>引当金は取崩し、不足分は貸倒損失で計上。</p></div></details></div>
+<div class='sw-ex'><div class='sw-ex-q'><span class='no'>4</span><p>期末売掛金900,000円に対し貸倒実績率4%で引当金を設定(前期繰越残高26,000円)。</p></div>
+<table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='blank'></td><td class='blank'></td><td class='blank'></td><td class='blank'></td></tr></table>
+<details class='ansbox'><summary>解答を見る</summary><div class='ansbox-body'><table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='dept'>貸倒引当金繰入</td><td class='amt'>¥10,000</td><td class='credt'>貸倒引当金</td><td class='amt'>¥10,000</td></tr></table><p class='ex-why'>必要額36,000−繰越26,000=10,000。売上債権分なので販管費表示。</p></div></details></div>
+<div class='sw-ex'><div class='sw-ex-q'><span class='no'>5</span><p>貸付金500,000円に対し貸倒実績率3%で引当金を設定(前期繰越残高20,000円)。</p></div>
+<table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='blank'></td><td class='blank'></td><td class='blank'></td><td class='blank'></td></tr></table>
+<details class='ansbox'><summary>解答を見る</summary><div class='ansbox-body'><table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='dept'>貸倒引当金繰入</td><td class='amt'>¥13,000</td><td class='credt'>貸倒引当金</td><td class='amt'>¥13,000</td></tr></table><p class='ex-why'>必要額15,000−繰越20,000=−5,000→本来は戻入5,000。ただし繰越が営業債権・当期が営業外債権で共通ならこの形。設問の指示を確認する練習問題。</p></div></details></div>
+<div class='sw-ex'><div class='sw-ex-q'><span class='no'>6</span><p>前払金200,000円を支払い、翌月商品を受け取った(商品受取時の仕訳)。</p></div>
+<table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='blank'></td><td class='blank'></td><td class='blank'></td><td class='blank'></td></tr></table>
+<details class='ansbox'><summary>解答を見る</summary><div class='ansbox-body'><table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='dept'>仕入</td><td class='amt'>¥200,000</td><td class='credt'>前払金</td><td class='amt'>¥200,000</td></tr></table><p class='ex-why'>支払時は「借方 前払金/貸方 現金」。受取時に前払金を消す。</p></div></details></div>
+<div class='sw-ex'><div class='sw-ex-q'><span class='no'>7</span><p>仕入割戻30,000円の通知を受け、買掛金から控除された。</p></div>
+<table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='blank'></td><td class='blank'></td><td class='blank'></td><td class='blank'></td></tr></table>
+<details class='ansbox'><summary>解答を見る</summary><div class='ansbox-body'><table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='dept'>買掛金</td><td class='amt'>¥30,000</td><td class='credt'>仕入割戻</td><td class='amt'>¥30,000</td></tr></table><p class='ex-why'>仕入割戻は売上原価から控除して表示。</p></div></details></div>
+<p class='swcat' id='sw-B'>B. 手形・電子記録債権<span class='swcount'>5問</span></p>
+<div class='sw-ex'><div class='sw-ex-q'><span class='no'>8</span><p>額面500,000円の受取手形を裏書譲渡し、買掛金の支払に充てた。</p></div>
+<table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='blank'></td><td class='blank'></td><td class='blank'></td><td class='blank'></td></tr></table>
+<details class='ansbox'><summary>解答を見る</summary><div class='ansbox-body'><table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='dept'>買掛金</td><td class='amt'>¥500,000</td><td class='credt'>受取手形裏書</td><td class='amt'>¥500,000</td></tr><tr><td class='dept'>受取手形裏書</td><td class='amt'>¥500,000</td><td class='credt'>受取手形</td><td class='amt'>¥500,000</td></tr></table><p class='ex-why'>対照勘定方式。縦形式でも両建てを同じ流れで。</p></div></details></div>
+<div class='sw-ex'><div class='sw-ex-q'><span class='no'>9</span><p>手形借入金として300,000円を借り入れ、当座預金に受け入れた。</p></div>
+<table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='blank'></td><td class='blank'></td><td class='blank'></td><td class='blank'></td></tr></table>
+<details class='ansbox'><summary>解答を見る</summary><div class='ansbox-body'><table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='dept'>当座預金</td><td class='amt'>¥300,000</td><td class='credt'>手形借入金</td><td class='amt'>¥300,000</td></tr></table><p class='ex-why'>手形貸付金はその逆(資産)。</p></div></details></div>
+<div class='sw-ex'><div class='sw-ex-q'><span class='no'>10</span><p>受取手形200,000円が不渡りとなり、拒絶証書作成費5,000円を当座預金で支払った。</p></div>
+<table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='blank'></td><td class='blank'></td><td class='blank'></td><td class='blank'></td></tr></table>
+<details class='ansbox'><summary>解答を見る</summary><div class='ansbox-body'><table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='dept'>不渡手形</td><td class='amt'>¥205,000</td><td class='credt'>受取手形</td><td class='amt'>¥200,000</td></tr><tr><td class='dept'></td><td class='amt'></td><td class='credt'>当座預金</td><td class='amt'>¥5,000</td></tr></table><p class='ex-why'>不渡手形=額面+拒絶証書作成費。</p></div></details></div>
+<div class='sw-ex'><div class='sw-ex-q'><span class='no'>11</span><p>不渡手形100,000円を裁判で全額回収し、当座預金に入金された。</p></div>
+<table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='blank'></td><td class='blank'></td><td class='blank'></td><td class='blank'></td></tr></table>
+<details class='ansbox'><summary>解答を見る</summary><div class='ansbox-body'><table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='dept'>当座預金</td><td class='amt'>¥100,000</td><td class='credt'>不渡手形</td><td class='amt'>¥100,000</td></tr></table><p class='ex-why'>回収できた場合の処理。</p></div></details></div>
+<div class='sw-ex'><div class='sw-ex-q'><span class='no'>12</span><p>売上600,000円を電子記録債権で受け取った。</p></div>
+<table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='blank'></td><td class='blank'></td><td class='blank'></td><td class='blank'></td></tr></table>
+<details class='ansbox'><summary>解答を見る</summary><div class='ansbox-body'><table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='dept'>電子記録債権</td><td class='amt'>¥600,000</td><td class='credt'>売上</td><td class='amt'>¥600,000</td></tr></table><p class='ex-why'>手形と同様に裏書・割引も可能。</p></div></details></div>
+<p class='swcat' id='sw-C'>C. 有価証券・固定資産<span class='swcount'>7問</span></p>
+<div class='sw-ex'><div class='sw-ex-q'><span class='no'>13</span><p>売買目的有価証券(帳簿価額800,000円)を900,000円で売却し、代金を当座預金に受け入れた。</p></div>
+<table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='blank'></td><td class='blank'></td><td class='blank'></td><td class='blank'></td></tr></table>
+<details class='ansbox'><summary>解答を見る</summary><div class='ansbox-body'><table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='dept'>当座預金</td><td class='amt'>¥900,000</td><td class='credt'>有価証券</td><td class='amt'>¥800,000</td></tr><tr><td class='dept'></td><td class='amt'></td><td class='credt'>有価証券売却益</td><td class='amt'>¥100,000</td></tr></table><p class='ex-why'>売却損益=売却代金−帳簿価額。営業外損益に表示。</p></div></details></div>
+<div class='sw-ex'><div class='sw-ex-q'><span class='no'>14</span><p>備品300,000円を現金で購入し、取付費10,000円を現金で支払った。</p></div>
+<table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='blank'></td><td class='blank'></td><td class='blank'></td><td class='blank'></td></tr></table>
+<details class='ansbox'><summary>解答を見る</summary><div class='ansbox-body'><table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='dept'>備品</td><td class='amt'>¥310,000</td><td class='credt'>現金</td><td class='amt'>¥310,000</td></tr></table><p class='ex-why'>取付費などの付随費用も取得価額に加算。</p></div></details></div>
+<div class='sw-ex'><div class='sw-ex-q'><span class='no'>15</span><p>建物1,200,000円を10年間で定率法(償却率0.200)により償却した(期首取得・間接法)。</p></div>
+<table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='blank'></td><td class='blank'></td><td class='blank'></td><td class='blank'></td></tr></table>
+<details class='ansbox'><summary>解答を見る</summary><div class='ansbox-body'><table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='dept'>減価償却費</td><td class='amt'>¥240,000</td><td class='credt'>減価償却累計額</td><td class='amt'>¥240,000</td></tr></table><p class='ex-why'>1,200,000×0.200=240,000(残存価額ゼロ前提)。</p></div></details></div>
+<div class='sw-ex'><div class='sw-ex-q'><span class='no'>16</span><p>機械装置600,000円を除却した(償却累計額250,000円済み)。</p></div>
+<table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='blank'></td><td class='blank'></td><td class='blank'></td><td class='blank'></td></tr></table>
+<details class='ansbox'><summary>解答を見る</summary><div class='ansbox-body'><table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='dept'>減価償却累計額</td><td class='amt'>¥250,000</td><td class='credt'>機械装置</td><td class='amt'>¥600,000</td></tr><tr><td class='dept'>固定資産除却損</td><td class='amt'>¥350,000</td><td class='credt'></td><td class='amt'></td></tr></table><p class='ex-why'>除却損=帳簿価額600,000−累計250,000=350,000(特別損失)。</p></div></details></div>
+<div class='sw-ex'><div class='sw-ex-q'><span class='no'>17</span><p>国庫補助金5,000,000円を受取り、圧縮記帳(直接控除方式)を行った。</p></div>
+<table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='blank'></td><td class='blank'></td><td class='blank'></td><td class='blank'></td></tr></table>
+<details class='ansbox'><summary>解答を見る</summary><div class='ansbox-body'><table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='dept'>圧縮損</td><td class='amt'>¥5,000,000</td><td class='credt'>国庫補助金</td><td class='amt'>¥5,000,000</td></tr></table><p class='ex-why'>建物計上後、同額を圧縮。BSは圧縮後の帳簿価額で表示。</p></div></details></div>
+<div class='sw-ex'><div class='sw-ex-q'><span class='no'>18</span><p>吸収合併により純資産の時価評価額800,000円を承継し、発行価額850,000円の株式を交付した。</p></div>
+<table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='blank'></td><td class='blank'></td><td class='blank'></td><td class='blank'></td></tr></table>
+<details class='ansbox'><summary>解答を見る</summary><div class='ansbox-body'><table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='dept'>諸資産</td><td class='amt'>¥800,000</td><td class='credt'>諸負債</td><td class='amt'>¥0</td></tr><tr><td class='dept'>のれん</td><td class='amt'>¥50,000</td><td class='credt'>資本金</td><td class='amt'>¥850,000</td></tr></table><p class='ex-why'>のれん=交付株式発行価額−純資産時価評価額。負債も引き継ぐ点に注意。</p></div></details></div>
+<div class='sw-ex'><div class='sw-ex-q'><span class='no'>19</span><p>創立費200,000円を支払った(繰延資産)。</p></div>
+<table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='blank'></td><td class='blank'></td><td class='blank'></td><td class='blank'></td></tr></table>
+<details class='ansbox'><summary>解答を見る</summary><div class='ansbox-body'><table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='dept'>創立費</td><td class='amt'>¥200,000</td><td class='credt'>現金</td><td class='amt'>¥200,000</td></tr></table><p class='ex-why'>5年以内均等償却(年40,000)。「借方 繰延資産償却費/貸方 創立費」。</p></div></details></div>
+<p class='swcat' id='sw-D'>D. 引当金・税金・株式会社<span class='swcount'>8問</span></p>
+<div class='sw-ex'><div class='sw-ex-q'><span class='no'>20</span><p>期末に商品保証引当金250,000円を設定した。</p></div>
+<table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='blank'></td><td class='blank'></td><td class='blank'></td><td class='blank'></td></tr></table>
+<details class='ansbox'><summary>解答を見る</summary><div class='ansbox-body'><table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='dept'>商品保証引当金繰入</td><td class='amt'>¥250,000</td><td class='credt'>商品保証引当金</td><td class='amt'>¥250,000</td></tr></table><p class='ex-why'>繰入額は販売費および一般管理費表示。</p></div></details></div>
+<div class='sw-ex'><div class='sw-ex-q'><span class='no'>21</span><p>期中に保証修理を実施し、修理費60,000円を現金で支払った(引当金残高あり)。</p></div>
+<table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='blank'></td><td class='blank'></td><td class='blank'></td><td class='blank'></td></tr></table>
+<details class='ansbox'><summary>解答を見る</summary><div class='ansbox-body'><table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='dept'>商品保証引当金</td><td class='amt'>¥60,000</td><td class='credt'>現金</td><td class='amt'>¥60,000</td></tr></table><p class='ex-why'>引当金から取り崩す。</p></div></details></div>
+<div class='sw-ex'><div class='sw-ex-q'><span class='no'>22</span><p>決算時に法人税等800,000円と事業税100,000円を計上した。</p></div>
+<table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='blank'></td><td class='blank'></td><td class='blank'></td><td class='blank'></td></tr></table>
+<details class='ansbox'><summary>解答を見る</summary><div class='ansbox-body'><table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='dept'>法人税等</td><td class='amt'>¥800,000</td><td class='credt'>未払法人税等</td><td class='amt'>¥800,000</td></tr><tr><td class='dept'>事業税</td><td class='amt'>¥100,000</td><td class='credt'>事業税引当金</td><td class='amt'>¥100,000</td></tr></table><p class='ex-why'>事業税は税引前純利益から控除して当期純利益へ。</p></div></details></div>
+<div class='sw-ex'><div class='sw-ex-q'><span class='no'>23</span><p>募集設立の払込が完了し、資本金10,000,000円の登記をした。</p></div>
+<table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='blank'></td><td class='blank'></td><td class='blank'></td><td class='blank'></td></tr></table>
+<details class='ansbox'><summary>解答を見る</summary><div class='ansbox-body'><table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='dept'>株式申込証拠金</td><td class='amt'>¥10,000,000</td><td class='credt'>資本金</td><td class='amt'>¥10,000,000</td></tr></table><p class='ex-why'>払込額の1/2以上を資本金とする指示があれば残りを資本準備金へ。</p></div></details></div>
+<div class='sw-ex'><div class='sw-ex-q'><span class='no'>24</span><p>帳簿価額350,000円の自己株式を発行価額400,000円で処分した。</p></div>
+<table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='blank'></td><td class='blank'></td><td class='blank'></td><td class='blank'></td></tr></table>
+<details class='ansbox'><summary>解答を見る</summary><div class='ansbox-body'><table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='dept'>当座預金</td><td class='amt'>¥400,000</td><td class='credt'>自己株式</td><td class='amt'>¥350,000</td></tr><tr><td class='dept'></td><td class='amt'></td><td class='credt'>その他資本剰余金</td><td class='amt'>¥50,000</td></tr></table><p class='ex-why'>処分益はその他資本剰余金(損益ではない)。</p></div></details></div>
+<div class='sw-ex'><div class='sw-ex-q'><span class='no'>25</span><p>資本金1,000,000円を減額して自己株式600,000円を消却した。</p></div>
+<table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='blank'></td><td class='blank'></td><td class='blank'></td><td class='blank'></td></tr></table>
+<details class='ansbox'><summary>解答を見る</summary><div class='ansbox-body'><table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='dept'>資本金</td><td class='amt'>¥1,000,000</td><td class='credt'>自己株式</td><td class='amt'>¥600,000</td></tr><tr><td class='dept'></td><td class='amt'></td><td class='credt'>その他資本剰余金</td><td class='amt'>¥400,000</td></tr></table><p class='ex-why'>資本金減少額>自己株式帳簿価額→差額はその他資本剰余金。</p></div></details></div>
+<div class='sw-ex'><div class='sw-ex-q'><span class='no'>26</span><p>配当金300,000円の配当を決定した(利益準備金積立を含む)。</p></div>
+<table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='blank'></td><td class='blank'></td><td class='blank'></td><td class='blank'></td></tr></table>
+<details class='ansbox'><summary>解答を見る</summary><div class='ansbox-body'><table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='dept'>繰越利益剰余金</td><td class='amt'>¥330,000</td><td class='credt'>未払配当金</td><td class='amt'>¥300,000</td></tr><tr><td class='dept'></td><td class='amt'></td><td class='credt'>利益準備金</td><td class='amt'>¥30,000</td></tr></table><p class='ex-why'>利益準備金=配当額の1/10(資本金の1/4まで)。</p></div></details></div>
+<div class='sw-ex'><div class='sw-ex-q'><span class='no'>27</span><p>決算時に仮受消費税50,000円・仮払消費税30,000円を相殺した。</p></div>
+<table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='blank'></td><td class='blank'></td><td class='blank'></td><td class='blank'></td></tr></table>
+<details class='ansbox'><summary>解答を見る</summary><div class='ansbox-body'><table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='dept'>仮受消費税</td><td class='amt'>¥50,000</td><td class='credt'>仮払消費税</td><td class='amt'>¥30,000</td></tr><tr><td class='dept'></td><td class='amt'></td><td class='credt'>未仮納消費税</td><td class='amt'>¥20,000</td></tr></table><p class='ex-why'>差額20,000は未仮納消費税。納付時「借方 未仮納消費税/貸方 現金」。</p></div></details></div>
+<p class='swcat' id='sw-E'>E. リース・外貨・連結・本支店<span class='swcount'>5問</span></p>
+<div class='sw-ex'><div class='sw-ex-q'><span class='no'>28</span><p>リース料総額440,000円・見積現金購入価額400,000円のファイナンス・リースを開始した(利子込み法)。</p></div>
+<table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='blank'></td><td class='blank'></td><td class='blank'></td><td class='blank'></td></tr></table>
+<details class='ansbox'><summary>解答を見る</summary><div class='ansbox-body'><table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='dept'>リース資産</td><td class='amt'>¥440,000</td><td class='credt'>リース債務</td><td class='amt'>¥440,000</td></tr></table><p class='ex-why'>利子込み法はリース料総額。利子抜き法なら400,000。</p></div></details></div>
+<div class='sw-ex'><div class='sw-ex-q'><span class='no'>29</span><p>外貨建買掛金(帳簿価額900,000円)を決算日レートで換算したところ920,000円となった。</p></div>
+<table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='blank'></td><td class='blank'></td><td class='blank'></td><td class='blank'></td></tr></table>
+<details class='ansbox'><summary>解答を見る</summary><div class='ansbox-body'><table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='dept'>為替差損</td><td class='amt'>¥20,000</td><td class='credt'>買掛金</td><td class='amt'>¥20,000</td></tr></table><p class='ex-why'>円安で負債の円貨額が増加→為替差損(営業外費用)。</p></div></details></div>
+<div class='sw-ex'><div class='sw-ex-q'><span class='no'>30</span><p>子会社株式500,000円で時価評価後純資産600,000円の子会社を100%取得した。</p></div>
+<table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='blank'></td><td class='blank'></td><td class='blank'></td><td class='blank'></td></tr></table>
+<details class='ansbox'><summary>解答を見る</summary><div class='ansbox-body'><table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='dept'>子会社資本金・利益剰余金</td><td class='amt'>¥600,000</td><td class='credt'>子会社株式</td><td class='amt'>¥500,000</td></tr><tr><td class='dept'></td><td class='amt'></td><td class='credt'>その他資本剰余金</td><td class='amt'>¥100,000</td></tr></table><p class='ex-why'>取得価額<時価評価後純資産→負ののれん(その他資本剰余金)。</p></div></details></div>
+<div class='sw-ex'><div class='sw-ex-q'><span class='no'>31</span><p>本店が支店へ商品200,000円を送付した(本店帳簿)。</p></div>
+<table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='blank'></td><td class='blank'></td><td class='blank'></td><td class='blank'></td></tr></table>
+<details class='ansbox'><summary>解答を見る</summary><div class='ansbox-body'><table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='dept'>支店</td><td class='amt'>¥200,000</td><td class='credt'>商品</td><td class='amt'>¥200,000</td></tr></table><p class='ex-why'>支店帳簿では「借方 仕入/貸方 本店」。</p></div></details></div>
+<div class='sw-ex'><div class='sw-ex-q'><span class='no'>32</span><p>連結決算でグループ内売上400,000円と、期末在庫に含まれる未実現利益50,000円を消去した(ダウンストリーム)。</p></div>
+<table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='blank'></td><td class='blank'></td><td class='blank'></td><td class='blank'></td></tr></table>
+<details class='ansbox'><summary>解答を見る</summary><div class='ansbox-body'><table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='dept'>売上</td><td class='amt'>¥400,000</td><td class='credt'>仕入</td><td class='amt'>¥400,000</td></tr><tr><td class='dept'>仕入</td><td class='amt'>¥50,000</td><td class='credt'>商品</td><td class='amt'>¥50,000</td></tr></table><p class='ex-why'>グループ内売上・仕入の相殺+未実現利益の消去。</p></div></details></div>
+<p class='swcat' id='sw-F'>F. 工業簿記<span class='swcount'>8問</span></p>
+<div class='sw-ex'><div class='sw-ex-q'><span class='no'>33</span><p>材料400,000円を掛けで購入し、引取運賃10,000円を現金で支払った。</p></div>
+<table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='blank'></td><td class='blank'></td><td class='blank'></td><td class='blank'></td></tr></table>
+<details class='ansbox'><summary>解答を見る</summary><div class='ansbox-body'><table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='dept'>材料</td><td class='amt'>¥410,000</td><td class='credt'>買掛金</td><td class='amt'>¥400,000</td></tr><tr><td class='dept'></td><td class='amt'></td><td class='credt'>現金</td><td class='amt'>¥10,000</td></tr></table><p class='ex-why'>引取運賃は材料の取得価額に加算。</p></div></details></div>
+<div class='sw-ex'><div class='sw-ex-q'><span class='no'>34</span><p>材料を出庫した(直接材料費250,000円・間接材料費50,000円)。</p></div>
+<table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='blank'></td><td class='blank'></td><td class='blank'></td><td class='blank'></td></tr></table>
+<details class='ansbox'><summary>解答を見る</summary><div class='ansbox-body'><table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='dept'>製造</td><td class='amt'>¥250,000</td><td class='credt'>材料</td><td class='amt'>¥300,000</td></tr><tr><td class='dept'>製造間接費</td><td class='amt'>¥50,000</td><td class='credt'></td><td class='amt'></td></tr></table><p class='ex-why'>間接費は製造間接費経由(製造へ直入れは誤り)。</p></div></details></div>
+<div class='sw-ex'><div class='sw-ex-q'><span class='no'>35</span><p>賃金700,000円を当座預金で支払った。</p></div>
+<table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='blank'></td><td class='blank'></td><td class='blank'></td><td class='blank'></td></tr></table>
+<details class='ansbox'><summary>解答を見る</summary><div class='ansbox-body'><table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='dept'>賃金</td><td class='amt'>¥700,000</td><td class='credt'>当座預金</td><td class='amt'>¥700,000</td></tr></table><p class='ex-why'>支払額を賃金勘定の借方に。消費は賦課賃金経由。</p></div></details></div>
+<div class='sw-ex'><div class='sw-ex-q'><span class='no'>36</span><p>直接労務費580,000円・間接労務費70,000円を消費した。</p></div>
+<table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='blank'></td><td class='blank'></td><td class='blank'></td><td class='blank'></td></tr></table>
+<details class='ansbox'><summary>解答を見る</summary><div class='ansbox-body'><table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='dept'>製造</td><td class='amt'>¥580,000</td><td class='credt'>賦課賃金</td><td class='amt'>¥650,000</td></tr><tr><td class='dept'>製造間接費</td><td class='amt'>¥70,000</td><td class='credt'></td><td class='amt'></td></tr></table><p class='ex-why'>消費額は賦課賃金へ振替。</p></div></details></div>
+<div class='sw-ex'><div class='sw-ex-q'><span class='no'>37</span><p>当月完成品900,000円を受入れた。</p></div>
+<table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='blank'></td><td class='blank'></td><td class='blank'></td><td class='blank'></td></tr></table>
+<details class='ansbox'><summary>解答を見る</summary><div class='ansbox-body'><table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='dept'>製品</td><td class='amt'>¥900,000</td><td class='credt'>製造</td><td class='amt'>¥900,000</td></tr></table><p class='ex-why'>販売時は「借方 売上原価/貸方 製品」。</p></div></details></div>
+<div class='sw-ex'><div class='sw-ex-q'><span class='no'>38</span><p>期末に材料を締め切った(期末材料棚卸高120,000円)。</p></div>
+<table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='blank'></td><td class='blank'></td><td class='blank'></td><td class='blank'></td></tr></table>
+<details class='ansbox'><summary>解答を見る</summary><div class='ansbox-body'><table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='dept'>繰越材料</td><td class='amt'>¥120,000</td><td class='credt'>材料</td><td class='amt'>¥120,000</td></tr></table><p class='ex-why'>費目別計算の締切仕訳。</p></div></details></div>
+<div class='sw-ex'><div class='sw-ex-q'><span class='no'>39</span><p>製造間接費を予定配賦率で配賦した(配賦額180,000円)。</p></div>
+<table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='blank'></td><td class='blank'></td><td class='blank'></td><td class='blank'></td></tr></table>
+<details class='ansbox'><summary>解答を見る</summary><div class='ansbox-body'><table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='dept'>製造</td><td class='amt'>¥180,000</td><td class='credt'>製造間接費</td><td class='amt'>¥180,000</td></tr></table><p class='ex-why'>実際発生額との差は期末に配賦差異として把握。</p></div></details></div>
+<div class='sw-ex'><div class='sw-ex-q'><span class='no'>40</span><p>工場の当期総製造費用800,000円を本社へ振替えた(決算時・工場帳簿)。</p></div>
+<table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='blank'></td><td class='blank'></td><td class='blank'></td><td class='blank'></td></tr></table>
+<details class='ansbox'><summary>解答を見る</summary><div class='ansbox-body'><table class='sw'><tr><th class='dh' colspan='2'>借方</th><th class='ch' colspan='2'>貸方</th></tr><tr><td class='dept'>本社</td><td class='amt'>¥800,000</td><td class='credt'>製造</td><td class='amt'>¥800,000</td></tr></table><p class='ex-why'>本社帳簿では「借方 売上原価/貸方 工場」。</p></div></details></div>
+
+<div class="pager" data-pager></div>
+</main>
+<footer>
+<div class="fwrap">
+<div class="fcol fbrand">
+<p class="fb"><span class="flogo">簿</span>簿記2級 合格まとめノート</p>
+<p class="fs">商業簿記60点+工業簿記40点を「型」で積み上げる学習ノート。2026年11月時点の出題区分表に準拠(2027年3月試験まで適用)。</p>
+</div>
+<div class="fcol">
+<p class="fh">学習ページ</p>
+<p class="fs flinks"><a href="../index.html">ホーム</a><a href="../pages/exam.html">試験の全体像</a><a href="../pages/sho-boki-1.html">商業簿記①</a><a href="../pages/sho-boki-2.html">商業簿記②</a><a href="../pages/sho-boki-3.html">商業簿記③</a><a href="../pages/ko-boki-1.html">工業簿記①</a><a href="../pages/ko-boki-2.html">工業簿記②</a><a href="../pages/ko-boki-3.html">工業簿記③</a><a href="../pages/drill.html">実戦ドリル</a><a href="../pages/shiwake.html">仕訳問題集</a><a href="../pages/term-quiz.html">用語クイズ</a><a href="../pages/strategy.html">合格戦略</a><a href="../pages/glossary.html">用語集</a></p>
+</div>
+<div class="fcol">
+<p class="fh">ご注意</p>
+<p class="fs">本サイトは学習用のまとめです。仕訳・計算例は学習用の例示であり、実務の適用や最新の試験情報は必ず日本商工会議所の公式サイトでご確認ください。2027年4月以降は出題区分表の改定予定があります(2027年6月試験以降は新区分表を確認)。</p>
+</div>
+</div>
+<p class="fc">簿記2級 合格まとめノート — 学習用まとめサイト</p>
+</footer>
+<script src="../js/common.js"></script>
+</body>
+</html>

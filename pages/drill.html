@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>実戦ドリル | 簿記2級 合格まとめノート</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<div class="topbar">
+<h1>簿記2級 合格まとめノート</h1>
+<p>商業簿記・工業簿記の論点を「仕訳・公式・ひっかけポイント」で整理した学習サイト(日商簿記2級 / 2026年11月時点の区分表に準拠)</p>
+</div>
+<nav class="tabs" data-root="../" data-current="pages/drill.html"></nav>
+<main>
+<nav class="crumb"><a href="../index.html">ホーム</a> › 実戦ドリル</nav>
+<h2><span class="chip p">実戦ドリル</span> 問題を解いてその場で採点(仕訳・択一)</h2>
+<p class="lead">アプリ風のドリルモード。本試験の答案形式どおり<b>借方|貸方を横並びで入力</b>(科目を選択+金額を入力)するか、<b>4択</b>で解答 → その場で採点・解説・連続正解数をチェック。範囲を絞って反復練習にどうぞ。iPhoneからは仕訳入力欄を横にスライドできます。</p>
+
+<div class="card pla">
+<div class="qmtabs">
+<button id="mode-sw" class="on">📝 仕訳ドリル(入力式・21問)</button>
+<button id="mode-qa">🧠 択一ドリル(4択・30問)</button>
+</div>
+
+<div id="sw-box">
+<div class="qsettings">
+<label>出題範囲</label>
+<select id="sw-cat">
+<option value="all">商業簿記+工業簿記(ランダム)</option>
+<option value="商">商業簿記のみ</option>
+<option value="工">工業簿記のみ</option>
+</select>
+<button id="sw-start" class="btn primary">▶ スタート</button>
+</div>
+<div id="sw-play"></div>
+</div>
+
+<div id="qa-box" style="display:none">
+<div class="qsettings">
+<label>出題範囲</label>
+<select id="qa-cat">
+<option value="all">全部(ランダム)</option>
+<option value="商">商業簿記のみ</option>
+<option value="工">工業簿記のみ</option>
+<option value="計">計算問題のみ</option>
+</select>
+<button id="qa-start" class="btn primary">▶ スタート</button>
+</div>
+<div id="qa-play"></div>
+</div>
+</div>
+
+<div class="tip">💡 <b>使い方のコツ</b>:①まず商業簿記・工業簿記を1周 → ②まちがえた問題だけ再挑戦 → ③連続正解10問を目指す。金額は「1,000」「1,000円」どちらの入力でも採点できます。</div>
+<div class="pager" data-pager></div>
+</main>
+<footer>
+<div class="fwrap">
+<div class="fcol fbrand">
+<p class="fb"><span class="flogo">簿</span>簿記2級 合格まとめノート</p>
+<p class="fs">商業簿記60点+工業簿記40点を「型」で積み上げる学習ノート。2026年11月時点の出題区分表に準拠(2027年3月試験まで適用)。</p>
+</div>
+<div class="fcol">
+<p class="fh">学習ページ</p>
+<p class="fs flinks"><a href="../index.html">ホーム</a><a href="../pages/exam.html">試験の全体像</a><a href="../pages/sho-boki-1.html">商業簿記①</a><a href="../pages/sho-boki-2.html">商業簿記②</a><a href="../pages/sho-boki-3.html">商業簿記③</a><a href="../pages/ko-boki-1.html">工業簿記①</a><a href="../pages/ko-boki-2.html">工業簿記②</a><a href="../pages/ko-boki-3.html">工業簿記③</a><a href="../pages/drill.html">実戦ドリル</a><a href="../pages/shiwake.html">仕訳問題集</a><a href="../pages/term-quiz.html">用語クイズ</a><a href="../pages/strategy.html">合格戦略</a><a href="../pages/glossary.html">用語集</a></p>
+</div>
+<div class="fcol">
+<p class="fh">ご注意</p>
+<p class="fs">本サイトは学習用のまとめです。仕訳・計算例は学習用の例示であり、実務の適用や最新の試験情報は必ず日本商工会議所の公式サイトでご確認ください。2027年4月以降は出題区分表の改定予定があります(2027年6月試験以降は新区分表を確認)。</p>
+</div>
+</div>
+<p class="fc">簿記2級 合格まとめノート — 学習用まとめサイト</p>
+</footer>
+<script src="../js/common.js"></script>
+<script src="../js/quiz.js"></script>
+</body>
+</html>

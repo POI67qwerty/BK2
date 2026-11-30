@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>工業簿記③ 標準原価・CVP | 簿記2級 合格まとめノート</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<div class="topbar">
+<h1>簿記2級 合格まとめノート</h1>
+<p>商業簿記・工業簿記の論点を「仕訳・公式・ひっかけポイント」で整理した学習サイト(日商簿記2級 / 2026年11月時点の区分表に準拠)</p>
+</div>
+<nav class="tabs" data-root="../" data-current="pages/ko-boki-3.html"></nav>
+<main>
+<nav class="crumb"><a href="../index.html">ホーム</a> › 工業簿記③ 標準原価・CVP</nav>
+<h2><span class="chip i">工業簿記③</span> 標準原価計算・直接原価計算・CVP分析(第5問=12点)</h2>
+<p class="lead">第5問は<b>公式を覚えれば機械的に解ける</b>固定パターン。この章の公式を完璧にすれば12点満点も狙えます。</p>
+<div class="chips">
+<a href="#k3-hyojun">標準原価計算(差異分析)</a><a href="#k3-chokusetsu">直接原価計算</a><a href="#k3-cvp">CVP分析</a>
+</div>
+
+<div class="card ind" id="k3-hyojun">
+<div class="cardhead"><h3>標準原価計算(材料費・労務費・製造間接費の差異)</h3><span class="freq s3">頻出★★★</span></div>
+<p>標準原価と実際原価の差=原価差異。<b>不利差異(実際が大きい)は借方、有利差異は貸方</b>。</p>
+<div class="formula"><b>材料費差異</b>:総差異 = 標準材料費 − 実際材料費<br>　価格差異 =(標準価格 − 実際価格)× 実際消費量<br>　数量差異 =(標準消費量 − 実際消費量)× 標準価格<br><b>労務費差異</b>:賃率差異 =(標準賃率 − 実際賃率)× 実際作業時間<br>　時間差異 =(標準作業時間 − 実際作業時間)× 標準賃率</div>
+<div class="example">
+<div class="ex-head"><span class="ex-tag">例題</span><b>材料費差異を「分解して」答える</b></div>
+<div class="ex-body">
+<p class="ex-q">標準消費量400個(標準価格50円/個)、実際消費量420個(実際価格48円/個)。材料費差異の総差異・価格差異・数量差異を答えなさい。</p>
+<details class="ansbox"><summary>解答・解説を見る</summary>
+<div class="ansbox-body">
+<ol class="ex-step">
+<li>標準材料費と実際材料費を並べて書き、総差異を先に求める</li>
+<li>価格差異:「(標準価格 − 実際価格)× 実際消費量」— 値段のぶれを<b>実際の量</b>で評価</li>
+<li>数量差異:「(標準消費量 − 実際消費量)× 標準価格」— 量のぶれを<b>標準の値段</b>で評価</li>
+<li>差異の方向(有利/不利)を判定:実際>標準なら不利</li>
+</ol>
+<div class="formula">標準材料費 = 400 × 50 = 20,000円　/　実際材料費 = 420 × 48 = 20,160円<br>総差異 = 20,000 − 20,160 = <b>160円 不利</b><br>価格差異 =(50 − 48)× 420 = <b>840円 有利</b>(実際価格のほうが安い)<br>数量差異 =(400 − 420)× 50 = <b>1,000円 不利</b>(実際の消費が多い)<br>確認:有利840 − 不利1,000 = 不利160円 ✓</div>
+<p class="ex-ans">総差異160円不利 = 価格差異840円有利 + 数量差異1,000円不利</p>
+<p class="ex-why">有利差異と不利差異が<b>混在する問題</b>は本試験の定番。「価格は実際の量×、数量は標準の価格×」という掛け合わせのルールが崩れると差異が合わなくなります。最後に必ず「有利−不利=総差異」で検算。</p>
+</div>
+</details>
+</div>
+</div>
+
+<h4>例題(材料費・労務費の差異)</h4>
+<table class="tbl">
+<tr><th></th><th>標準</th><th>実際</th><th>差異</th></tr>
+<tr><td>材料費</td><td class="num">500kg×80円=40,000</td><td class="num">480kg×85円=40,800</td><td class="num">価格差異(80−85)×480=<b>2,400円 不利</b><br>数量差異(500−480)×80=<b>1,600円 有利</b><br>総差異=<b>800円 不利</b></td></tr>
+<tr><td>労務費</td><td class="num">300時間×1,200円=360,000</td><td class="num">320時間×1,100円=352,000</td><td class="num">賃率差異(1,200−1,100)×320=<b>32,000円 有利</b><br>時間差異(300−320)×1,200=<b>24,000円 不利</b><br>総差異=<b>8,000円 有利</b></td></tr>
+</table>
+<h4>製造間接費差異(シュラッター図による3分法)</h4>
+<div class="formula">標準配賦率 =(固定費予算 + 変動費率×標準操業度)÷ 標準操業度<br><b>予算差異</b> = 実際発生額 − 実際操業度の許容予算額(固定費予算+変動費率×実際操業度)<br><b>操業度差異</b> = 固定費標準配賦率 ×(標準操業度 − 実際作業時間)<br><b>能率差異</b> = 標準配賦率 ×(実際作業時間 − 標準作業時間)</div>
+<h4>例題(3分法)</h4>
+<p>標準操業度(正常操業度)1,000時間、固定費予算200,000円、変動費率50円/時間 → 標準配賦率250円/時間。実際操業度900時間、実際発生額255,000円(固定費210,000円+変動費45,000円)、標準作業時間850時間。</p>
+<table class="tbl">
+<tr><th>差異</th><th>計算</th><th>金額</th></tr>
+<tr><td>予算差異</td><td class="num">255,000 −(200,000+50×900)</td><td class="num">10,000円 不利</td></tr>
+<tr><td>操業度差異</td><td class="num">200×(1,000−900)</td><td class="num">20,000円 不利</td></tr>
+<tr><td>能率差異</td><td class="num">250×(900−850)</td><td class="num">12,500円 不利</td></tr>
+<tr><td><b>総差異</b></td><td class="num">250×850 − 255,000</td><td class="num"><b>42,500円 不利</b></td></tr>
+</table>
+<div class="tip">💡 <b>4分法</b>は予算差異を「変動費予算差異(変動費率×実際操業度−実際変動費)」と「固定費予算差異(固定費予算−実際固定費)」に分ける(上の例では変動費0円有利/不利なし・固定費10,000円不利)。操業度差異と能率差異は3分法と同じ。</div>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">製造</td><td class="amt">¥212,500</td><td class="credt">製造間接費</td><td class="amt">¥212,500</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 標準原価による配賦(実際発生額255,000円と比べ借方残42,500円=不利差異)</td></tr>
+<tr><td class="dept">製造間接費配賦差異</td><td class="amt">¥42,500</td><td class="credt">製造間接費</td><td class="amt">¥42,500</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 期末:差異の把握。処理は「売上原価に賦課」or「翌期に繰り越す」(製造間接費の予定配賦と同じ)</td></tr>
+</table>
+</div>
+
+<div class="card ind" id="k3-chokusetsu">
+<div class="cardhead"><h3>直接原価計算</h3><span class="freq s2">頻出★★</span></div>
+<p>原価を<b>変動費と固定費に分け</b>、限界利益を計算する。期末在庫には<b>変動費のみ</b>を含め、固定製造間接費は期間費用として当期に計上。</p>
+<table class="tbl">
+<tr><th>項目</th><th>金額</th></tr>
+<tr><td>売上高</td><td class="num">1,000,000</td></tr>
+<tr><td>変動費(変動売上原価550,000+変動販売費50,000)</td><td class="num">(600,000)</td></tr>
+<tr><td><b>限界利益</b>(限界利益率40%)</td><td class="num"><b>400,000</b></td></tr>
+<tr><td>固定費(固定売上原価180,000+固定販売費120,000)</td><td class="num">(300,000)</td></tr>
+<tr><td><b>当期純利益</b></td><td class="num"><b>100,000</b></td></tr>
+</table>
+<div class="warn">⚠️ 直接原価計算の損益計算書では「限界利益」に注目。<b>全部原価計算と利益が異なる</b>のは期末在庫に固定費を含めないため。営業利益ではなく「限界利益」「当期純利益」の呼び方に注意。</div>
+</div>
+
+<div class="card ind" id="k3-cvp">
+<div class="cardhead"><h3>CVP分析(損益分岐点分析)</h3><span class="freq s3">頻出★★★</span></div>
+<div class="formula"><b>損益分岐点売上高</b> = 固定費 ÷ 限界利益率<br><b>損益分岐点販売量</b> = 固定費 ÷ 単位当たり限界利益<br><b>目標利益達成売上高</b> =(固定費 + 目標利益)÷ 限界利益率<br>税引後目標利益なら =(固定費 + 目標利益÷(1−税率))÷ 限界利益率<br><b>安全余裕率</b> =(売上高 − 損益分岐点売上高)÷ 売上高</div>
+<h4>例題</h4>
+<p>売上高1,000,000円、変動費600,000円、固定費300,000円(限界利益率=400,000÷1,000,000=40%)。</p>
+<ul>
+<li>損益分岐点売上高 = 300,000 ÷ 40% = <b>750,000円</b></li>
+<li>損益分岐点販売量(単価100円・単位当たり限界利益40円なら)= 300,000 ÷ 40 = <b>7,500個</b></li>
+<li>目標利益150,000円 → 必要売上高 =(300,000+150,000)÷40% = <b>1,125,000円</b></li>
+<li>安全余裕率 =(1,000,000−750,000)÷1,000,000 = <b>25%</b></li>
+</ul>
+<div class="tip">💡 変動費率 = 変動費÷売上高。限界利益率 = 1−変動費率。問題文中の数値を「売上・変動費・固定費」に即座に分解する練習をすれば、第5問は時間半分で解けます。</div>
+
+<div class="example">
+<div class="ex-head"><span class="ex-tag">例題</span><b>損益分岐点・必要売上高・安全余裕率</b></div>
+<div class="ex-body">
+<p class="ex-q">製品の販売単価は1,000円、変動費率は60%、固定費は480,000円。<br>(1)損益分岐点売上高 (2)目標利益160,000円を達成するのに必要な販売量 (3)売上高1,500,000円のときの安全余裕率 を答えなさい。</p>
+<details class="ansbox"><summary>解答・解説を見る</summary>
+<div class="ansbox-body">
+<ol class="ex-step">
+<li>まず限界利益率を確認する:1 − 変動費率</li>
+<li>損益分岐点売上高 = 固定費 ÷ 限界利益率</li>
+<li>必要売上高 =(固定費 + 目標利益)÷ 限界利益率 → 販売単価で割って販売量に変換</li>
+<li>安全余裕率 =(売上高 − 損益分岐点売上高)÷ 売上高</li>
+</ol>
+<div class="formula">限界利益率 = 1 − 0.6 = 40%<br>(1)損益分岐点売上高 = 480,000 ÷ 0.4 = <b>1,200,000円</b><br>(2)必要売上高 =(480,000 + 160,000)÷ 0.4 = 1,600,000円 → 販売量 = 1,600,000 ÷ 1,000 = <b>1,600個</b><br>(3)安全余裕率 =(1,500,000 − 1,200,000)÷ 1,500,000 = <b>20%</b></div>
+<p class="ex-ans">(1)1,200,000円 (2)1,600個 (3)20%</p>
+<p class="ex-why">「販売単価が与えられている」= 販売量での解答を要求するサイン。安全余裕率は「売上が分岐点より何%上にあるか」= 売上が何%落ちたら赤字になるかの逆指標。この3つは第5問の最頻出セットです。</p>
+</div>
+</details>
+</div>
+</div>
+</div>
+<div class="pager" data-pager></div>
+</main>
+<footer>
+<div class="fwrap">
+<div class="fcol fbrand">
+<p class="fb"><span class="flogo">簿</span>簿記2級 合格まとめノート</p>
+<p class="fs">商業簿記60点+工業簿記40点を「型」で積み上げる学習ノート。2026年11月時点の出題区分表に準拠(2027年3月試験まで適用)。</p>
+</div>
+<div class="fcol">
+<p class="fh">学習ページ</p>
+<p class="fs flinks"><a href="../index.html">ホーム</a><a href="../pages/exam.html">試験の全体像</a><a href="../pages/sho-boki-1.html">商業簿記①</a><a href="../pages/sho-boki-2.html">商業簿記②</a><a href="../pages/sho-boki-3.html">商業簿記③</a><a href="../pages/ko-boki-1.html">工業簿記①</a><a href="../pages/ko-boki-2.html">工業簿記②</a><a href="../pages/ko-boki-3.html">工業簿記③</a><a href="../pages/drill.html">実戦ドリル</a><a href="../pages/shiwake.html">仕訳問題集</a><a href="../pages/term-quiz.html">用語クイズ</a><a href="../pages/strategy.html">合格戦略</a><a href="../pages/glossary.html">用語集</a></p>
+</div>
+<div class="fcol">
+<p class="fh">ご注意</p>
+<p class="fs">本サイトは学習用のまとめです。仕訳・計算例は学習用の例示であり、実務の適用や最新の試験情報は必ず日本商工会議所の公式サイトでご確認ください。2027年4月以降は出題区分表の改定予定があります(2027年6月試験以降は新区分表を確認)。</p>
+</div>
+</div>
+<p class="fc">簿記2級 合格まとめノート — 学習用まとめサイト</p>
+</footer>
+<script src="../js/common.js"></script>
+
+</body>
+</html>

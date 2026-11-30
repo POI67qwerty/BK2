@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>工業簿記① 基礎・費目別 | 簿記2級 合格まとめノート</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<div class="topbar">
+<h1>簿記2級 合格まとめノート</h1>
+<p>商業簿記・工業簿記の論点を「仕訳・公式・ひっかけポイント」で整理した学習サイト(日商簿記2級 / 2026年11月時点の区分表に準拠)</p>
+</div>
+<nav class="tabs" data-root="../" data-current="pages/ko-boki-1.html"></nav>
+<main>
+<nav class="crumb"><a href="../index.html">ホーム</a> › 工業簿記① 基礎・費目別</nav>
+<h2><span class="chip i">工業簿記①</span> 原価の流れと費目別計算(第4問(1)=12点)</h2>
+<p class="lead">工業簿記は「原価が材料から製品へ流れていく」様子を追う簿記。<b>仕訳の型が少なく</b>、型を覚えれば最も点が取りやすい科目です。</p>
+<div class="chips">
+<a href="#k1-nagare">原価計算の全体像</a><a href="#k1-shiwake">費目別計算の仕訳</a><a href="#k1-honsha">本社工場会計</a><a href="#k1-hokokusho">製造原価報告書</a>
+</div>
+
+<div class="card ind" id="k1-nagare">
+<div class="cardhead"><h3>原価計算の全体像(3段階の流れ)</h3><span class="freq s3">必須知識</span></div>
+<ol class="steps">
+<li><b>費目別計算</b>:原価を材料費・労務費・経費の3つに分ける(材料費:買入品・素材費など/労務費:賃金・給料・法定福利費/経費:減価償却費・電力料など)</li>
+<li><b>部門別計算</b>:原価を製造部門と補助部門に配賦する(第4問(2))</li>
+<li><b>製品別計算</b>:個別原価計算(受注生産)/総合原価計算(量産)で完成品原価を求める(第4問(2))</li>
+</ol>
+<div class="formula">原価 = <b>直接費</b>(直接材料費・直接労務費・直接経費:特定の製品に付けられる)+ <b>間接費</b>(間接材料費・間接労務費・間接経費=製造間接費:配賦が必要)</div>
+</div>
+
+<div class="card ind" id="k1-shiwake">
+<div class="cardhead"><h3>費目別計算の仕訳(第4問(1)の型集)</h3><span class="freq s3">頻出★★★</span></div>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">材料</td><td class="amt">¥800,000</td><td class="credt">買掛金</td><td class="amt">¥800,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 材料の購入(引取運賃などの諸掛は取得価額に加算)</td></tr>
+<tr><td class="dept">製造</td><td class="amt">¥500,000</td><td class="credt">材料</td><td class="amt">¥500,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 直接材料費の投入(材料出庫伝票による)</td></tr>
+<tr><td class="dept">製造間接費</td><td class="amt">¥80,000</td><td class="credt">材料</td><td class="amt">¥80,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 間接材料費(消耗品・副資材など)</td></tr>
+<tr><td class="dept">賃金</td><td class="amt">¥900,000</td><td class="credt">当座預金</td><td class="amt">¥900,000</td></tr>
+<tr><td class="dept">製造</td><td class="amt">¥600,000</td><td class="credt">賦課賃金</td><td class="amt">¥600,000</td></tr>
+<tr><td class="dept">製造間接費</td><td class="amt">¥150,000</td><td class="credt">賦課賃金</td><td class="amt">¥150,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 賃金の支払と消費(作業時間報告書で直接・間接を区分)。賃金勘定は「借方残=前払(翌期の支払)」「貸方残=未払」となる</td></tr>
+<tr><td class="dept">製造</td><td class="amt">¥120,000</td><td class="credt">未払経費</td><td class="amt">¥120,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 直接経費の計上(特許権使用料・型代など)。間接経費は「借方 製造間接費 / 貸方 諸経費」。減価償却費・電力料などは決算時に消費高を計算</td></tr>
+<tr><td class="dept">繰越材料</td><td class="amt">¥200,000</td><td class="credt">材料</td><td class="amt">¥200,000</td></tr>
+<tr><td class="dept">製品</td><td class="amt">¥1,200,000</td><td class="credt">製造</td><td class="amt">¥1,200,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 期末の材料締切と完成品の受入。販売時は「借方 売掛金 / 貸方 売上」+「借方 売上原価 / 貸方 製品」</td></tr>
+</table>
+<div class="tip">💡 「<b>賦課賃金</b>」は賃金の消費額を示す内部勘定。材料の直接費は「製造」へ、間接費は「製造間接費」へ。<b>間接費を製造に直接入れるのは誤り</b>なので注意。</div>
+
+<div class="example">
+<div class="ex-head"><span class="ex-tag">例題</span><b>賃金の支払・消費と月末残高の判定</b></div>
+<div class="ex-body">
+<p class="ex-q">当月の賃金支払高は900,000円(このうち100,000円は前月の未払分)。当月の賃金消費高は850,000円で、うち700,000円は直接労務費、150,000円は間接労務費。当月末の賃金勘定の残高とその意味を答えなさい。</p>
+<details class="ansbox"><summary>解答・解説を見る</summary>
+<div class="ansbox-body">
+<ol class="ex-step">
+<li>支払時:支払った金額を賃金勘定の借方に記入する</li>
+<li>消費時:直接労務費は「製造」、間接労務費は「製造間接費」へ振り替える</li>
+<li>賦課賃金を締め切って賃金勘定へ振り戻す</li>
+<li>賃金勘定の借方・貸方を比較して残高の意味を判定する</li>
+</ol>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">賃金</td><td class="amt">¥900,000</td><td class="credt">当座預金</td><td class="amt">¥900,000</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 支払時(前月未払分100,000円を含むので、支払額そのまま)</td></tr>
+<tr><td class="dept">製造</td><td class="amt">¥700,000</td><td class="credt">賦課賃金</td><td class="amt">¥850,000</td></tr>
+<tr><td class="dept">製造間接費</td><td class="amt">¥150,000</td><td class="credt"></td><td class="amt"></td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 消費時(作業時間報告書で直接・間接に区分)</td></tr>
+<tr><td class="dept">賦課賃金</td><td class="amt">¥850,000</td><td class="credt">賃金</td><td class="amt">¥850,000</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 賦課賃金の締切</td></tr>
+</table>
+<p class="ex-ans">賃金勘定は借方残50,000円 → <b>前払分(翌月に消費・支払が確定している分)</b></p>
+<p class="ex-why">賃金勘定の判定ルール:<b>借方残=前払</b>(支払が消費を上回った)、<b>貸方残=未払</b>(消費が支払を上回った)。もし消費高950,000円だったら貸方残50,000円となり「未払賃金」を計上(借方 賦課賃金→賃金の振替で貸方残が残る)。</p>
+</div>
+</details>
+</div>
+</div>
+</div>
+
+<div class="card ind" id="k1-honsha">
+<div class="cardhead"><h3>本社工場会計</h3><span class="freq s2">頻出★★</span></div>
+<p>本社は販売・資金管理、工場は原価計算を担当。<b>本社帳簿の「工場」勘定</b>と<b>工場帳簿の「本社」勘定</b>で取引を記録し、決算時に振り替える。</p>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">材料(工場帳簿)</td><td class="amt">¥600,000</td><td class="credt">本社(工場帳簿)</td><td class="amt">¥600,000</td></tr>
+<tr><td class="dept">工場(本社帳簿)</td><td class="amt">¥600,000</td><td class="credt">買掛金(本社帳簿)</td><td class="amt">¥600,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 工場が材料を購入し本社が支払いを担当した場合</td></tr>
+<tr><td class="dept">本社(工場帳簿)</td><td class="amt">¥900,000</td><td class="credt">製造(工場帳簿)</td><td class="amt">¥900,000</td></tr>
+<tr><td class="dept">売上原価(本社帳簿)</td><td class="amt">¥900,000</td><td class="credt">工場(本社帳簿)</td><td class="amt">¥900,000</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 決算時:工場の当期総製造費用900,000円を本社へ振替(本社勘定・工場勘定を相殺し、売上原価へ)</td></tr>
+</table>
+</div>
+
+<div class="card ind" id="k1-hokokusho">
+<div class="cardhead"><h3>製造原価報告書</h3><span class="freq s3">頻出★★★</span></div>
+<div class="formula">当期製品製造原価 = 材料期首棚卸高 + 当期材料仕入高 − 期末材料棚卸高(=当期材料費)<br>　　　　　　　　 + 労務費 + 経費(=当期総製造費用) + 期首仕掛品棚卸高 − 期末仕掛品棚卸高</div>
+<table class="tbl">
+<tr><th>項目</th><th>金額</th></tr>
+<tr><td>材料期首棚卸高</td><td class="num">50,000</td></tr>
+<tr><td>当期材料仕入高</td><td class="num">300,000</td></tr>
+<tr><td>期末材料棚卸高</td><td class="num">(60,000)</td></tr>
+<tr><td><b>当期材料費</b></td><td class="num"><b>290,000</b></td></tr>
+<tr><td>労務費</td><td class="num">180,000</td></tr>
+<tr><td>経費</td><td class="num">130,000</td></tr>
+<tr><td><b>当期総製造費用</b></td><td class="num"><b>600,000</b></td></tr>
+<tr><td>期首仕掛品棚卸高</td><td class="num">40,000</td></tr>
+<tr><td>期末仕掛品棚卸高</td><td class="num">(60,000)</td></tr>
+<tr><td><b>当期製品製造原価</b></td><td class="num"><b>580,000</b></td></tr>
+</table>
+<div class="warn">⚠️ 「仕入」と「材料仕入高」を混同しない(商業簿記と工業簿記で言葉が違う)。期末材料棚卸高・期末仕掛品棚卸高は<b>控除(マイナス)</b>。損益計算書に接続するときは「当期製品製造原価=売上原価の基礎」。</div>
+
+<div class="example">
+<div class="ex-head"><span class="ex-tag">例題</span><b>当期製品製造原価の計算</b></div>
+<div class="ex-body">
+<p class="ex-q">材料期首棚卸高80,000円、当期材料仕入高500,000円、期末材料棚卸高70,000円。労務費350,000円、経費180,000円。期首仕掛品棚卸高30,000円、期末仕掛品棚卸高50,000円。当期製品製造原価を答えなさい。</p>
+<details class="ansbox"><summary>解答・解説を見る</summary>
+<div class="ansbox-body">
+<ol class="ex-step">
+<li>当期材料費を計算する:材料期首棚卸高+当期材料仕入高−期末材料棚卸高</li>
+<li>当期総製造費用を計算する:当期材料費+労務費+経費</li>
+<li>仕掛品の増減を調整して当期製品製造原価を算定する</li>
+</ol>
+<div class="formula">当期材料費 = 80,000 + 500,000 − 70,000 = 510,000円<br>当期総製造費用 = 510,000 + 350,000 + 180,000 = 1,040,000円<br>当期製品製造原価 = 1,040,000 + 30,000 − 50,000 = 1,020,000円</div>
+<p class="ex-ans">当期製品製造原価 1,020,000円</p>
+<p class="ex-why">製造原価報告書は「材料→総製造費用→製品製造原価」の3段階で作る。<b>材料の締切(仕掛品ではない点)に注意</b>:材料は「当期材料費」を算定した後に締め切られる。期末仕掛品は「作りかけ」なので、その分だけ完成品の原価が減る(控除)。</p>
+</div>
+</details>
+</div>
+</div>
+</div>
+<div class="pager" data-pager></div>
+</main>
+<footer>
+<div class="fwrap">
+<div class="fcol fbrand">
+<p class="fb"><span class="flogo">簿</span>簿記2級 合格まとめノート</p>
+<p class="fs">商業簿記60点+工業簿記40点を「型」で積み上げる学習ノート。2026年11月時点の出題区分表に準拠(2027年3月試験まで適用)。</p>
+</div>
+<div class="fcol">
+<p class="fh">学習ページ</p>
+<p class="fs flinks"><a href="../index.html">ホーム</a><a href="../pages/exam.html">試験の全体像</a><a href="../pages/sho-boki-1.html">商業簿記①</a><a href="../pages/sho-boki-2.html">商業簿記②</a><a href="../pages/sho-boki-3.html">商業簿記③</a><a href="../pages/ko-boki-1.html">工業簿記①</a><a href="../pages/ko-boki-2.html">工業簿記②</a><a href="../pages/ko-boki-3.html">工業簿記③</a><a href="../pages/drill.html">実戦ドリル</a><a href="../pages/shiwake.html">仕訳問題集</a><a href="../pages/term-quiz.html">用語クイズ</a><a href="../pages/strategy.html">合格戦略</a><a href="../pages/glossary.html">用語集</a></p>
+</div>
+<div class="fcol">
+<p class="fh">ご注意</p>
+<p class="fs">本サイトは学習用のまとめです。仕訳・計算例は学習用の例示であり、実務の適用や最新の試験情報は必ず日本商工会議所の公式サイトでご確認ください。2027年4月以降は出題区分表の改定予定があります(2027年6月試験以降は新区分表を確認)。</p>
+</div>
+</div>
+<p class="fc">簿記2級 合格まとめノート — 学習用まとめサイト</p>
+</footer>
+<script src="../js/common.js"></script>
+
+</body>
+</html>
