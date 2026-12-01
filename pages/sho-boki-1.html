@@ -17,46 +17,112 @@
 <h2><span class="chip c">商業簿記①</span> 仕訳の基礎力(第1問=20点の生命線)</h2>
 <p class="lead">第1問(仕訳5題)・第4問(1)(工業簿記仕訳)と合わせて<b>32点</b>が仕訳問題。ここを固めるだけで合格率が激変します。</p>
 <div class="chips">
-<a href="#c1-shohin">商品売買</a><a href="#c1-syueki">収益認識</a><a href="#c1-tegata">手形・電子記録債権</a><a href="#c1-kaido">貸倒・引当金(債権)</a><a href="#c1-hosho">債務の保証</a><a href="#c1-quiz2">この章の要点クイズ</a>
+<a href="#c1-shohin">商品売買(用語と地図)</a><a href="#c1-sanbunpo">三分法</a><a href="#c1-genka">売上原価対立法</a><a href="#c1-modaoshi">減耗・評価損</a><a href="#c1-syueki">収益認識</a><a href="#c1-tegata">手形・電子記録債権</a><a href="#c1-kaido">貸倒・引当金(債権)</a><a href="#c1-hosho">債務の保証</a><a href="#c1-quiz2">要点クイズ</a>
 </div>
 
 <div class="card acc" id="c1-shohin">
-<div class="cardhead"><h3>商品売買(三分法・売上原価対立法)</h3><span class="freq s3">頻出★★★</span></div>
-<p>期中は「三分法(仕入・売上・売上原価)」か「売上原価対立法(販売のつど売上原価勘定へ)」のどちらか。<b>問題文の指示を必ず確認</b>。</p>
+<div class="cardhead"><h3>商品売買の前提 — まず用語と2つの方法の地図</h3><span class="freq s3">頻出★★★</span></div>
+<p>商品売買の問題は「<b>三分法か、売上原価対立法か</b>」のどちらで書くかの指示が必ずあります。まず用語を確認してから、それぞれのやり方を順番に見ていきましょう。</p>
+<h4>ミニ用語辞典(この章で使う言葉)</h4>
+<table class="tbl">
+<tr><th>用語</th><th>意味</th></tr>
+<tr><td><b>諸掛</b>(しょがけ)</td><td>商品を買ったり売ったりするときにかかる<b>引取運賃・保険料・荷造費</b>など。<b>仕入れ側の諸掛は仕入(取得価額)に加算</b>、販売側の諸掛は売上から差し引いて損益を計算。</td></tr>
+<tr><td><b>帳簿価額</b></td><td>帳簿に記録されている金額。</td></tr>
+<tr><td><b>正味売却価額</b></td><td>「これから売ったらいいくらもらえるか」=見積売価−売るためにかかる費用。期末商品の評価に使う。</td></tr>
+<tr><td><b>実地棚卸</b></td><td>期末に倉庫へ行って実際に数えること。帳簿(計算上の在庫)と突き合わせる。</td></tr>
+</table>
+<h4>2つの方法の地図(どう違う?どっちで書く?)</h4>
+<table class="tbl">
+<tr><th></th><th>三分法</th><th>売上原価対立法</th></tr>
+<tr><td>期中の記帳</td><td>仕入れ「借方 仕入」/販売「貸方 売上」。<b>原価は書かない</b></td><td>仕入れ「借方 商品」/販売で<b>売上と原価の2本を同時に</b>書く</td></tr>
+<tr><td>決算整理</td><td><b>必要</b>(仕入を売上原価へ+期末在庫を繰越商品へ)</td><td><b>ほぼ不要</b>(商品勘定の残高がそのまま期末在庫)</td></tr>
+<tr><td>期末在庫の把握</td><td>実地棚卸で数える</td><td>商品勘定残高=帳簿上の在庫(実地棚卸と突合)</td></tr>
+<tr><td>向いている会社</td><td>種類が多く安い商品を大量に売る小売店</td><td>自動車・宝石など<b>高価な商品を少量ずつ</b>売る店</td></tr>
+</table>
+<div class="tip">💡 問題文に「三分法により処理している」「販売のつど売上原価勘定に振り替える方法(=売上原価対立法)」という指示が書いてあるので、<b>読んだ瞬間にどちらか判定</b>できるようにしましょう。</div>
+</div>
+
+<div class="card acc" id="c1-sanbunpo">
+<div class="cardhead"><h3>方法① 三分法 — 仕入れ「仕入」、売れ「売上」、決算で原価計算</h3><span class="freq s3">頻出★★★</span></div>
+<p>「三分法」=商品の記帳を<b>3つの勘定(仕入・売上・繰越商品)に分ける</b>方法。3級で習った基本形です。なぜ分けるのか?→「いくら買ったか(仕入)」「いくら売ったか(売上)」をすぐ読めるようにするため。原価は決算にまとめて計算します。</p>
+<ol class="steps">
+<li><b>仕入れたとき</b>:借方 仕入/貸方 買掛金・現金。<b>諸掛は仕入に加算</b>(例:商品300,000円の仕入に引取運賃5,000円→借方 仕入305,000)</li>
+<li><b>売れたとき</b>:借方 売掛金/貸方 売上。<b>原価の記帳はしない</b>(ここが三分法の特徴)</li>
+<li><b>決算整理その1</b>:当期に仕入れた額を売上原価へ振替「借方 売上原価/貸方 仕入」</li>
+<li><b>決算整理その2</b>:期末に残った商品を繰越「借方 仕入/貸方 繰越商品」(仕入から引き戻すイメージ)</li>
+</ol>
 <table class="sw">
 <tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
 <tr><td class="dept">仕入</td><td class="amt">¥500,000</td><td class="credt">買掛金</td><td class="amt">¥500,000</td></tr>
-<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 商品仕入(三分法・諸掛は付随費用も仕入に加算)</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 期中:商品仕入(三分法)</td></tr>
 <tr><td class="dept">売掛金</td><td class="amt">¥400,000</td><td class="credt">売上</td><td class="amt">¥400,000</td></tr>
-<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 商品売上(三分法)</td></tr>
-<tr><td class="dept">売掛金</td><td class="amt">¥400,000</td><td class="credt">売上</td><td class="amt">¥400,000</td></tr>
-<tr><td class="dept">売上原価</td><td class="amt">¥300,000</td><td class="credt">繰越商品</td><td class="amt">¥300,000</td></tr>
-<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 商品売上(売上原価対立法:売上と同時に原価も記録)</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 期中:商品売上。原価はまだ書かない!</td></tr>
+<tr><td class="dept">売上原価</td><td class="amt">¥2,000,000</td><td class="credt">仕入</td><td class="amt">¥2,000,000</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 決算整理①:当期商品仕入高の振替(期中に貯まった仕入を売上原価の計算に使う)</td></tr>
+<tr><td class="dept">仕入</td><td class="amt">¥180,000</td><td class="credt">繰越商品</td><td class="amt">¥180,000</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 決算整理②:期末商品棚卸高の繰越(売れ残った分を仕入から取り除き、資産=繰越商品として残す)</td></tr>
 </table>
-<p><b>決算整理仕訳(三分法)</b></p>
+<div class="formula">売上原価 = 期首商品棚卸高 + 当期商品仕入高 − 期末商品棚卸高<br>(「売れた商品の原価」=「期初にあったやつ+今年買ったやつ − 残ったやつ」)</div>
+<div class="warn">⚠️ 決算整理②は「借方 <b>仕入</b>/貸方 繰越商品」。うっかり「借方 繰越商品」と書くと逆になってしまうので注意。</div>
+</div>
+
+<div class="card acc" id="c1-genka">
+<div class="cardhead"><h3>方法② 売上原価対立法 — 売れた瞬間に「売上+原価」を2本書く</h3><span class="freq s3">頻出★★★</span></div>
+<p>名前の意味:「<b>売上</b>」を計上するたび、その商品の「<b>売上原価</b>」が必ず<b>対(つい)</b>になって記帳される方法。<b>販売のつど売上原価勘定に振り替える方法</b>とも呼ばれます。</p>
+<ol class="steps">
+<li><b>仕入れたとき</b>:借方 商品/貸方 現金・買掛金。ここでは勘定名が「<b>商品</b>」(三分法の繰越商品と同じ役割=在庫の箱)</li>
+<li><b>売れたときに2本書く</b>:<br>①売上の計上「借方 売掛金/貸方 売上」<br>②原価の引き抜き「借方 売上原価/貸方 <b>商品</b>」←売れた分だけ在庫の箱から出していく</li>
+<li><b>期末</b>:商品勘定の残高=手元にある商品の原価=そのまま期末商品棚卸高になる</li>
+<li><b>決算整理はほぼ不要</b>(原価はすでに毎回計上済み)。ただし減耗・評価損があれば調整は必要</li>
+</ol>
 <table class="sw">
 <tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
-<tr><td class="dept">売上原価</td><td class="amt">¥2,000,000</td><td class="credt">仕入</td><td class="amt">¥2,000,000</td></tr>
-<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 当期商品仕入高の売上原価への振替</td></tr>
-<tr><td class="dept">仕入</td><td class="amt">¥180,000</td><td class="credt">繰越商品</td><td class="amt">¥180,000</td></tr>
-<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 期末商品棚卸高の繰越</td></tr>
+<tr><td class="dept">売掛金</td><td class="amt">¥400,000</td><td class="credt">売上</td><td class="amt">¥400,000</td></tr>
+<tr><td class="dept">売上原価</td><td class="amt">¥300,000</td><td class="credt">商品</td><td class="amt">¥300,000</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#475569">↑ 商品売上(売上原価対立法):この2本がワンセット。「対立法」の名前の由来</td></tr>
 </table>
-<div class="formula"><b>売上原価</b> = 期首商品棚卸高 + 当期商品仕入高 − 期末商品棚卸高</div>
-<h4>棚卸減耗・商品評価損(決算整理)</h4>
+<div class="example">
+<div class="ex-head"><span class="ex-tag">例題</span><b>同じ取引を2つの方法で書き分けてみる</b></div>
+<div class="ex-body">
+<p class="ex-q">①商品100,000円を現金で仕入れた。②仕入れた商品(原価60,000円)を80,000円で売掛販売した。③期末商品棚卸高は40,000円。</p>
+<details class="ansbox"><summary>解答・解説を見る</summary>
+<div class="ansbox-body">
+<p><b>三分法の場合</b></p>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">仕入</td><td class="amt">¥100,000</td><td class="credt">現金</td><td class="amt">¥100,000</td></tr>
+<tr><td class="dept">売掛金</td><td class="amt">¥80,000</td><td class="credt">売上</td><td class="amt">¥80,000</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 期中はここまで。原価60,000円は書かない</td></tr>
+<tr><td class="dept">売上原価</td><td class="amt">¥100,000</td><td class="credt">仕入</td><td class="amt">¥100,000</td></tr>
+<tr><td class="dept">仕入</td><td class="amt">¥40,000</td><td class="credt">繰越商品</td><td class="amt">¥40,000</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 決算整理:仕入100,000を売上原価へ→期末40,000を繰越商品へ戻す。結果:売上原価60,000円</td></tr>
+</table>
+<p><b>売上原価対立法の場合</b></p>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">商品</td><td class="amt">¥100,000</td><td class="credt">現金</td><td class="amt">¥100,000</td></tr>
+<tr><td class="dept">売掛金</td><td class="amt">¥80,000</td><td class="credt">売上</td><td class="amt">¥80,000</td></tr>
+<tr><td class="dept">売上原価</td><td class="amt">¥60,000</td><td class="credt">商品</td><td class="amt">¥60,000</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 売れた瞬間に原価も引き抜く。商品勘定の残高=100,000−60,000=<b>40,000円</b>=期末商品棚卸高そのもの!</td></tr>
+</table>
+<p class="ex-ans">売上原価はどちらの方法でも60,000円・期末商品は40,000円</p>
+<p class="ex-why">2つの方法で<b>損益・在庫の結果はまったく同じ</b>。違うのは「いつ計算するか」だけ:三分法は決算にまとめて計算、売上原価対立法は売るたびに計算。<b>決算整理がほぼいらない分、売上原価対立法のほうが答案の手間は少ない</b>—but 問題の指示に従うのが鉄則です。</p>
+</div>
+</details>
+</div>
+</div>
+</div>
+
+<div class="card acc" id="c1-modaoshi">
+<div class="cardhead"><h3>棚卸減耗・商品評価損 — 「なくなった」「安くなった」の処理</h3><span class="freq s3">頻出★★★</span></div>
+<p>期末の実地棚卸で帳簿より商品が少なかったら「棚卸減耗損」、商品が値下がりして正味売却価額が下がったら「商品評価損」。</p>
 <table class="sw">
 <tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
 <tr><td class="dept">棚卸減耗損</td><td class="amt">¥20,000</td><td class="credt">繰越商品</td><td class="amt">¥20,000</td></tr>
 <tr><td class="dept">商品評価損</td><td class="amt">¥30,000</td><td class="credt">繰越商品</td><td class="amt">¥30,000</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 減耗=「消えた」分、評価損=「値下がり」分を在庫から引き落とす</td></tr>
 </table>
-<div class="warn">⚠️ <b>表示の区分が試験のカギ</b>:商品評価損は<b>必ず売上原価に含めて表示</b>(精算表では「借方 仕入 / 貸方 商品評価損」で売上原価の内訳に組み込む)。棚卸減耗損は<b>売上原価に含める方法</b>か<b>販売費および一般管理費</b>のどちらか(問題の指示に従う)。組み込む場合は同様に「借方 仕入 / 貸方 棚卸減耗損」と振り替える。</div>
-<h4>割戻・割引(変動対価)</h4>
-<table class="sw">
-<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
-<tr><td class="dept">買掛金</td><td class="amt">¥30,000</td><td class="credt">仕入割戻</td><td class="amt">¥30,000</td></tr>
-<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 仕入割戻の請求(仕入割引は支払期日に:借方 買掛金 / 貸方 仕入割引)</td></tr>
-</table>
-<div class="tip">💡 売上側の割戻・割引は<b>変動対価</b>として「売上の控減+返金負債(後述の収益認識)」で処理します。仕入割戻・仕入割引は<b>売上原価から控除して表示</b>します。</div>
-
+<div class="warn">⚠️ <b>表示の区分が試験のカギ</b>:商品評価損は<b>必ず売上原価に含めて表示</b>(精算表では「借方 仕入/貸方 商品評価損」で売上原価の内訳に組み込む)。棚卸減耗損は<b>売上原価に含める方法</b>か<b>販売費および一般管理費</b>のどちらか(問題の指示に従う)。組み込む場合は同様に「借方 仕入/貸方 棚卸減耗損」と振り替える。</div>
 <div class="example">
 <div class="ex-head"><span class="ex-tag">例題</span><b>売上原価の計算と決算整理仕訳</b></div>
 <div class="ex-body">
@@ -76,6 +142,13 @@
 </details>
 </div>
 </div>
+<h4>割戻・割引(変動対価)</h4>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">買掛金</td><td class="amt">¥30,000</td><td class="credt">仕入割戻</td><td class="amt">¥30,000</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 仕入割戻の請求(仕入割引は支払期日に:借方 買掛金/貸方 仕入割引)</td></tr>
+</table>
+<div class="tip">💡 売上側の割戻・割引は<b>変動対価</b>として「売上の控減+返金負債(後述の収益認識)」で処理します。仕入割戻・仕入割引は<b>売上原価から控除して表示</b>します。</div>
 </div>
 
 <div class="card acc" id="c1-syueki">
@@ -539,7 +612,7 @@
 </div>
 <div class="fcol">
 <p class="fh">学習ページ</p>
-<p class="fs flinks"><a href="../index.html">ホーム</a><a href="../pages/exam.html">試験の全体像</a><a href="../pages/sho-boki-1.html">商業簿記①</a><a href="../pages/sho-boki-2.html">商業簿記②</a><a href="../pages/sho-boki-3.html">商業簿記③</a><a href="../pages/ko-boki-1.html">工業簿記①</a><a href="../pages/ko-boki-2.html">工業簿記②</a><a href="../pages/ko-boki-3.html">工業簿記③</a><a href="../pages/drill.html">実戦ドリル</a><a href="../pages/shiwake.html">仕訳問題集</a><a href="../pages/term-quiz.html">用語クイズ</a><a href="../pages/strategy.html">合格戦略</a><a href="../pages/glossary.html">用語集</a></p>
+<p class="fs flinks"><a href="../index.html">ホーム</a><a href="exam.html">試験の全体像</a><a href="sho-boki-1.html">商業簿記①</a><a href="sho-boki-2.html">商業簿記②</a><a href="renketsu.html">連結会計</a><a href="sho-boki-3.html">商業簿記③</a><a href="sho-lecture.html">商簿講義ノート</a><a href="ko-boki-1.html">工業簿記①</a><a href="ko-boki-2.html">工業簿記②</a><a href="ko-boki-3.html">工業簿記③</a><a href="ko-lecture.html">工簿講義ノート</a><a href="drill.html">実戦ドリル</a><a href="shiwake.html">仕訳問題集</a><a href="term-quiz.html">用語クイズ</a><a href="mock.html">模試</a><a href="strategy.html">合格戦略</a><a href="glossary.html">用語集</a></p>
 </div>
 <div class="fcol">
 <p class="fh">ご注意</p>

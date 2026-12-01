@@ -421,6 +421,65 @@ footer{background:#141416;color:#9a9ea6;font-size:12px;padding:36px 20px 24px;ma
 .fc{max-width:880px;margin:28px auto 0;padding-top:16px;border-top:1px solid #2a2b2e;font-size:11px;color:#6d7178;text-align:left}
 @media(max-width:640px){.fwrap{grid-template-columns:1fr;gap:20px}}
 
+/* --- 分野わけドリル(大問当て) --- */
+.fqtopic{font-size:16.5px;line-height:1.75;margin:14px 0 12px}
+.fqgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.fqopt{display:flex;flex-direction:column;gap:3px;align-items:flex-start;text-align:left;border:1.5px solid var(--line-strong);border-radius:12px;background:#fff;padding:12px 14px;cursor:pointer;font-family:inherit;transition:transform .18s var(--ease),box-shadow .18s var(--ease),border-color .18s,background .18s}
+@media(hover:hover){.fqopt:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(28,28,30,.10)}}
+.fqopt .fqn{font-weight:800;font-size:14.5px;color:var(--ink)}
+.fqopt .fqt{font-size:12.5px;color:var(--sub);line-height:1.5}
+.fqopt .fqp{font-size:11px;font-weight:700;color:var(--accent2)}
+.fqopt.ok{border-color:var(--ok);background:var(--ok-soft)}
+.fqopt.ng{border-color:var(--danger);background:var(--danger-soft)}
+.fqopt.dim{opacity:.45}
+@media(max-width:560px){.fqgrid{grid-template-columns:1fr}}
+
+/* ===== ハンバーガーメニュー(三本線) ===== */
+.navburger{display:none;position:fixed;top:9px;right:10px;z-index:110;width:42px;height:42px;border:1px solid var(--line-strong);border-radius:11px;background:rgba(255,255,255,.95);backdrop-filter:blur(6px);cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:4.5px;box-shadow:var(--shadow-hi);transition:transform .18s var(--ease)}
+.navburger span{display:block;width:17px;height:2px;border-radius:2px;background:var(--ink);transition:transform .25s var(--ease),opacity .2s}
+.navburger.on span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
+.navburger.on span:nth-child(2){opacity:0}
+.navburger.on span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
+@media(hover:hover){.navburger:hover{transform:translateY(-1px)}}
+@media(max-width:900px){.navburger{display:flex}nav.tabs{padding-right:56px}}
+
+/* ===== ドロワー(画面左からスライドイン) ===== */
+.drawer-ov{position:fixed;inset:0;background:rgba(20,20,22,.45);backdrop-filter:blur(2px);opacity:0;pointer-events:none;transition:opacity .25s var(--ease);z-index:115}
+.drawer-ov.show{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;left:0;bottom:0;width:min(320px,86vw);background:#fffdf9;box-shadow:14px 0 40px rgba(20,20,22,.18);transform:translateX(-105%);transition:transform .3s var(--ease);z-index:120;overflow-y:auto;border-right:1px solid var(--line)}
+.drawer.open{transform:none}
+.drawer-head{display:flex;align-items:center;gap:10px;font-weight:800;font-size:15px;padding:16px 18px;border-bottom:1px solid var(--line);position:sticky;top:0;background:#fffdf9;z-index:2}
+.drawer-x{margin-left:auto;width:34px;height:34px;border:1px solid var(--line);border-radius:9px;background:#fff;font-size:17px;color:var(--sub);cursor:pointer;font-family:inherit}
+.drawer-x:hover{background:var(--gray-soft);color:var(--ink)}
+.drawer-body{padding:10px 12px 26px}
+.drawer-body a{display:flex;align-items:center;gap:6px;padding:9px 12px;border-radius:10px;color:var(--ink);text-decoration:none;font-size:14px;font-weight:600;transition:background .15s}
+.drawer-body a:hover{background:var(--accent-soft)}
+.drawer-body a.act{background:var(--accent-soft);color:var(--accent)}
+.drawer-body a.dhome{font-weight:800;border-bottom:1px dashed var(--line);border-radius:10px 10px 0 0;margin-bottom:4px}
+.dgroup{font-size:10.5px;font-weight:800;letter-spacing:.18em;color:var(--faint);margin:14px 8px 4px}
+.nbadge{margin-left:auto;font-size:10px;font-weight:800;color:#fff;background:var(--accent2);border-radius:99px;padding:2px 8px;flex:0 0 auto}
+@media(prefers-reduced-motion:reduce){.drawer,.drawer-ov,.navburger span{transition:none}}
+
+/* ===== タブバー(画面下部固定・モバイル標準) ===== */
+.tabbar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:105;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-top:1px solid var(--line);padding:6px 8px calc(6px + env(safe-area-inset-bottom));}
+.tabbar a{flex:1;display:flex;flex-direction:column;align-items:center;gap:1px;text-decoration:none;color:var(--faint);font-size:10px;font-weight:700;padding:4px 0;border-radius:10px;transition:color .15s,background .15s}
+.tabbar a .tbi{font-size:19px;line-height:1.15;filter:grayscale(1);opacity:.6;transition:filter .15s,opacity .15s,transform .18s var(--ease)}
+.tabbar a.act{color:var(--accent)}
+.tabbar a.act .tbi{filter:none;opacity:1;transform:translateY(-1px)}
+.tabbar a:hover{color:var(--sub)}
+@media(max-width:700px){
+ .tabbar{display:flex}
+ body{padding-bottom:calc(66px + env(safe-area-inset-bottom))}
+ .totop{bottom:calc(78px + env(safe-area-inset-bottom))}
+ .toast{bottom:calc(78px + env(safe-area-inset-bottom))}
+}
+@media(prefers-reduced-motion:reduce){.tabbar a .tbi{transition:none}}
+
+/* カードのNEWバッジ(カードレイアウト補助) */
+.pc-badge{position:absolute;top:10px;right:12px;font-size:10px;font-weight:800;color:#fff;background:var(--accent2);border-radius:99px;padding:3px 9px;box-shadow:0 2px 8px rgba(146,95,10,.25)}
+.pc-badge.b-new{background:#3a8f5a;box-shadow:0 2px 8px rgba(58,143,90,.28)}
+@media print{.navburger,.drawer,.drawer-ov,.tabbar{display:none!important}}
+
 </style>
 </head>
 <body>
@@ -431,13 +490,17 @@ footer{background:#141416;color:#9a9ea6;font-size:12px;padding:36px 20px 24px;ma
 <nav class="tabs"><button data-t="exam" class="active">📘 試験の全体像</button>
 <button data-t="c1">📗 商業簿記①</button>
 <button data-t="c2">📕 商業簿記②</button>
+<button data-t="renketsu">🔗 連結会計</button>
 <button data-t="c3">📙 商業簿記③</button>
+<button data-t="sl">📝 商簿講義ノート</button>
 <button data-t="k1">🏭 工業簿記①</button>
 <button data-t="k2">⚙️ 工業簿記②</button>
 <button data-t="k3">📊 工業簿記③</button>
+<button data-t="kl">📝 工簿講義ノート</button>
 <button data-t="drill">✏️ 実戦ドリル</button>
 <button data-t="shiwake">📓 仕訳問題集</button>
 <button data-t="termq">🔤 用語クイズ</button>
+<button data-t="mock">🏆 本試験形式模試</button>
 <button data-t="plan">🎯 合格戦略</button>
 <button data-t="word">📖 用語集</button></nav>
 <main>
@@ -508,46 +571,112 @@ footer{background:#141416;color:#9a9ea6;font-size:12px;padding:36px 20px 24px;ma
 <section id="c1"><h2><span class="chip c">商業簿記①</span> 仕訳の基礎力(第1問=20点の生命線)</h2>
 <p class="lead">第1問(仕訳5題)・第4問(1)(工業簿記仕訳)と合わせて<b>32点</b>が仕訳問題。ここを固めるだけで合格率が激変します。</p>
 <div class="chips">
-<a href="#c1-shohin">商品売買</a><a href="#c1-syueki">収益認識</a><a href="#c1-tegata">手形・電子記録債権</a><a href="#c1-kaido">貸倒・引当金(債権)</a><a href="#c1-hosho">債務の保証</a><a href="#c1-quiz2">この章の要点クイズ</a>
+<a href="#c1-shohin">商品売買(用語と地図)</a><a href="#c1-sanbunpo">三分法</a><a href="#c1-genka">売上原価対立法</a><a href="#c1-modaoshi">減耗・評価損</a><a href="#c1-syueki">収益認識</a><a href="#c1-tegata">手形・電子記録債権</a><a href="#c1-kaido">貸倒・引当金(債権)</a><a href="#c1-hosho">債務の保証</a><a href="#c1-quiz2">要点クイズ</a>
 </div>
 
 <div class="card acc" id="c1-shohin">
-<div class="cardhead"><h3>商品売買(三分法・売上原価対立法)</h3><span class="freq s3">頻出★★★</span></div>
-<p>期中は「三分法(仕入・売上・売上原価)」か「売上原価対立法(販売のつど売上原価勘定へ)」のどちらか。<b>問題文の指示を必ず確認</b>。</p>
+<div class="cardhead"><h3>商品売買の前提 — まず用語と2つの方法の地図</h3><span class="freq s3">頻出★★★</span></div>
+<p>商品売買の問題は「<b>三分法か、売上原価対立法か</b>」のどちらで書くかの指示が必ずあります。まず用語を確認してから、それぞれのやり方を順番に見ていきましょう。</p>
+<h4>ミニ用語辞典(この章で使う言葉)</h4>
+<table class="tbl">
+<tr><th>用語</th><th>意味</th></tr>
+<tr><td><b>諸掛</b>(しょがけ)</td><td>商品を買ったり売ったりするときにかかる<b>引取運賃・保険料・荷造費</b>など。<b>仕入れ側の諸掛は仕入(取得価額)に加算</b>、販売側の諸掛は売上から差し引いて損益を計算。</td></tr>
+<tr><td><b>帳簿価額</b></td><td>帳簿に記録されている金額。</td></tr>
+<tr><td><b>正味売却価額</b></td><td>「これから売ったらいいくらもらえるか」=見積売価−売るためにかかる費用。期末商品の評価に使う。</td></tr>
+<tr><td><b>実地棚卸</b></td><td>期末に倉庫へ行って実際に数えること。帳簿(計算上の在庫)と突き合わせる。</td></tr>
+</table>
+<h4>2つの方法の地図(どう違う?どっちで書く?)</h4>
+<table class="tbl">
+<tr><th></th><th>三分法</th><th>売上原価対立法</th></tr>
+<tr><td>期中の記帳</td><td>仕入れ「借方 仕入」/販売「貸方 売上」。<b>原価は書かない</b></td><td>仕入れ「借方 商品」/販売で<b>売上と原価の2本を同時に</b>書く</td></tr>
+<tr><td>決算整理</td><td><b>必要</b>(仕入を売上原価へ+期末在庫を繰越商品へ)</td><td><b>ほぼ不要</b>(商品勘定の残高がそのまま期末在庫)</td></tr>
+<tr><td>期末在庫の把握</td><td>実地棚卸で数える</td><td>商品勘定残高=帳簿上の在庫(実地棚卸と突合)</td></tr>
+<tr><td>向いている会社</td><td>種類が多く安い商品を大量に売る小売店</td><td>自動車・宝石など<b>高価な商品を少量ずつ</b>売る店</td></tr>
+</table>
+<div class="tip">💡 問題文に「三分法により処理している」「販売のつど売上原価勘定に振り替える方法(=売上原価対立法)」という指示が書いてあるので、<b>読んだ瞬間にどちらか判定</b>できるようにしましょう。</div>
+</div>
+
+<div class="card acc" id="c1-sanbunpo">
+<div class="cardhead"><h3>方法① 三分法 — 仕入れ「仕入」、売れ「売上」、決算で原価計算</h3><span class="freq s3">頻出★★★</span></div>
+<p>「三分法」=商品の記帳を<b>3つの勘定(仕入・売上・繰越商品)に分ける</b>方法。3級で習った基本形です。なぜ分けるのか?→「いくら買ったか(仕入)」「いくら売ったか(売上)」をすぐ読めるようにするため。原価は決算にまとめて計算します。</p>
+<ol class="steps">
+<li><b>仕入れたとき</b>:借方 仕入/貸方 買掛金・現金。<b>諸掛は仕入に加算</b>(例:商品300,000円の仕入に引取運賃5,000円→借方 仕入305,000)</li>
+<li><b>売れたとき</b>:借方 売掛金/貸方 売上。<b>原価の記帳はしない</b>(ここが三分法の特徴)</li>
+<li><b>決算整理その1</b>:当期に仕入れた額を売上原価へ振替「借方 売上原価/貸方 仕入」</li>
+<li><b>決算整理その2</b>:期末に残った商品を繰越「借方 仕入/貸方 繰越商品」(仕入から引き戻すイメージ)</li>
+</ol>
 <table class="sw">
 <tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
 <tr><td class="dept">仕入</td><td class="amt">¥500,000</td><td class="credt">買掛金</td><td class="amt">¥500,000</td></tr>
-<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 商品仕入(三分法・諸掛は付随費用も仕入に加算)</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 期中:商品仕入(三分法)</td></tr>
 <tr><td class="dept">売掛金</td><td class="amt">¥400,000</td><td class="credt">売上</td><td class="amt">¥400,000</td></tr>
-<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 商品売上(三分法)</td></tr>
-<tr><td class="dept">売掛金</td><td class="amt">¥400,000</td><td class="credt">売上</td><td class="amt">¥400,000</td></tr>
-<tr><td class="dept">売上原価</td><td class="amt">¥300,000</td><td class="credt">繰越商品</td><td class="amt">¥300,000</td></tr>
-<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 商品売上(売上原価対立法:売上と同時に原価も記録)</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 期中:商品売上。原価はまだ書かない!</td></tr>
+<tr><td class="dept">売上原価</td><td class="amt">¥2,000,000</td><td class="credt">仕入</td><td class="amt">¥2,000,000</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 決算整理①:当期商品仕入高の振替(期中に貯まった仕入を売上原価の計算に使う)</td></tr>
+<tr><td class="dept">仕入</td><td class="amt">¥180,000</td><td class="credt">繰越商品</td><td class="amt">¥180,000</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 決算整理②:期末商品棚卸高の繰越(売れ残った分を仕入から取り除き、資産=繰越商品として残す)</td></tr>
 </table>
-<p><b>決算整理仕訳(三分法)</b></p>
+<div class="formula">売上原価 = 期首商品棚卸高 + 当期商品仕入高 − 期末商品棚卸高<br>(「売れた商品の原価」=「期初にあったやつ+今年買ったやつ − 残ったやつ」)</div>
+<div class="warn">⚠️ 決算整理②は「借方 <b>仕入</b>/貸方 繰越商品」。うっかり「借方 繰越商品」と書くと逆になってしまうので注意。</div>
+</div>
+
+<div class="card acc" id="c1-genka">
+<div class="cardhead"><h3>方法② 売上原価対立法 — 売れた瞬間に「売上+原価」を2本書く</h3><span class="freq s3">頻出★★★</span></div>
+<p>名前の意味:「<b>売上</b>」を計上するたび、その商品の「<b>売上原価</b>」が必ず<b>対(つい)</b>になって記帳される方法。<b>販売のつど売上原価勘定に振り替える方法</b>とも呼ばれます。</p>
+<ol class="steps">
+<li><b>仕入れたとき</b>:借方 商品/貸方 現金・買掛金。ここでは勘定名が「<b>商品</b>」(三分法の繰越商品と同じ役割=在庫の箱)</li>
+<li><b>売れたときに2本書く</b>:<br>①売上の計上「借方 売掛金/貸方 売上」<br>②原価の引き抜き「借方 売上原価/貸方 <b>商品</b>」←売れた分だけ在庫の箱から出していく</li>
+<li><b>期末</b>:商品勘定の残高=手元にある商品の原価=そのまま期末商品棚卸高になる</li>
+<li><b>決算整理はほぼ不要</b>(原価はすでに毎回計上済み)。ただし減耗・評価損があれば調整は必要</li>
+</ol>
 <table class="sw">
 <tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
-<tr><td class="dept">売上原価</td><td class="amt">¥2,000,000</td><td class="credt">仕入</td><td class="amt">¥2,000,000</td></tr>
-<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 当期商品仕入高の売上原価への振替</td></tr>
-<tr><td class="dept">仕入</td><td class="amt">¥180,000</td><td class="credt">繰越商品</td><td class="amt">¥180,000</td></tr>
-<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 期末商品棚卸高の繰越</td></tr>
+<tr><td class="dept">売掛金</td><td class="amt">¥400,000</td><td class="credt">売上</td><td class="amt">¥400,000</td></tr>
+<tr><td class="dept">売上原価</td><td class="amt">¥300,000</td><td class="credt">商品</td><td class="amt">¥300,000</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#475569">↑ 商品売上(売上原価対立法):この2本がワンセット。「対立法」の名前の由来</td></tr>
 </table>
-<div class="formula"><b>売上原価</b> = 期首商品棚卸高 + 当期商品仕入高 − 期末商品棚卸高</div>
-<h4>棚卸減耗・商品評価損(決算整理)</h4>
+<div class="example">
+<div class="ex-head"><span class="ex-tag">例題</span><b>同じ取引を2つの方法で書き分けてみる</b></div>
+<div class="ex-body">
+<p class="ex-q">①商品100,000円を現金で仕入れた。②仕入れた商品(原価60,000円)を80,000円で売掛販売した。③期末商品棚卸高は40,000円。</p>
+<details class="ansbox"><summary>解答・解説を見る</summary>
+<div class="ansbox-body">
+<p><b>三分法の場合</b></p>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">仕入</td><td class="amt">¥100,000</td><td class="credt">現金</td><td class="amt">¥100,000</td></tr>
+<tr><td class="dept">売掛金</td><td class="amt">¥80,000</td><td class="credt">売上</td><td class="amt">¥80,000</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 期中はここまで。原価60,000円は書かない</td></tr>
+<tr><td class="dept">売上原価</td><td class="amt">¥100,000</td><td class="credt">仕入</td><td class="amt">¥100,000</td></tr>
+<tr><td class="dept">仕入</td><td class="amt">¥40,000</td><td class="credt">繰越商品</td><td class="amt">¥40,000</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 決算整理:仕入100,000を売上原価へ→期末40,000を繰越商品へ戻す。結果:売上原価60,000円</td></tr>
+</table>
+<p><b>売上原価対立法の場合</b></p>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">商品</td><td class="amt">¥100,000</td><td class="credt">現金</td><td class="amt">¥100,000</td></tr>
+<tr><td class="dept">売掛金</td><td class="amt">¥80,000</td><td class="credt">売上</td><td class="amt">¥80,000</td></tr>
+<tr><td class="dept">売上原価</td><td class="amt">¥60,000</td><td class="credt">商品</td><td class="amt">¥60,000</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 売れた瞬間に原価も引き抜く。商品勘定の残高=100,000−60,000=<b>40,000円</b>=期末商品棚卸高そのもの!</td></tr>
+</table>
+<p class="ex-ans">売上原価はどちらの方法でも60,000円・期末商品は40,000円</p>
+<p class="ex-why">2つの方法で<b>損益・在庫の結果はまったく同じ</b>。違うのは「いつ計算するか」だけ:三分法は決算にまとめて計算、売上原価対立法は売るたびに計算。<b>決算整理がほぼいらない分、売上原価対立法のほうが答案の手間は少ない</b>—but 問題の指示に従うのが鉄則です。</p>
+</div>
+</details>
+</div>
+</div>
+</div>
+
+<div class="card acc" id="c1-modaoshi">
+<div class="cardhead"><h3>棚卸減耗・商品評価損 — 「なくなった」「安くなった」の処理</h3><span class="freq s3">頻出★★★</span></div>
+<p>期末の実地棚卸で帳簿より商品が少なかったら「棚卸減耗損」、商品が値下がりして正味売却価額が下がったら「商品評価損」。</p>
 <table class="sw">
 <tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
 <tr><td class="dept">棚卸減耗損</td><td class="amt">¥20,000</td><td class="credt">繰越商品</td><td class="amt">¥20,000</td></tr>
 <tr><td class="dept">商品評価損</td><td class="amt">¥30,000</td><td class="credt">繰越商品</td><td class="amt">¥30,000</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 減耗=「消えた」分、評価損=「値下がり」分を在庫から引き落とす</td></tr>
 </table>
-<div class="warn">⚠️ <b>表示の区分が試験のカギ</b>:商品評価損は<b>必ず売上原価に含めて表示</b>(精算表では「借方 仕入 / 貸方 商品評価損」で売上原価の内訳に組み込む)。棚卸減耗損は<b>売上原価に含める方法</b>か<b>販売費および一般管理費</b>のどちらか(問題の指示に従う)。組み込む場合は同様に「借方 仕入 / 貸方 棚卸減耗損」と振り替える。</div>
-<h4>割戻・割引(変動対価)</h4>
-<table class="sw">
-<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
-<tr><td class="dept">買掛金</td><td class="amt">¥30,000</td><td class="credt">仕入割戻</td><td class="amt">¥30,000</td></tr>
-<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 仕入割戻の請求(仕入割引は支払期日に:借方 買掛金 / 貸方 仕入割引)</td></tr>
-</table>
-<div class="tip">💡 売上側の割戻・割引は<b>変動対価</b>として「売上の控減+返金負債(後述の収益認識)」で処理します。仕入割戻・仕入割引は<b>売上原価から控除して表示</b>します。</div>
-
+<div class="warn">⚠️ <b>表示の区分が試験のカギ</b>:商品評価損は<b>必ず売上原価に含めて表示</b>(精算表では「借方 仕入/貸方 商品評価損」で売上原価の内訳に組み込む)。棚卸減耗損は<b>売上原価に含める方法</b>か<b>販売費および一般管理費</b>のどちらか(問題の指示に従う)。組み込む場合は同様に「借方 仕入/貸方 棚卸減耗損」と振り替える。</div>
 <div class="example">
 <div class="ex-head"><span class="ex-tag">例題</span><b>売上原価の計算と決算整理仕訳</b></div>
 <div class="ex-body">
@@ -567,6 +696,13 @@ footer{background:#141416;color:#9a9ea6;font-size:12px;padding:36px 20px 24px;ma
 </details>
 </div>
 </div>
+<h4>割戻・割引(変動対価)</h4>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">買掛金</td><td class="amt">¥30,000</td><td class="credt">仕入割戻</td><td class="amt">¥30,000</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 仕入割戻の請求(仕入割引は支払期日に:借方 買掛金/貸方 仕入割引)</td></tr>
+</table>
+<div class="tip">💡 売上側の割戻・割引は<b>変動対価</b>として「売上の控減+返金負債(後述の収益認識)」で処理します。仕入割戻・仕入割引は<b>売上原価から控除して表示</b>します。</div>
 </div>
 
 <div class="card acc" id="c1-syueki">
@@ -1046,7 +1182,7 @@ footer{background:#141416;color:#9a9ea6;font-size:12px;padding:36px 20px 24px;ma
 <tr><td class="dept">仕入</td><td class="amt">¥20,000</td><td class="credt">商品</td><td class="amt">¥20,000</td></tr>
 <tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">④ 未実現利益の消去(ダウンストリーム):親から子へ売った商品が子の期末在庫にあり利益20,000円を含む</td></tr>
 </table>
-<div class="warn">⚠️ <b>アップストリーム</b>(子→親への売上)の期末在庫の未実現利益は、利益が子会社側に発生しているため「借方 子会社利益剰余金(親持分分)・非支配株主持分(子持分分)/ 貸方 商品(全額)」で消去する。また現行基準では<b>のれんは償却しない</b>(減損のみ。2級では減損処理まで扱わない)。土地の未実現利益も範囲内。</div>
+<div class="warn">⚠️ <b>アップストリーム</b>(子→親への売上)の期末在庫の未実現利益は、利益が子会社側に発生しているため「借方 子会社利益剰余金(親持分分)・非支配株主持分(子持分分)/ 貸方 商品(全額)」で消去する。のれんは<b>取得の翌期から20年以内(問題で指定の年数)で均等償却</b>「借方 のれん償却/貸方 のれん」(表示は販売費および一般管理費または営業外費用)。土地の未実現利益も範囲内。<b>→ 連結の詳しい解き方は「連結会計」ページへ</b></div>
 </div>
 
 <div class="card acc" id="c2-kabunushi">
@@ -1131,6 +1267,310 @@ footer{background:#141416;color:#9a9ea6;font-size:12px;padding:36px 20px 24px;ma
 <li>PLの法人税等 = 165,000 − (30,000 − 15,000) = <b>150,000円</b> → 当期純利益 = 500,000 − 150,000 = <b>350,000円</b></li>
 </ol>
 <div class="warn">⚠️ その他有価証券の評価差額に係る税効果は「借方 その他有価証券評価差額金 / 貸方 繰延税金負債」で<b>純資産側の評価差額金から控除</b>する(PLの法人税等調整額には計上しない)。株主資本等変動計算書の評価差額金の増減にも反映される。</div>
+</div></section>
+
+<section id="renketsu"><h2><span class="chip c">連結会計</span> 動画10回の内容を、用語から順にじっくり</h2>
+<p class="lead">YouTube「<b>簿記2級 連結会計(全10回)完全マスター</b>」(ふくしままさゆき氏)の内容を、動画を見なくても流れがわかるように要約した学習ノートです。連結が初めての人向けに、<b>用語の意味 → なぜそうするのか → 仕訳の手順 → 例題</b>の順で丁寧に解説します。</p>
+<div class="chips">
+<a href="#r0">用語ミニ辞典</a><a href="#r1">① 序論</a><a href="#r2">② 支配獲得日(前半)</a><a href="#r3">③ 支配獲得日(後半)</a><a href="#r4">④ 取得日以後</a><a href="#r5">⑤ 開始仕訳</a><a href="#r6">⑥ 償却・振替・配当</a><a href="#r7">⑦ 債権債務</a><a href="#r8">⑧ 土地</a><a href="#r9">⑨ 商品売買</a><a href="#r10">⑩ 手形</a><a href="#r11">総まとめ</a>
+</div>
+
+<div class="info">💡 <b>試験での位置づけ</b>:連結会計は第2問の定番で配点20点。1問まるごと出たら捨てるのは危険ですが、<b>「開始仕訳」「グループ内売上高と仕入高の相殺」などの取りやすい行だけ埋めて部分点を狙う</b>戦略も有効です。このページを1周すれば、少なくとも部分点のとり方はわかるようになります。</div>
+
+<div class="card acc" id="r0">
+<div class="cardhead"><h3>連結会計の用語ミニ辞典(まずここから)</h3><span class="freq s3">必読</span></div>
+<p>連結会計は「用語がわからないから理解できない」ことがほとんど。まず10個の言葉を確実にします。</p>
+<table class="tbl">
+<tr><th>用語</th><th>意味(ざっくり)</th></tr>
+<tr><td><b>親会社・子会社</b></td><td>他の会社の意思決定(議決権)を<b>50%超</b>支配している会社が親、支配される会社が子。</td></tr>
+<tr><td><b>個別財務諸表</b></td><td>親会社・子会社が<b>それぞれ1社分だけで</b>作る決算書(通常の簿記で作るやつ)。</td></tr>
+<tr><td><b>連結財務諸表</b></td><td>親+子を<b>1つの大きな会社とみなして</b>作る決算書(連結貸借対照表・連結損益計算書)。</td></tr>
+<tr><td><b>連結精算表</b></td><td>親と子の個別財務諸表を横に並べ、「連結修正欄」で調整して連結財務諸表を作るための表。</td></tr>
+<tr><td><b>連結修正仕訳</b></td><td>連結を作るとき<b>だけ</b>行う仕訳。実際の帳簿には記入しない(精算表や答案の枠の中で書く)。</td></tr>
+<tr><td><b>資本連結</b></td><td>親の「子会社株式(投資額)」と子の「資本(資本金+利益剰余金)」を相殺する処理。</td></tr>
+<tr><td><b>成果連結</b></td><td>利益に影響する調整(債権債務の相殺・未実現利益の消去など)。資本連結とセットで覚える。</td></tr>
+<tr><td><b>のれん</b></td><td>買収価格が「子会社の純資産(時価評価後)×親持分」を超えたぶん。買収の対価として支払った「将来のもうけ力」。</td></tr>
+<tr><td><b>非支配株主持分</b></td><td>子会社の純資産のうち、<b>親以外の株主(少数株主)</b>に帰属する部分。連結BSでは純資産に表示。</td></tr>
+<tr><td><b>タイムテーブル</b></td><td>子会社の純資産が「支配獲得日 → 前期末 → 当期末」にどう動いたかを整理する<b>下書きの表</b>。2年目以降はこれを書いてから仕訳に入るのが定石。</td></tr>
+</table>
+<div class="tip">💡 <b>連結のたった1つの原理</b>:「親と子の決算を<b>足し算</b>して、<b>グループ内部の取引を引き算</b>する」。あとの全部がこの1行の応用です。</div>
+</div>
+
+<div class="card acc" id="r1">
+<div class="cardhead"><h3>第1回 序論 — なぜ連結するのか、何をやるのか</h3><span class="freq s2">頻出★★</span></div>
+<h4>なぜ連結が必要か(動画の最初の問い)</h4>
+<p>親会社が子会社を買うと、親の貸借対照表には「<b>子会社株式 600</b>」としか載りません。子会社がどんな資産を持ち、どんな利益を出しているかは見えない。でも現実には「親+子」で1つのグループとして動いている。そこで<b>グループ全体を1つの会社とみなして決算書を作り直す</b>——これが連結会計です。</p>
+<h4>連結修正仕訳の全体マップ(この10回の地図)</h4>
+<ol class="steps">
+<li><b>資本連結(開始仕訳)</b>:親の「子会社株式」と子の「資本」を相殺(②③⑤で詳しく)</li>
+<li><b>当期の調整</b>:のれんの償却・子会社利益の振替・子会社配当金の修正(⑥)</li>
+<li><b>債権債務の相殺</b>:グループ内の売掛金・買掛金を消す(+貸倒引当金の調整)(⑦)</li>
+<li><b>未実現利益の消去</b>:グループ内売買で期末在庫・土地に残った利益を消す(⑧⑨)</li>
+<li><b>手形の相殺</b>:グループ内で受け取った・振り出した手形を消す(⑩)</li>
+</ol>
+<div class="tip">💡 3〜5の「利益に関わる調整」をまとめて<b>成果連結</b>と呼びます。試験では「資本連結+成果連結」の順に書いていくのが定石。</div>
+</div>
+
+<div class="card acc" id="r2">
+<div class="cardhead"><h3>第2回 支配獲得日(前半) — 100%取得の資本連結</h3><span class="freq s3">頻出★★★</span></div>
+<p><b>支配獲得日</b>=子会社株式を買った日。まず「買った日」の連結修正仕訳を練習します(全額取得・時価評価差額なしの最もシンプルな形)。</p>
+<div class="example">
+<div class="ex-head"><span class="ex-tag">例題</span><b>100%取得の資本連結</b></div>
+<div class="ex-body">
+<p class="ex-q">P社はS社株式をすべて600で取得した(支配獲得日)。S社の資本金は400、利益剰余金は150。子の資産・負債に時価と帳簿価額の差はない。</p>
+<details class="ansbox"><summary>解答・解説を見る</summary>
+<div class="ansbox-body">
+<ol class="ex-step">
+<li>まず親会社の個別帳簿を確認:取得時の仕訳は「借方 子会社株式600/貸方 当座預金600」。この<b>子会社株式</b>が連結では消えるターゲット。</li>
+<li>子会社の純資産(CP)を合計:資本金400+利益剰余金150=<b>550</b>。</li>
+<li>のれんを計算:取得価額600−純資産550×100%=<b>50</b>。</li>
+<li>資本連結の仕訳:「子の資本を借方で消す+のれん/親の投資を貸方で消す」</li>
+</ol>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">子会社資本金</td><td class="amt">¥400</td><td class="credt">子会社株式</td><td class="amt">¥600</td></tr>
+<tr><td class="dept">子会社利益剰余金</td><td class="amt">¥150</td><td class="credt"></td><td class="amt"></td></tr>
+<tr><td class="dept">のれん</td><td class="amt">¥50</td><td class="credt"></td><td class="amt"></td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 資本連結:親の投資600と子の資本550を相殺すると50あまる=のれん</td></tr>
+</table>
+<p class="ex-ans">のれん50(借方)・資本連結の仕訳は上のとおり</p>
+<p class="ex-why">なぜ「のれん」が出るのか:子会社の帳簿上の純資産は550なのに、600円も払った。「なんか価値のあるもの(ブランド力・顧客・将来のもうけ力)」を50円分買ったと解釈する——これがのれんです。</p>
+</div>
+</details>
+</div>
+</div>
+</div>
+
+<div class="card acc" id="r3">
+<div class="cardhead"><h3>第3回 支配獲得日(後半) — 80%取得・時価評価・非支配株主持分</h3><span class="freq s3">頻出★★★</span></div>
+<p>ここが連結の最初の山場。3つの新要素が入ります。<b>①部分保有(80%だけ取得)</b>、<b>②子の資産の時価評価</b>、<b>③非支配株主持分(NCI)</b>。</p>
+<ol class="steps">
+<li><b>子の純資産を時価に直す</b>:土地や建物が帳簿価額より高ければ、まず「借方 固定資産/貸方 利益剰余金」で評価替えする</li>
+<li><b>時価評価後の純資産を出す</b>:資本金+利益剰余金(評価替え後)</li>
+<li><b>親持分で相殺する</b>:純資産×取得割合のぶんだけ子会社株式を消す。のれん=取得価額−親持分</li>
+<li><b>残りは非支配株主持分へ</b>:純資産×(100%−取得割合)を「他人の持ち分」として純資産に表示</li>
+</ol>
+<div class="example">
+<div class="ex-head"><span class="ex-tag">例題</span><b>80%取得+時価評価差額</b></div>
+<div class="ex-body">
+<p class="ex-q">P社はS社株式の80%を600で取得した。S社の資本金は500、利益剰余金は150。S社の固定資産は帳簿価額より60高い時価がある。</p>
+<details class="ansbox"><summary>解答・解説を見る</summary>
+<div class="ansbox-body">
+<ol class="ex-step">
+<li>時価評価:Sの固定資産を60上げる「借方 固定資産60/貸方 利益剰余金60」→Sの純資産は(500+150)+60=<b>710</b></li>
+<li>親持分=710×80%=<b>568</b> → のれん=600−568=<b>32</b></li>
+<li>非支配株主持分=710×20%=<b>142</b></li>
+<li>資本連結の仕訳を組み立てる</li>
+</ol>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">固定資産</td><td class="amt">¥60</td><td class="credt">子会社株式</td><td class="amt">¥600</td></tr>
+<tr><td class="dept">子会社資本金</td><td class="amt">¥500</td><td class="credt">非支配株主持分</td><td class="amt">¥142</td></tr>
+<tr><td class="dept">子会社利益剰余金</td><td class="amt">¥210</td><td class="credt"></td><td class="amt"></td></tr>
+<tr><td class="dept">のれん</td><td class="amt">¥32</td><td class="credt"></td><td class="amt"></td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 子会社利益剰余金210=取得時の150+時価評価差額60(評価替えをまとめて1本に書く場合)</td></tr>
+</table>
+<p class="ex-ans">のれん32・非支配株主持分142</p>
+<p class="ex-why"><b>検算が大事</b>:のれん=取得価額600−(710×80%=568)=32 ✓/NCI=710×20%=142 ✓。借方合計60+500+210+32=802=貸方合計600+142+60=802 ✓。3通りのチェックができる状態まで式を書けるようにしておく。</p>
+</div>
+</details>
+</div>
+</div>
+</div>
+
+<div class="card acc" id="r4">
+<div class="cardhead"><h3>第4回 取得日以後 — 毎期の流れと連結精算表</h3><span class="freq s3">頻出★★★</span></div>
+<p>取得した<b>翌年度以降</b>、連結は毎期同じ手順で行います。全体の手順はこの5ステップ。</p>
+<ol class="steps">
+<li><b>タイムテーブルを書く</b>:子の純資産の推移とNCI・のれんを下書き(2年目以降は必須)</li>
+<li><b>開始仕訳</b>:資本連結を「当期首の数字」でやり直す(⑤)</li>
+<li><b>当期の調整</b>:のれん償却・子会社利益の振替・配当の修正(⑥)</li>
+<li><b>成果連結</b>:債権債務・貸倒引当金・未実現利益・手形(⑦〜⑩)</li>
+<li><b>検算</b>:NCIと のれんが「仕訳」と「タイムテーブル」で一致するか確認</li>
+</ol>
+<h4>連結精算表の構造(答案の形)</h4>
+<table class="tbl">
+<tr><th>勘定</th><th colspan="2">個別財務諸表(P社・S社)</th><th colspan="2">連結修正</th><th colspan="2">連結財務諸表</th></tr>
+<tr><td>売上などのPL科目</td><td>借方</td><td>貸方</td><td>借方</td><td>貸方</td><td>借方</td><td>貸方</td></tr>
+<tr><td>資産・負債・純資産</td><td>借方</td><td>貸方</td><td>借方</td><td>貸方</td><td>借方</td><td>貸方</td></tr>
+</table>
+<div class="tip">💡 連結精算表は「親と子の決算を並べて足す → 連結修正欄で引き算・調整 → 連結欄に合計」の8桁精算表の親戚。当期純利益の行を通じてPLとBSがつながるのも精算表と同じです。</div>
+</div>
+
+<div class="card acc" id="r5">
+<div class="cardhead"><h3>第5回 開始仕訳 — 2年目以降は「当期首の数字」でやり直す</h3><span class="freq s3">頻出★★★</span></div>
+<p><b>開始仕訳</b>とは、これまでの連結修正仕訳(取得時の資本連結+前期までの調整)を、<b>当期首残高という科目名で一気にやり直す仕訳</b>。2年目以降の連結はここから始まります。</p>
+<h4>タイムテーブルの書き方(例題の下ごしらえ)</h4>
+<p>以下の例題で使う設定:P社はX1年4月1日にS社株式80%を600で取得/S社は資本金500・利益剰余金200/のれんは取得の翌期から10年で均等償却/1年目のS社純利益120・配当50。</p>
+<table class="tbl">
+<tr><th>項目</th><th>支配獲得日(X1.4.1)</th><th>当期首(X2.4.1=前期末)</th><th>計算メモ</th></tr>
+<tr><td>子の純資産</td><td class="num">700(500+200)</td><td class="num">770</td><td>700+利益120−配当50</td></tr>
+<tr><td>非支配株主持分</td><td class="num">140(700×20%)</td><td class="num">154</td><td>770×20%。内訳:140+利益24−配当10</td></tr>
+<tr><td>のれん</td><td class="num">40(600−700×80%)</td><td class="num">36</td><td>40−前期償却4(10年償却)</td></tr>
+</table>
+<div class="tip">💡 タイムテーブルは<b>「子の純資産」「NCI」「のれん」の3行を、支配獲得日→当期首→当期末と追いかける</b>だけ。これが埋まれば開始仕訳は機械的に書けます。</div>
+<div class="example">
+<div class="ex-head"><span class="ex-tag">例題</span><b>2年目の開始仕訳</b></div>
+<div class="ex-body">
+<p class="ex-q">上のタイムテーブルの設定で、連結第2年度(X2年4月1日〜)の開始仕訳を示しなさい。</p>
+<details class="ansbox"><summary>解答・解説を見る</summary>
+<div class="ansbox-body">
+<ol class="ex-step">
+<li>タイムテーブルから当期首の数字を写す:資本金500/利益剰余金270/のれん36/NCI154</li>
+<li>子の資本を借方で消し、親の投資とNCIを貸方へ</li>
+<li>貸借の差額(前期までの調整の親持分分)を「利益剰余金当期首残高」で調整する</li>
+</ol>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">子会社資本金当期首残高</td><td class="amt">¥500</td><td class="credt">子会社株式</td><td class="amt">¥600</td></tr>
+<tr><td class="dept">子会社利益剰余金当期首残高</td><td class="amt">¥270</td><td class="credt">非支配株主持分当期首残高</td><td class="amt">¥154</td></tr>
+<tr><td class="dept">のれん</td><td class="amt">¥36</td><td class="credt">利益剰余金当期首残高</td><td class="amt">¥52</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 借方806=貸方806で一致</td></tr>
+</table>
+<p class="ex-ans">開始仕訳は上のとおり(貸方の利益剰余金当期首残高52)</p>
+<p class="ex-why">貸方の52の正体:「前期までに親の利益剰余金に入った子会社関連の調整」の合計=前期利益の親持分96−配当修正40−のれん償却4=<b>52</b>。<b>検算</b>:NCI=770×20%=154 ✓/のれん=40−4=36 ✓/借貸一致806=806 ✓。開始仕訳はこの3つの検算ができるまで繰り返すのがコツ。</p>
+</div>
+</details>
+</div>
+</div>
+</div>
+
+<div class="card acc" id="r6">
+<div class="cardhead"><h3>第6回 のれんの償却・子会社利益の振替・配当の修正</h3><span class="freq s3">頻出★★★</span></div>
+<p>当期の連結修正仕訳は<b>この3つが毎年出る</b>。開始仕訳のあとに必ず書きます。</p>
+<h4>① のれんの償却</h4>
+<p>のれんは<b>取得の翌期から、20年以内(試験では10年など問題で指定)で均等償却</b>します。</p>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">のれん償却</td><td class="amt">¥4</td><td class="credt">のれん</td><td class="amt">¥4</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ のれん40÷10年=年4。のれん償却は連結損益計算書の販売費および一般管理費(または営業外費用)に表示</td></tr>
+</table>
+<h4>② 子会社利益の振替</h4>
+<p>子の純利益のうち<b>親以外の株主の分(NCI分)</b>を、NCIに振り替えます。親持分分は開始仕訳の利益剰余金調整に組み込まれています。</p>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">非支配株主に帰属する当期純損益</td><td class="amt">¥24</td><td class="credt">非支配株主持分当期変動額</td><td class="amt">¥24</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 1年目の例:S純利益120×20%=24をNCIへ。「非支配株主に帰属する当期純損益」は連結損益計算書の当期純利益の下に表示</td></tr>
+</table>
+<h4>③ 子会社配当金の修正</h4>
+<p>子が配当を出した場合、親の帳簿には「受取配当金(収益)」、子の帳簿には「剰余金の配当(利益剰余金の減少)」がある。連結では<b>グループ内部の配当はなかったこと</b>にする。</p>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">剰余金の配当</td><td class="amt">¥50</td><td class="credt">受取配当金</td><td class="amt">¥40</td></tr>
+<tr><td></td><td></td><td class="credt">非支配株主持分当期変動額</td><td class="amt">¥10</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 子の配当50を消す。親が受け取った40は親の収益から消し、NCIが受け取った10はNCIの減少に</td></tr>
+</table>
+<div class="warn">⚠️ 3本は毎年<b>ほぼ同じ形</b>。金額だけタイムテーブルから読み替えます。のれん償却の表示科目は教科書により「のれん償却費」と書かれることもあります。</div>
+</div>
+
+<div class="card acc" id="r7">
+<div class="cardhead"><h3>第7回 債権債務の相殺と貸倒引当金</h3><span class="freq s2">頻出★★</span></div>
+<h4>債権債務の相殺(成果連結の入口)</h4>
+<p>親が子に商品を売って売掛金200が生まれていたら、子には買掛金200がある。<b>グループ内部の債権債務は外部には存在しない</b>ので消します。</p>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">買掛金</td><td class="amt">¥200</td><td class="credt">売掛金</td><td class="amt">¥200</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ グループ内の買掛金・売掛金を相殺(金額は必ず一致)</td></tr>
+</table>
+<h4>貸倒引当金の調整</h4>
+<p>子の売掛金(グループ内債権)には貸倒引当金が設定されているかもしれません。でも相手はグループ内なので<b>貸倒の心配は不要</b>。引当金を消します。</p>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">貸倒引当金</td><td class="amt">¥10</td><td class="credt">貸倒引当金繰入</td><td class="amt">¥6</td></tr>
+<tr><td></td><td></td><td class="credt">利益剰余金当期首残高</td><td class="amt">¥4</td></tr>
+<tr><td colspan="4" style="background:#fafafc;font-size:12px;color:#585d63">↑ 引当金10を消す。当期に繰り入れた6は「貸倒引当金繰入」(今期の費用)から消し、前期から繰り越した分4は「利益剰余金当期首残高」の修正(前期の費用の取り消し)</td></tr>
+</table>
+<div class="tip">💡 ポイントは<b>「当期の費用なら当期の科目で消す、前期の費用なら利益剰余金当期首残高で消す」</b>という科目の使い分け。部分点を狙うなら、まず金額の大きな債権債務の相殺を確実に書きます。</div>
+</div>
+
+<div class="card acc" id="r8">
+<div class="cardhead"><h3>第8回 土地の未実現利益(ダウンストリームとアップストリーム)</h3><span class="freq s2">頻出★★</span></div>
+<p><b>未実現利益</b>=グループ内で売買したものがまだグループの中に残っているぶんの利益。「外に売れていない利益」なので連結では消します。土地は特別で、<b>土地は売れない限りずっと残る</b>ので、売却益は<b>全額</b>が未実現になります。</p>
+<h4>ダウンストリーム(親→子に売った)</h4>
+<p>親の帳簿に「土地売却益100(特別利益)」がある。売った土地は子が持っている。利益がついたのは親側なので、<b>親の売却益を全額消す</b>だけ。</p>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">土地売却益</td><td class="amt">¥100</td><td class="credt">土地</td><td class="amt">¥100</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 親の特別利益100を消し、子の帳簿上の土地を原価に戻す</td></tr>
+</table>
+<h4>アップストリーム(子→親に売った)</h4>
+<p>利益がついたのは<b>子会社側</b>。子の利益は親80%・NCI20%の持ち分なので、<b>按分して消す</b>。</p>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">子会社利益剰余金</td><td class="amt">¥80</td><td class="credt">土地</td><td class="amt">¥100</td></tr>
+<tr><td class="dept">非支配株主持分</td><td class="amt">¥20</td><td class="credt"></td><td class="amt"></td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 子の売却益100を消す。親持分80%分=80は「子会社利益剰余金」、NCI20%分=20は「非支配株主持分」から消す</td></tr>
+</table>
+<h4>翌期はどうなる?</h4>
+<p>土地は翌期以降も残っているので、<b>翌期の連結でも同じ消去を続ける</b>必要があります。ただし売却益はもう今期の科目にはないので、<b>「利益剰余金当期首残高」(アップストリームは子会社利益剰余金・非支配株主持分)で消す</b>形に変わります。</p>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">利益剰余金当期首残高(親持分分)</td><td class="amt">¥80</td><td class="credt">土地</td><td class="amt">¥100</td></tr>
+<tr><td class="dept">非支配株主持分</td><td class="amt">¥20</td><td class="credt"></td><td class="amt"></td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ アップストリームの翌期。ダウンストリームなら借方は「土地売却益→利益剰余金当期首残高100」になる</td></tr>
+</table>
+</div>
+
+<div class="card acc" id="r9">
+<div class="cardhead"><h3>第9回 商品売買の未実現利益(一番よく出る)</h3><span class="freq s3">頻出★★★</span></div>
+<p>親から子へ商品400を売った(売上400・仕入400)。2つの処理をセットで行います。</p>
+<ol class="steps">
+<li><b>グループ内の売上・仕入を相殺</b>:親の売上と子の仕入を消す</li>
+<li><b>期末在庫の未実現利益を消す</b>:子がまだ売り残した商品に含まれる利益を消す</li>
+</ol>
+<h4>① 相殺消去</h4>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">売上</td><td class="amt">¥400</td><td class="credt">仕入</td><td class="amt">¥400</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ グループ内の売上高・仕入高を消す。部分点の鉄板行</td></tr>
+</table>
+<h4>② 未実現利益の消去(ダウンストリーム・利益50が期末在庫に残った)</h4>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">仕入</td><td class="amt">¥50</td><td class="credt">商品</td><td class="amt">¥50</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 在庫に含まれる利益50を消す(「借方 仕入」で当期の売上原価を上げ、利益を打ち消す)</td></tr>
+</table>
+<h4>アップストリーム(子→親へ売った場合)</h4>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">子会社利益剰余金</td><td class="amt">¥40</td><td class="credt">商品</td><td class="amt">¥50</td></tr>
+<tr><td class="dept">非支配株主持分</td><td class="amt">¥10</td><td class="credt"></td><td class="amt"></td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 利益50は子の利益なので親持分80%=40・NCI20%=10に按分して消す</td></tr>
+</table>
+<h4>翌期の処理(前期の未実現利益をどうするか)</h4>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">利益剰余金当期首残高(ダウン)</td><td class="amt">¥50</td><td class="credt">商品</td><td class="amt">¥50</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 期首在庫を原価に戻す処理。前期に消した利益を「当期首残高」で再度消しておくと、商品が売れたときに利益が自然に当期に現れる。アップストリームなら借方は子会社利益剰余金・非支配株主持分に按分</td></tr>
+</table>
+</div>
+
+<div class="card acc" id="r10">
+<div class="cardhead"><h3>第10回 手形の相殺</h3><span class="freq s1">頻出★</span></div>
+<p>親が子から手形を受け取っていたら、親の「受取手形」と子の「支払手形」が同じ額で存在します。グループ内部の手形も外部の債権債務ではないので相殺します。</p>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">支払手形</td><td class="amt">¥300</td><td class="credt">受取手形</td><td class="amt">¥300</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 子の支払手形と親の受取手形を相殺</td></tr>
+<tr><td class="dept">割引手形</td><td class="amt">¥300</td><td class="credt">受取手形</td><td class="amt">¥300</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 子がこの手形を銀行で割り引いていた場合:個別帳簿では「割引手形(対照勘定)」になっているので、連結では相手がグループ内(親)であることを表す元の形に戻してから相殺する</td></tr>
+</table>
+<div class="tip">💡 手形の連結は<b>相殺+割引されていたら対照勘定を戻す</b>の2パターンだけ。なお、割引手形・裏書手形はグループ外の相手がいる場合(=本当の偶発債務)は連結でも残ります。</div>
+</div>
+
+<div class="card acc" id="r11">
+<div class="cardhead"><h3>総まとめ — 連結問題の解き方(答案を書く手順)</h3><span class="freq s3">頻出★★★</span></div>
+<ol class="steps">
+<li><b>資料を色分け</b>:持分割合・取得価額・取得時の子の資本・のれんの償却年数を丸で囲む</li>
+<li><b>タイムテーブルを書く</b>:子の純資産/NCI/のれんを「支配獲得日→当期首→当期末」で整理</li>
+<li><b>開始仕訳</b>:当期首の数字で資本連結(資本金・利益剰余金当期首残高・のれん ⇄ 子会社株式・NCI当期首残高・利益剰余金当期首残高)</li>
+<li><b>当期の3本</b>:のれん償却/利益の振替/配当の修正</li>
+<li><b>成果連結</b>:債権債務→貸倒引当金→未実現利益(商品・土地)→手形 の順</li>
+<li><b>検算</b>:NCI=当期末純資産×持分/のれん=タイムテーブルの残高/借貸一致 の3点</li>
+</ol>
+<div class="formula">のれん = 子会社株式の取得価額 − 支配獲得日の子会社純資産(時価評価後)×親持分<br>非支配株主持分 = 子会社純資産(時価評価後)×(1−親持分)<br>NCI当期末 = NCI当期首 + NCI分の当期純利益 − NCI分の配当</div>
+<div class="tip">💡 部分点戦略:時間がないときは<b>「開始仕訳の資本金・利益剰余金」「グループ内売上高と仕入高の相殺」「のれん償却」</b>の行だけでも確実に書く。1行ずつ採点されるので、取りやすい行から埋めるのが合格への近道です。</div>
+<div class="warn">⚠️ 教科書・講師により科目名に揺れがあります(「のれん償却/のれん償却費」「子会社利益剰余金/利益剰余金」など)。試験では問題文や答案様式の指定する科目名に従ってください。</div>
 </div></section>
 
 <section id="c3"><h2><span class="chip c">商業簿記③</span> 決算問題(精算表・財務諸表=第3問=20点)</h2>
@@ -1245,6 +1685,235 @@ footer{background:#141416;color:#9a9ea6;font-size:12px;padding:36px 20px 24px;ma
 </details>
 </div>
 </div>
+</div></section>
+
+<section id="sl"><h2><span class="chip c">商業簿記</span> 講義ノート(動画35回の要約)</h2>
+<p class="lead">YouTube「<b>簿記2級 商業簿記(連結会計以外)'26年度版</b>」(ふくしままさゆき氏・全35回)の内容を動画の流れに沿って要約。「テキストなしで動画4〜5周→予想問題・過去問」という同氏の学習法に沿って、<b>講義で語られる理屈(なぜ)を中心</b>にまとめました。連結は「<a href="renketsu.html">連結会計</a>」ページへ。既存ページで深掘りしている論点は要点+リンクにしています。</p>
+<div class="chips">
+<a href="#s0">勉強法と全体像</a><a href="#s1">預金・銀行勘定調整表</a><a href="#s2">商品</a><a href="#s3">手形・債権譲渡</a><a href="#s4">固定資産</a><a href="#s5">リース・役務</a><a href="#s6">無形・繰延</a><a href="#s7">有価証券</a><a href="#s8">貸倒・引当金</a><a href="#s9">純資産・株主資本等変動</a><a href="#s10">外貨・法人税・税効果</a><a href="#s11">本支店・合併</a><a href="#s12">その他の細かい論点</a>
+</div>
+
+<div class="card acc" id="s0">
+<div class="cardhead"><h3>第1〜2回 勉強法と「2級の共通の第一歩」</h3><span class="freq s2">学習法</span></div>
+<ol class="steps">
+<li><b>独学法(第1回)</b>:テキストは「辞書」として使い、講義(動画)で理屈を理解 → 同じ動画を<b>4〜5周</b> → 予想問題・過去問。いきなり問題集を解くより「理解してから解く」ほうが結果的に速い。</li>
+<li><b>第一歩(第2回)</b>:2級は「3級の範囲+新論点」。まず3級の仕訳(現金・売掛買掛・手形の基本・三分法・決算)を確実に。2級で新しく入るのは「試験の形式(5題・90分)」と「理屈の深さ(なぜそうするか)」。</li>
+<li><b>製造業会計(商業簿記の1論点)</b>:講義動画はない。工業簿記をマスターした後に過去問で補う(内容は工業簿記と重複するため)。</li>
+</ol>
+<div class="tip">💡 理論問題(第2問の空欄補充など)は「理屈を納得した人」だけ解ける。<b>暗記ではなく「なぜ」を追いかける</b>のがこの講義のスタイルです。</div>
+</div>
+
+<div class="card acc" id="s1">
+<div class="cardhead"><h3>第3〜4回 預金と銀行勘定調整表 — 3つのパターンを全部わかる</h3><span class="freq s3">頻出★★★</span></div>
+<p><b>銀行勘定調整表</b>は「企業の帳簿(当座預金勘定)」と「銀行の記帳」のズレを説明する表。ズレの原因は<b>4種類</b>:</p>
+<table class="tbl">
+<tr><th>原因</th><th>企業</th><th>銀行</th><th>修正仕訳は?</th></tr>
+<tr><td>未記入預入(先に銀行に預けた)</td><td>未記入</td><td>記帳済</td><td><b>必要</b>(企業が遅れてる)</td></tr>
+<tr><td>未渡小切手(小切手を振出済・まだ銀行で引落)</td><td>記帳済</td><td>未記入</td><td><b>不要</b></td></tr>
+<tr><td>銀行手数料(銀行が引落済)</td><td>未記入</td><td>記帳済</td><td><b>必要</b></td></tr>
+<tr><td>預金利息(銀行が入金済)</td><td>未記入</td><td>記帳済</td><td><b>必要</b></td></tr>
+</table>
+<p>作り方は講義では<b>3パターン</b>が紹介されます。どのパターンでも「<b>企業側が未記入のものだけが修正仕訳の対象</b>」という結論は変わりません。</p>
+<h4>パターン① 両者区分調整法(最も一般的)</h4>
+<p>左に「帳簿残高」、右に「銀行残高」を置き、それぞれ<b>同じ調整後残高</b>まで近づける。</p>
+<div class="example">
+<div class="ex-head"><span class="ex-tag">例題</span><b>3パターンを同じ取引で書き分ける</b></div>
+<div class="ex-body">
+<p class="ex-q">当座預金勘定残高500,000円、銀行残高481,000円。原因:①未記入預入80,000 ②未渡小切手100,000 ③銀行手数料2,000(未記入) ④預金利息3,000(未記入)。</p>
+<details class="ansbox"><summary>解答・解説を見る</summary>
+<div class="ansbox-body">
+<ol class="ex-step">
+<li>帳簿残高側:500,000+未記入預入80,000+利息3,000−手数料2,000=<b>581,000</b>(調整後残高)</li>
+<li>銀行残高側:481,000+未渡小切手100,000=<b>581,000</b> ✓ 両者が一致</li>
+<li>修正仕訳は<b>企業が未記入の①③④だけ</b></li>
+</ol>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">当座預金</td><td class="amt">¥80,000</td><td class="credt">売掛金</td><td class="amt">¥80,000</td></tr>
+<tr><td class="dept">当座預金</td><td class="amt">¥3,000</td><td class="credt">受取利息</td><td class="amt">¥3,000</td></tr>
+<tr><td class="dept">支払手数料</td><td class="amt">¥2,000</td><td class="credt">当座預金</td><td class="amt">¥2,000</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 修正仕訳:当座預金が+81,000になり、帳簿残高581,000=調整後残高に</td></tr>
+</table>
+<p><b>パターン② 企業残高基準法</b>:「企業残高500,000」を起点に、<b>1列だけで</b>銀行残高481,000まで調整する(修正仕訳と同じ方向の項目を加減)。→500,000+預入80,000+利息3,000−手数料2,000−未渡小切手100,000=481,000。実質「修正仕訳をした後の残高から、銀行側がまだ知らない未渡小切手を引く」形。</p>
+<p><b>パターン③ 銀行残高基準法</b>:「銀行残高481,000」を起点に、1列で企業残高500,000まで調整。→481,000+未渡小切手100,000−未記入預入80,000−利息3,000+手数料2,000=500,000。</p>
+<p class="ex-ans">調整後残高581,000(3パターンとも同一)</p>
+<p class="ex-why"><b>本質は1つ</b>:「企業がまだ知らないこと(未記入預入・手数料・利息)」だけ帳簿に足りない=修正仕訳が必要。「銀行がまだ知らないこと(未渡小切手)」は帳簿は正しい=仕訳不要。この1行が理解できればパターンの違いは「表の並べ方の好み」でしかありません。</p>
+</div>
+</details>
+</div>
+</div>
+<div class="warn">⚠️ 当座借越(銀行残高がマイナス)になるときは、「当座預金」の残高を一旦「当座借越」に振り替えてから調整する手順が加わる。精算表や答案で「当座借越」という負債科目を出す練習も必要。</div>
+</div>
+
+<div class="card acc" id="s2">
+<div class="cardhead"><h3>第5〜7回 商品 — 原価対立法・先入先出法・減耗の原価性・収益認識</h3><span class="freq s3">頻出★★★</span></div>
+<h4>商品①(第5回):売上原価対立法と先入先出法</h4>
+<ul>
+<li>売上原価対立法・返品・割戻・割引の基本 → <a href="sho-boki-1.html">商業簿記①(丁寧版)</a>で詳解済み。</li>
+<li><b>先入先出法・移動平均法</b>は「商品有高帳」で数量・単価・金額を追う。先入先出法は「<b>出庫のたびに一番古い在庫から出す</b>」:期末在庫=最も新しい仕入分が残る。移動平均法は「出庫のたびに平均単価を計算し直す」。</li>
+</ul>
+<h4>商品②(第6回):棚卸減耗と評価損の「原価性」判定</h4>
+<div class="formula">棚卸減耗損 = 帳簿数量 − 実地数量<br>①正常な減耗(毎年ある程度起きる)→ 原価性あり → <b>売上原価または販売費および一般管理費</b><br>②異常な減耗(災害・盗難など)→ 原価性なし → <b>営業外費用</b>(または特別損失)<br>商品評価損 = 帳簿価額 − 正味売却価額 → <b>売上原価に含めて表示</b></div>
+<div class="tip">💡 「減耗」は起きた理由で区分が変わるのが理屈。正常なものは商品を売るために必然的にかかるコスト(原価)、異常なものはそうではない(営業外)。</div>
+<h4>商品③(第7回):契約資産・契約負債</h4>
+<p>2022年度から追加。<b>契約資産=売ったけどまだ請求書を出してない</b>(出荷・検収は済)/<b>契約負債=先にお金をもらった</b>。科目名が変わっただけで考え方は「未収金」「前受金」と同じ → <a href="sho-boki-1.html">商業簿記①の収益認識</a>で詳解済み。</p>
+</div>
+
+<div class="card acc" id="s3">
+<div class="cardhead"><h3>第8〜9回 手形と売掛金の譲渡・電子記録債権</h3><span class="freq s3">頻出★★★</span></div>
+<h4>手形(第8回)</h4>
+<p>裏書・割引・不渡・更改 → <a href="sho-boki-1.html">商業簿記①の手形</a>で詳解済み。ここでは理屈の要点だけ:</p>
+<ul>
+<li><b>裏書・割引=対照勘定</b>:手形を他人に渡した瞬間、「手形が不渡りになったら弁済する義務(偶発債務)」が残る。だから「持ってないけど責任はある」を対照勘定で表現する。</li>
+<li><b>更改</b>:支払えないから期限を延ばしてもらう。旧手形を消して新手形を計上(利息がつくなら借方に支払利息)。</li>
+</ul>
+<h4>売掛金の譲渡(第8回後半)・ファクタリング</h4>
+<div class="formula">売掛金の譲渡には2タイプがある:<br><b>償還請求権あり</b>(取立不能でも買い戻す義務)→「売掛金譲渡損」として処理(リスクは残る)<br><b>償還請求権なし</b>(リスクごと売り切る)→ 金融資産の移転として<b>売掛金を消す</b>(対価との差は売掛金譲渡損益)</div>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">当座預金</td><td class="amt">¥290,000</td><td class="credt">売掛金</td><td class="amt">¥300,000</td></tr>
+<tr><td class="dept">売掛金譲渡損</td><td class="amt">¥10,000</td><td class="credt"></td><td class="amt"></td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 償還請求権なしで売掛金300,000を290,000で売却(ファクタリング)</td></tr>
+</table>
+<h4>電子記録債権の譲渡・売却(第9回)</h4>
+<p>電子記録債権も<b>裏書・割引・譲渡</b>ができる。売却するなら「借方 当座預金・電子記録債権売却損/貸方 電子記録債権」。手形と同じ<b>対照勘定の発想</b>(裏書譲渡なら電子記録債権裏書)。</p>
+</div>
+
+<div class="card acc" id="s4">
+<div class="cardhead"><h3>第10〜13回 有形固定資産 — 除却・買替・貯蔵品・資本的支出・割賦</h3><span class="freq s3">頻出★★★</span></div>
+<h4>第10回:除却・廃棄・買替・売却・貯蔵品</h4>
+<ul>
+<li>除却・売却 → <a href="sho-boki-1.html">商業簿記①の固定資産</a>で詳解済み。</li>
+<li><b>廃棄</b>:売れずに捨てる=除却損と同様(固定資産除却損)。</li>
+<li><b>買替</b>(交換):古い備品を処分して新しい備品を買う。古い備品の帳簿価額と新備品の取得価額の差で<b>固定資産交換差益・差損</b>を認識する形の問題。</li>
+<li><b>貯蔵品</b>:他社に預けている自分の資産(または自分が預かってる他人の資産)。<b>自分が預けた分=自分のBSの資産(貯蔵品)</b>、他人から預かった分は<b>自分のBSに載せない</b>(貯蔵品として受入れた場合は対照勘定または備忘記録)。</li>
+</ul>
+<h4>第11回:建設仮勘定・資本的支出と収益的支出・火災未決算</h4>
+<div class="formula"><b>資本的支出</b>:資産の価値を高める・寿命を延ばす支出 → <b>資産計上</b>(将来償却)<br><b>収益的支出</b>:その期の維持・修理だけの支出 → <b>当期の費用</b>(修繕費)<br>判定の目安:性能アップ(空調つき→資本的)/壊れたから直した(収益的)</div>
+<ul>
+<li><b>火災未決算</b>:焼けた資産がいくらか確定していない状態。確定まで「火災未決算勘定」で暫定的に記帳し、確定したら正式に仕訳し直す。</li>
+<li>建設仮勘定 → <a href="sho-boki-1.html">商業簿記①</a>で詳解済み。</li>
+</ul>
+<h4>第12回:200%定率法(メンバー限定)</h4>
+<p>試験の主流「残存価額ゼロの定率法」を<b>年数逆数法</b>で説明する内容(償却率=2÷耐用年数×200%の考え方)。本試験では償却率が与えられるので、考え方を知っていれば十分。</p>
+<h4>第13回:割賦購入(仕訳を3通り)</h4>
+<p>割賦購入は「利息をどう扱うか」で処理の流れが変わる。3パターン:</p>
+<table class="tbl">
+<tr><th>パターン</th><th>取得時</th><th>支払・決算時</th></tr>
+<tr><td>①利息込みで一括(簡便)</td><td>借 機械装置(総額)/貸 未払金</td><td>支払のたび「借 未払金/貸 当座預金」(利息を区別しない)</td></tr>
+<tr><td>②利息区分(割賦未実現利息)</td><td>借 機械装置(現価)・割賦未実現利息(総額)/貸 未払金(総額)</td><td>支払のたび「借 未払金/貸 当座預金」+「借 支払利息/貸 割賦未実現利息(定額)」</td></tr>
+<tr><td>③経過利息を決算で計上</td><td>②と同じ</td><td>支払日と決算日がずれるときは決算日に経過利息を未払利息で計上</td></tr>
+</table>
+<div class="tip">💡 2級の本命は<b>②の割賦未実現利息</b>方式 → <a href="sho-boki-1.html">商業簿記①の割賦購入</a>で詳解済み。①は「利息を無視する簡便法」として比較で押さえる。</div>
+</div>
+
+<div class="card acc" id="s5">
+<div class="cardhead"><h3>第14〜15回 リース取引と役務業会計</h3><span class="freq s2">頻出★★</span></div>
+<ul>
+<li><b>リース(第14回)</b>:利子込み法・利子抜き法 → <a href="sho-boki-1.html">商業簿記①のリース(例題つき)</a>で詳解済み。理屈:「実質、買ったのと同じだから資産に載せる」=権限移転基準。</li>
+<li><b>役務業会計(第15回)</b>:サービス業の収益認識。提供した分を収益に、まだの分は負債(前受収益)。</li>
+</ul>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">現金</td><td class="amt">¥600,000</td><td class="credt">売上</td><td class="amt">¥450,000</td></tr>
+<tr><td></td><td></td><td class="credt">前受収益</td><td class="amt">¥150,000</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 6か月分600,000を受領し、提供済み4か月分だけ収益に(残り2か月分は前受収益=契約負債)</td></tr>
+<tr><td class="dept">役務原価</td><td class="amt">¥200,000</td><td class="credt">現金・未払金</td><td class="amt">¥200,000</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 役務の提供に要した原価は「役務原価」(売上原価に対応する科目)で表示</td></tr>
+</table>
+</div>
+
+<div class="card acc" id="s6">
+<div class="cardhead"><h3>第16回 無形固定資産と研究開発費</h3><span class="freq s2">頻出★★</span></div>
+<table class="tbl">
+<tr><th>科目</th><th>償却</th><th>メモ</th></tr>
+<tr><td>のれん</td><td>20年以内・均等</td><td>営業外費用に「のれん償却費」表示</td></tr>
+<tr><td>ソフトウェア(自社利用)</td><td>5年以内・均等</td><td>開発中はソフトウェア仮勘定。研究開発費に計上すべきものは費用化</td></tr>
+<tr><td>特許権・著作権・商標権</td><td>残存期間・均等</td><td>外部購入は取得価額。自社開発は研究開発費(資産化しない)</td></tr>
+</table>
+<div class="formula">研究開発費の原則:<b>将来の収益獲得が確実でない</b>から、発生したらその期の費用(販売費および一般管理費)にする。</div>
+</div>
+
+<div class="card acc" id="s7">
+<div class="cardhead"><h3>第17〜19回 有価証券 — 4分類の整理と端数利息の表示</h3><span class="freq s3">頻出★★★</span></div>
+<table class="tbl">
+<tr><th>分類</th><th>評価</th><th>評価差額の行き先</th><th>売却損益</th></tr>
+<tr><td>売買目的</td><td>時価法</td><td><b>損益計算書</b>(有価証券評価差額)</td><td>営業外損益</td></tr>
+<tr><td>満期保有目的</td><td>償却原価法(定額)</td><td>なし(額面へ近づける)</td><td>営業外損益</td></tr>
+<tr><td>子会社株式・関連会社株式</td><td>取得原価(減損のみ)</td><td>なし</td><td>特別損益</td></tr>
+<tr><td>その他有価証券</td><td>時価法</td><td><b>純資産</b>(税効果込み)</td><td>営業外損益(評価差額金を消去して原価基準へ)</td></tr>
+</table>
+<ul>
+<li>詳しい仕訳・例題 → <a href="sho-boki-1.html">商業簿記①の有価証券</a>。</li>
+<li><b>第19回「端数利息の表示」</b>:社債を利払日以外で取得したときの経過利息(前払利息)。期末に跨る場合の<b>表示</b>が論点:決算日時点で「次の利払日までの期間」に対応する前払利息は流動資産、利払日を過ぎる部分の処理に注意。2級では「前払利息で資産計上→利払時に受取利息と相殺」の流れと、<b>貸借対照表に流動資産として表示する</b>ことを押さえる。</li>
+<li><b>金利調整</b>(第17回で触れる):償却原価法の本質は「額面金利と市場金利の差を調整する」こと。アコー・プレミアム → <a href="sho-boki-1.html">商業簿記①</a>。</li>
+</ul>
+</div>
+
+<div class="card acc" id="s8">
+<div class="cardhead"><h3>第20〜21回 貸倒引当金と引当金</h3><span class="freq s3">頻出★★★</span></div>
+<ul>
+<li><b>貸倒引当金(第20回)</b>:個別評価・一括評価・表示区分 → <a href="sho-boki-1.html">商業簿記①(例題つき)</a>で詳解済み。</li>
+<li><b>償却債権取立益</b>:3級の「貸倒引当金戻入」との違いに注意。貸倒れにした債権が<b>後から</b>戻ってきたら「借方 当座預金/貸方 償却債権取立益」(営業外収益)。<b>引当金を設定した時点での調整は貸倒引当金戻入</b>、<b>貸倒れにした後の回収は償却債権取立益</b>。</li>
+<li><b>引当金②(第21回)</b>:修繕・賞与・退職給付・返品調整引当金 → <a href="sho-boki-1.html">商業簿記①の引当金</a>で詳解済み。表示区分(商品保証・賞与=販管費/修繕=営業外費用)と税効果との関係(損金不算入→繰延税金資産)をセットで。</li>
+</ul>
+</div>
+
+<div class="card acc" id="s9">
+<div class="cardhead"><h3>第22〜23回・第30回 株式会社の会計と財務諸表</h3><span class="freq s3">頻出★★★</span></div>
+<ul>
+<li><b>第22回 株式の発行</b>:会社法の理屈「払込額の1/2を超えない額を資本準備金に(細則でほぼ全額)」→ 試験では「発行価額の1/2を資本金とする」指示。<b>純資産=株主資本+評価・換算差額等+新株予約権</b>の構造をまず押さえる。</li>
+<li><b>第23回 配当と剰余金の処分・自己株式</b>:財源の種類(利益剰余金/資本剰余金)で借方の科目が変わる。自己株式の取得・処分・消却 → <a href="sho-boki-1.html">商業簿記①の株式会社</a>で詳解済み。</li>
+<li><b>第30回 株主資本等変動計算書</b>:列が「資本金・資本剰余金・利益剰余金・自己株式・その他有価証券評価差額金」、行が「当期首残高/増減事由/当期末残高」。<b>列ごとに縦に追う</b> → <a href="sho-boki-2.html">商業簿記②</a>の表つき例を参照。</li>
+</ul>
+</div>
+
+<div class="card acc" id="s10">
+<div class="cardhead"><h3>第24〜26回・第28〜29回 外貨・法人税等・税効果会計</h3><span class="freq s2">頻出★★</span></div>
+<ul>
+<li><b>外貨換算(第24回 前半)</b>:取得時レートで記帳→決算日レート(または予約レート)で再換算→差額は為替差損益。円安・円高でどちらに動くかを<b>自分の立場(債権か債務か)</b>で判断する。</li>
+<li><b>外貨換算(第25回 後半)為替予約</b>:予約があると<b>決算日レートは使わず予約レートで一発換算</b>(振当処理)。予約差額の期間配分は2級ではしない。</li>
+<li><b>法人税等(第26回)</b>:法人税+住民税=「法人税等」(未払法人税等)/事業税=「事業税引当金」。PLは税引前当期純利益−法人税等−事業税=当期純利益 → <a href="sho-boki-1.html">商業簿記①の税金</a>。</li>
+<li><b>税効果会計(第28回 理論/第29回 計算)</b>:一時差異×法定実効税率。<b>その他有価証券の税効果は純資産側</b>が最大のひっかけ → <a href="sho-boki-2.html">商業簿記②の税効果(例題つき)</a>。</li>
+<li><b>第27回 加速償却(直接控除法)</b>:税法上の特別償却(普通より速く償却できる)を会計でも記帳した場合の処理。2級の本試験では軽くしか出ないが、「税法の償却>会計の償却」が税効果の繰延税金負債になる理由の理解につながる。</li>
+</ul>
+</div>
+
+<div class="card acc" id="s11">
+<div class="cardhead"><h3>第32〜33回 本支店会計・合併と事業譲受</h3><span class="freq s2">頻出★★</span></div>
+<ul>
+<li><b>本支店会計(第32回)</b>:未達取引の補正・内部利益の控除・合併財務諸表 → <a href="sho-boki-2.html">商業簿記②(例題つき)</a>で詳解済み。理屈:「本店と支店は別会社のように帳簿を持つが、実体は1社。だから内部取引を消して1社ぶんにまとめる」。</li>
+<li><b>合併と事業譲受(第33回)</b>:<b>合併</b>=会社ごと承継(全部の資産負債+のれん)。<b>事業譲受</b>=事業(営業)だけを買う(指定された資産負債のみ+のれん)。借方は「受け取る資産(時価)」、貸方は「対価(交付株式)」。両者の違いは<b>承継する範囲</b>だけ。</li>
+</ul>
+</div>
+
+<div class="card acc" id="s12">
+<div class="cardhead"><h3>第31回・第34〜35回 その他の論点(保証債務・未決算・月次決算・3級の復習)</h3><span class="freq s1">頻出★</span></div>
+<ul>
+<li><b>保証債務</b>:債務保証義務見返・債務保証義務(対照勘定)。履行時は「借方 不渡手形/貸方 当座預金」→ <a href="sho-boki-1.html">商業簿記①の債務の保証</a>。</li>
+<li><b>未決算・月次決算</b>:仮受金・仮払金の精算、月次決算での仕訳の流れ。縦形式(答案様式)の練習もこのあたりで。</li>
+<li><b>第34回 3級の復習&発展</b>:未収收益・未払費用・前払費用・前受收益の整理。2級の決算整理の土台。</li>
+<li><b>第35回 社会保険</b>:給与計算の前提(健康保険・厚生年金・雇用保険・源泉所得税)。<b>給料から天引きした分=預り金</b>(負債)、「会社負担分=法定福利費」。2級の本試験では給料・賦課賃金の仕訳の基礎として出る。</li>
+</ul>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">給料</td><td class="amt">¥300,000</td><td class="credt">預り金</td><td class="amt">¥45,150</td></tr>
+<tr><td></td><td></td><td class="credt">現金</td><td class="amt">¥254,850</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 給料300,000支給(社会保険料22,350+源泉所得税22,800を天引き=預り金45,150)</td></tr>
+<tr><td class="dept">法定福利費</td><td class="amt">¥33,525</td><td class="credt">預り金</td><td class="amt">¥33,525</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 会社負担分の社会保険料(翌月支払時に預り金とまとめて納付)</td></tr>
+</table>
+</div>
+
+<div class="card pla">
+<div class="cardhead"><h3>この講義ノートの使い方(学習ロードマップ)</h3></div>
+<ol class="steps">
+<li>まず<a href="exam.html">試験の全体像</a>で配点と解く順番を決める</li>
+<li>このページを動画の代わりに1周(わからない論点はリンク先の丁寧版+例題で補強)</li>
+<li><a href="drill.html">実戦ドリル</a>・<a href="shiwake.html">仕訳問題集</a>・<a href="term-quiz.html">用語クイズ</a>で反復</li>
+<li><a href="mock.html">本試験形式 模試</a>を90分で解いて自己採点</li>
+<li>まちがえた論点に戻り、<a href="strategy.html">ひっかけチェックリスト</a>で最終確認</li>
+</ol>
 </div></section>
 
 <section id="k1"><h2><span class="chip i">工業簿記①</span> 原価の流れと費目別計算(第4問(1)=12点)</h2>
@@ -1653,13 +2322,211 @@ footer{background:#141416;color:#9a9ea6;font-size:12px;padding:36px 20px 24px;ma
 </div>
 </div></section>
 
+<section id="kl"><h2><span class="chip k">工業簿記</span> 講義ノート(動画35回の要約)</h2>
+<p class="lead">YouTube「<b>簿記2級 工業簿記(全35回)</b>」(ふくしままさゆき氏)の内容を動画の流れに沿って要約。同氏の進め方は「<b>①はじめの一歩(第1〜2回)+②基礎17本を番号順(部門別計算は最後)で一周 → ③総合原価・標準原価・CVP・直接原価 → ④過去問</b>」。このページもその順番のまま、「材料費→労務費→経費→個別原価→総合原価→標準原価→CVP・直接原価」の一本道でまとめました。</p>
+<div class="chips">
+<a href="#k0">入門・原価と非原価</a><a href="#k1">材料費</a><a href="#k2">労務費</a><a href="#k3">経費</a><a href="#k4">製造間接費の配賦</a><a href="#k5">個別原価計算・仕損</a><a href="#k6">部門別計算</a><a href="#k7">総合原価計算</a><a href="#k8">追加材料・工程別・組別等級別</a><a href="#k9">財務諸表(製造原価報告書)</a><a href="#k10">標準原価計算</a><a href="#k11">CVP分析</a><a href="#k12">直接原価計算</a><a href="#k13">本社工場・販売費</a>
+</div>
+
+<div class="card acc" id="k0">
+<div class="cardhead"><h3>第1〜3回 入門と「原価と非原価」</h3><span class="freq s3">頻出★★★</span></div>
+<ul>
+<li><b>工業簿記の全体像(第2回)</b>:商業簿記の「商品」を分解したものが工業簿記。<b>原価=材料費+労務費+経費</b>を足して「製品」を作り、売ると売上。製造原価報告書(材料→仕掛→製品)と損益計算書(製品→売上原価)の流れがすべての土台。</li>
+<li><b>原価と非原価(第3回)</b>:<b>原価=製品のために払ったお金(経営目的に関連する)</b>。原価にならないもの(非原価)=①経営目的に関連しない(福祉・寄付・利息・法人税等)②異常な状態を原因とする(火災損失・盗難)③他の目的額(税法上の目的で行われるもの)。</li>
+</ul>
+<div class="tip">💡 「営業活動に関係あるか・正常か」の2つの問いで原価/非原価を判別。これが第3問の理論問題でよく出る。<a href="ko-boki-1.html">工業簿記①</a>でも詳解済み。</div>
+</div>
+
+<div class="card acc" id="k1">
+<div class="cardhead"><h3>第4〜5回 材料費</h3><span class="freq s3">頻出★★★</span></div>
+<ul>
+<li>消費数量の把握:継続記録法(材料仕入帳+棚卸で修正)・棚卸計算法(期首+仕入−期末)/入手価格・消費価格:先入先出法・移動平均法 → <a href="ko-boki-1.html">工業簿記①</a>で詳解済み。</li>
+<li>講義の理屈:「材料費=数量×単価」。数量は帳簿で、単価は計算方法で決まる。<b>3級の商品有高帳と丸同じ</b>計算なので、そこが分かっていれば材料費は余裕。</li>
+<li>注意点:<b>仕入値引・割戻は仕入のマイナス(買掛金から控除)</b>、材料費の区分手続き(直送材料・入庫/不入庫材料)。</li>
+</ul>
+</div>
+
+<div class="card acc" id="k2">
+<div class="cardhead"><h3>第6〜7回 労務費</h3><span class="freq s3">頻出★★★</span></div>
+<ul>
+<li>賃金の種類:賃金・給料・雑給。<b>消費賃金=支払賃金の調整(未払・前払)</b>+労務主費と福利施設負担額・賞与のうち労務費性のあるもの。</li>
+<li><b>直接賃金の計算</b>:出来高給=出来高×出来高賃率/日給月給=作業時間×賃率+各種手当。</li>
+<li><b>予定消費賃率(第7回)</b>:実際の賃率は後からしか分からないから、あらかじめ決めた賃率(予定)で消費額を計算 → <b>賃率差異</b>が発生したら経費(または労務費)で処理。試験では「予定消費賃率で計算→差異を経費に」の一連の流れを問われる → <a href="ko-boki-1.html">工業簿記①</a>で詳解済み。</li>
+</ul>
+</div>
+
+<div class="card acc" id="k3">
+<div class="cardhead"><h3>第8回 経費</h3><span class="freq s2">頻出★★</span></div>
+<ul>
+<li>経費の種類:減価償却費・保険料・電力料など。<b>消費額の計算方法が科目ごとに決まっている</b>(月割・測定・複雑なものは仕入帳や勘定から)。</li>
+<li><b>経費配賦表</b>:部門共通の経費を各部門に配賦する表(配賦基準:床面積・従業員数・機械の馬力数など)。</li>
+<li>論点:<b>法定福利費は労務費か経費か</b>(原価計算基準では労務主費+福利施設負担額で整理)、動力費の配賦(機械運転時間で配賦)。</li>
+</ul>
+</div>
+
+<div class="card acc" id="k4">
+<div class="cardhead"><h3>第9〜10回 製造間接費 — 配賦と差異</h3><span class="freq s3">頻出★★★</span></div>
+<ul>
+<li><b>製造間接費=製品ごとに直接つけられない原価</b>(共通の機械の償却・工場長の給料など)。だから「予定配賦率」であらかじめ配賦する。予定配賦率=予定間接費(月)÷予定配賦基準量。</li>
+<li>配賦基準:機械運転時間・直接労働時間・直接材料費など(原価の発生と関係が深い基準を選ぶ)。</li>
+<li><b>配賦差異(第10回)</b>:予定で配賦した額と実際発生額のズレ。<b>配賦不足=実際>予定(借方)</b>・<b>配賦超過=実際<予定(貸方)</b>。処理は①製造間接費勘定で残す②製造間接費配賦差異勘定③原価差異として売上原価へ。試験では金額計算+借方・貸方どちらかの判定 → <a href="ko-boki-2.html">工業簿記②(例題つき)</a>。</li>
+</ul>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">製造間接費配賦差異</td><td class="amt">¥50,000</td><td class="credt">製造間接費</td><td class="amt">¥50,000</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 実際550,000 − 予定配賦500,000 = 不足50,000(実際のほうが多くかかった)</td></tr>
+</table>
+<div class="tip">💡 覚え方:「実際のほうが大きい=足りなかった=借方(足す)」。予定のほうが大きければ逆(貸方)。差異は最終的に売上原価に加減(配賦不足=原価が増える)。</div>
+</div>
+
+<div class="card acc" id="k5">
+<div class="cardhead"><h3>第11〜12回 個別原価計算と仕損</h3><span class="freq s3">頻出★★★</span></div>
+<ul>
+<li><b>個別原価計算</b>:造船・建築など「1件ごとに指図書」を作る。直接費は指図書へ直接入力、間接費は予定配賦率で → <a href="ko-boki-1.html">工業簿記①の個別原価計算(例題つき)</a>。</li>
+<li><b>仕損(第12回)</b>:作業中にできた不良品。処理は2つ:</li>
+</ul>
+<div class="formula"><b>仕損費の計算</b>(正常な仕損・完成度が低い場合)<br>仕損費 = 仕損品の完成品換算量 × 製品1個あたり原価(または仕損の負担額)− 仕損品の評価額<br>仕損品が売れる・代用できる場合は評価額を差し引く<br><b>処理方法</b>:①指図書に賦課(同じ指図書に加算)②製造間接費に賦課(間接費として全指図書に配賦)③仕損を「仕損費」として処理しない(評価額で仕損品を入庫)</div>
+<div class="tip">💡 「異常な仕損」は非原価(営業外費用または特別損失)。<b>正常か異常か</b>を最初に判定するのが答案の型。</div>
+</div>
+
+<div class="card acc" id="k6">
+<div class="cardhead"><h3>第13〜14回 部門別計算(基礎17本のラスト)</h3><span class="freq s3">頻出★★★</span></div>
+<ul>
+<li>講義の進め方:「部門別計算は基礎の総まとめだから最後にやる」。<b>①費目別計算 → ②部門別計算 → ③製品別計算</b>の3段階の真ん中。</li>
+<li><b>部門個別費と部門共通費</b>:その部門だけで発生した費は直接賦課、複数部門に共通の費は<b>配賦基準</b>(床面積・従業員数・機械時間など)で配賦。</li>
+<li><b>補助部門費の配賦(相互配賦法)</b>:補助部門同士もお互いにサービスし合っているので、①直接配賦法(無視)②相互配賦法(1回だけ相互配賦)③連続配賦法(差額が小さくなるまで)→ <a href="ko-boki-2.html">工業簿記②(計算例つき)</a>。</li>
+<li><b>第14回(発展)</b>:計画段階から部門別に予定配賦率を組み立てる問題(第一次・第二次配賦→製品への配賦率作成)。本試験の第3問・第4問レベルの配点の高い問題。</li>
+</ul>
+</div>
+
+<div class="card acc" id="k7">
+<div class="cardhead"><h3>第15〜19回 総合原価計算 — 減損・仕損・副産物</h3><span class="freq s3">頻出★★★</span></div>
+<ul>
+<li><b>単純総合原価計算(第15回)</b>:同一製品を連続生産(化学・食品など)。期末仕掛品の評価が核心:<b>平均法</b>(期首+当期を全部混ぜて平均)・<b>先入先出法</b>(期首分から先に完成させる)→ <a href="ko-boki-2.html">工業簿記②(例題つき)</a>。</li>
+<li><b>減損(第15〜17回)</b>:蒸発・切削くずなど「自然に減るもの」。正常な減損は<b>良品が負担</b>(仕損と違い、評価額が生じないのが基本)。</li>
+<li><b>正常仕損(第17回)</b>:完成度で仕損費を計算。非正常(度外視)は仕損費を計算せず不良品の価値だけ記録。</li>
+<li><b>第18回 副産物・作業屑</b>:主産物と同時に出るもの。評価額(売価−販売費・一般管理費など)を<b>完成品総合原価から差し引く</b>。</li>
+<li><b>第19回「どこで減損・仕損が起きたか分からない」問題</b>:工程のどこで発生したかの仮定が与えられたとき、<b>完成度に置く位置</b>(完成時点? 半分?)で期末仕掛品の負担が変わる。本試験でも出る判定型。</li>
+</ul>
+<div class="example">
+<div class="ex-head"><span class="ex-tag">例題</span><b>平均法の期末仕掛品評価+正常減損</b></div>
+<div class="ex-body">
+<p class="ex-q">期首仕掛品100個(5,000円・進捗度50%)、当期投入900個(材料費85,000円・加工費72,000円)、当期完成800個、期末仕掛品200個(進捗度50%)、正常減損は完成時に100個発生。平均法で期末仕掛品原価を求めよ。</p>
+<details class="ansbox"><summary>解答・解説を見る</summary>
+<div class="ansbox-body">
+<ol class="ex-step">
+<li>完成品換算量(材料):期末仕掛品200個(材料は最初に全部投入されるので進捗度に関係なく100%)+減損は完成時=完成品換算で完成品と同じ扱いにできる(工程終点なら減損は期末仕掛品に負担させない)。良品基準で計算:期初100+投入900=1,000、完成800+期末200=1,000 → 減損100個分は完成品が負担。</li>
+<li>材料費平均法:平均単価=(5,000+85,000)÷(100+900)=9 → 期末仕掛品材料費=200×9=18,000円</li>
+<li>加工費換算量:完成800+期末200×50%=100 → 900(減損100個は完成時に発生=完成品換算で完成品と同列なので、加工費も期末仕掛品に負担させない)</li>
+<li>加工費平均単価:加工費の期首分は期首仕掛品原価5,000円に含まれていると解釈し、期首換算量100×50%=50+投入900=950…(講義では「期首仕掛品の原価内訳が分かる」型で計算。本例では期首加工費2,000円と仮定)</li>
+<li>このように「換算量をどこに置くか」が総合原価の全て。減損は「工程のどこで起きたか」で良品・期末仕掛品の負担が変わる。</li>
+</ol>
+<p class="ex-ans">期末仕掛品材料費18,000円(加工費は期首内訳の仮定による)</p>
+<p class="ex-why"><b>なぜ?</b>平均法は「全部まぜて平均」なので分子=期首+当期、分母=期首換算量+当期投入換算量。分母に期首分を入れるのが平均法、入れないのが先入先出法。<b>減損・仕損の換算量を完成と同じ位置に置けば期末仕掛品は負担しない</b>(工程終点発生なら期末仕掛品はまだそこに届いていないから)。この原則で大半の問題が解ける。</p>
+</div>
+</details>
+</div>
+</div>
+</div>
+
+<div class="card acc" id="k8">
+<div class="cardhead"><h3>第20〜22回 追加材料・工程別・組別等級別</h3><span class="freq s2">頻出★★</span></div>
+<ul>
+<li><b>追加材料(第20回)</b>:工程の途中で材料を足す。<b>増産型</b>(材料の換算量に加える)か<b>加工助成型</b>(加工費に加える)かの判定が論点 → <a href="ko-boki-2.html">工業簿記②</a>。</li>
+<li><b>工程別総合原価計算(第21回)</b>:工程ごとに仕掛品勘定を持ち、完成したものを「工程振替」で次工程へ。累加法(前工程費を次工程の「前工程費」として計上)が基本 → <a href="ko-boki-2.html">工業簿記②</a>。</li>
+<li><b>組別・等級別(第22回)</b>:<b>等級別</b>=同じ製品のサイズ違い(係数で換算・等価係数)。<b>組別</b>=別の種類を組ごとに指図書で管理(個別原価の要領で総合原価) → <a href="ko-boki-2.html">工業簿記②</a>。</li>
+</ul>
+</div>
+
+<div class="card acc" id="k9">
+<div class="cardhead"><h3>第23〜25回 原価と非原価(発展)と財務諸表</h3><span class="freq s2">頻出★★</span></div>
+<ul>
+<li><b>第23回</b>:「原価と非原価」の発展編(法律上の契約や税法上の目的で生じる額は非原価、営業活動との関連で判断)。</li>
+<li><b>第24〜25回 財務諸表</b>:<b>製造原価報告書</b>(当期総製造費用→当期製品製造原価)と<b>損益計算書</b>(当期製品製造原価→売上原価)の2表。作成・記入問題は第3問の定番 → <a href="ko-boki-3.html">工業簿記③(練習問題つき)</a>。</li>
+<li>流れを暗記:材料費+労務費+経費=<b>当期総製造費用</b> → +期首仕掛品−期末仕掛品=<b>当期製品製造原価</b> → +期首製品−期末製品=<b>売上原価</b>。</li>
+</ul>
+</div>
+
+<div class="card acc" id="k10">
+<div class="cardhead"><h3>第26〜28回 標準原価計算 — シュラッター図とシングル/パーシャルプラン</h3><span class="freq s3">頻出★★★</span></div>
+<ul>
+<li><b>標準原価=あらかじめ決めた「あるべき原価」</b>。材料費=数量差異(いくら使ったか)×価格差異(いくらで買ったか)に分解して管理。</li>
+<li><b>シュラッター図(第26回)</b>:材料費差異の分解を図で見る。直線的な「実際数量×実際価格→標準数量×標準価格」の4隅+中央で、<b>価格差異=実際数量×(実際価格−標準価格)</b>、<b>数量差異=(実際数量−標準数量)×標準価格</b>。中央の「実際数量×標準価格」が共通の比較基準。</li>
+<li><b>シングル・プランとパーシャル・プラン(第27回)</b>:<b>シングル=標準原価だけで帳簿を回す</b>(材料・作業・製品すべて標準、差異は勘定で拾う)。それが難しい場合の<b>パーシャル=標準原価の部分適用</b>(たとえば材料費だけ標準)。試験はパーシャル・プランの仕訳が本命 → <a href="ko-boki-3.html">工業簿記③(例題つき)</a>。</li>
+<li><b>第28回 固定予算</b>:予算を1本で組む(変動予算と対比)。標準原価計算との関係で「管理可能な範囲で予算を決める」発想を押さえる。</li>
+</ul>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">材料</td><td class="amt">¥110,000</td><td class="credt">買掛金</td><td class="amt">¥112,000</td></tr>
+<tr><td class="dept">材料付加価値差異(価格差異)</td><td class="amt">¥2,000</td><td class="credt"></td><td class="amt"></td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 標準価格で110,000、実際払込112,000 → 価格差異(不利)2,000を借方</td></tr>
+</table>
+</div>
+
+<div class="card acc" id="k11">
+<div class="cardhead"><h3>第29〜31回 CVP分析 — 貢献利益と損益分岐点</h3><span class="freq s3">頻出★★★</span></div>
+<div class="formula">売上高 = 固定費 + 変動費 + 利益<br>貢献利益(限界利益) = 売上高 − 変動費<br>損益分岐売上高 = 固定費 ÷ 限界利益率<br>損益分岐販売量 = 固定費 ÷ 1個あたり限界利益<br>必要売上高 = (固定費 + 目標利益) ÷ 限界利益率<br>安全余裕度 = (売上高 − 損益分岐売上高) ÷ 売上高</div>
+<ul>
+<li>講義の理屈:「固定費は売っても売らなくてもかかる。だから<b>まず変動費を引いた残り(貢献利益)で固定費を回収</b>し、回収しきったところが損益分岐点」。</li>
+<li><b>感度分析(第30回)</b>:固定費・価格・変動費が変わったら損益分岐点がどう動くか。どちらに動くかの方向判定が本試験の4択で出る。</li>
+<li><b>固定費変動費分解(第31回)</b>:実績が2期分しかないときの<b>高低点法</b>(最大・最小の操業度2点を結ぶ)。変動費率=Δ費用÷Δ操業度 → <a href="ko-boki-3.html">工業簿記③(例題つき)</a>。</li>
+</ul>
+<div class="example">
+<div class="ex-head"><span class="ex-tag">例題</span><b>損益分岐点と目標利益</b></div>
+<div class="ex-body">
+<p class="ex-q">製品単価500円、変動費300円、固定費600,000円。①損益分岐販売量 ②利益200,000円に必要な販売量を求めよ。</p>
+<details class="ansbox"><summary>解答・解説を見る</summary>
+<div class="ansbox-body">
+<ol class="ex-step">
+<li>1個あたり限界利益=500−300=200円</li>
+<li>損益分岐販売量=600,000÷200=<b>3,000個</b></li>
+<li>必要販売量=(600,000+200,000)÷200=<b>4,000個</b></li>
+<li>検算:4,000個→売上2,000,000−変動費1,200,000−固定費600,000=利益200,000 ✓</li>
+</ol>
+<p class="ex-ans">①3,000個 ②4,000個</p>
+<p class="ex-why"><b>なぜ?</b>1個売るごとに固定費回収に回せるお金が200円。600,000÷200=3,000個でちょうど固定費が回収できて利益ゼロ。利益を積むぶんだけ分子に足すだけ。CVPは「貢献利益で固定費を回収する」という1発想だけで全部の公式が作れる。</p>
+</div>
+</details>
+</div>
+</div>
+</div>
+
+<div class="card acc" id="k12">
+<div class="cardhead"><h3>第32〜33回 直接原価計算</h3><span class="freq s2">頻出★★</span></div>
+<ul>
+<li><b>全部原価計算</b>(通常の方法):固定製造間接費も製品原価に含める → 期末在庫に固定費が潜む。<b>直接原価計算</b>:固定費は製品に含めず、当期全部を期間費用に。</li>
+<li>結果:<b>在庫が増えた期は全部原価のほうが利益が大きく</b>、在庫が減った期は逆。期を越して合計すれば同じ。この利益の大小関係の判定が本試験の定番 → <a href="ko-boki-3.html">工業簿記③(例題つき)</a>。</li>
+<li>理論:「直接原価計算は内部管理向け。財務諸表には使えない(固定費を資産化すると過大になる可能性があるため)」を1文で言えるように。</li>
+</ul>
+</div>
+
+<div class="card acc" id="k13">
+<div class="cardhead"><h3>第34〜35回 本社と工場の会計・販売費計算</h3><span class="freq s2">頻出★★</span></div>
+<ul>
+<li><b>本社と工場(第34回)</b>:帳簿を本社と工場で分けて持つ。<b>「本社勘定」(工場の帳簿上の資本)</b>と<b>「工場勘定」(本社の帳簿上の資産)</b>が必ず対になる。未達取引・内部利益の消去 → <a href="ko-boki-3.html">工業簿記③(例題つき)</a>。</li>
+<li><b>販売費計算(第35回)</b>:販売費の分類(受注・販売促進・荷送・売掛金回収費など)と管理。「どの費目がどの活動のためのものか」を分類できるように。</li>
+</ul>
+</div>
+
+<div class="card pla">
+<div class="cardhead"><h3>この講義ノートの使い方(学習ロードマップ)</h3></div>
+<ol class="steps">
+<li>「はじめの一歩」(<a href="#k0">入門・原価と非原価</a>)から番号順に一周 — 講義もこの順番</li>
+<li>部門別計算(<a href="#k6">#部門別計算</a>)は<b>最後</b>に回すのが同氏の推奨順(基礎の総まとめだから)</li>
+<li>各論点の計算は<a href="drill.html">実戦ドリル</a>+<a href="shiwake.html">仕訳問題集</a>+<a href="term-quiz.html">用語クイズ</a>で反復</li>
+<li>総合原価・標準原価・CVPは<a href="mock.html">本試験形式 模試</a>の第4問・第5問で仕上げ</li>
+<li>まちがえた論点は各リンク先の丁寧版+例題で戻り学習</li>
+</ol>
+</div></section>
+
 <section id="drill"><h2><span class="chip p">実戦ドリル</span> 問題を解いてその場で採点(仕訳・択一)</h2>
-<p class="lead">アプリ風のドリルモード。本試験の答案形式どおり<b>借方|貸方を横並びで入力</b>(科目を選択+金額を入力)するか、<b>4択</b>で解答 → その場で採点・解説・連続正解数をチェック。範囲を絞って反復練習にどうぞ。iPhoneからは仕訳入力欄を横にスライドできます。</p>
+<p class="lead">アプリ風のドリルモード。本試験の答案形式どおり<b>借方|貸方を横並びで入力</b>(科目を選択+金額を入力)するか、<b>4択</b>で解答、または<b>「この論点はどの大問で出る?」の分野わけ</b>に挑戦 → その場で採点・解説・連続正解数をチェック。範囲を絞って反復練習にどうぞ。iPhoneからは仕訳入力欄を横にスライドできます。</p>
 
 <div class="card pla">
 <div class="qmtabs">
 <button id="mode-sw" class="on">📝 仕訳ドリル(入力式・21問)</button>
-<button id="mode-qa">🧠 択一ドリル(4択・30問)</button>
+<button id="mode-qa">🧠 択一ドリル(4択・49問)</button>
+<button id="mode-fq">🗺 分野わけドリル(41問)</button>
 </div>
 
 <div id="sw-box">
@@ -1687,6 +2554,21 @@ footer{background:#141416;color:#9a9ea6;font-size:12px;padding:36px 20px 24px;ma
 <button id="qa-start" class="btn primary">▶ スタート</button>
 </div>
 <div id="qa-play"></div>
+</div>
+
+<div id="fq-box" style="display:none">
+<div class="qsettings">
+<label>出題範囲</label>
+<select id="fq-cat">
+<option value="all">全部(ランダム)</option>
+<option value="商">商業簿記系のみ</option>
+<option value="連">連結会計のみ</option>
+<option value="工">工業簿記のみ</option>
+</select>
+<button id="fq-start" class="btn primary">▶ スタート</button>
+</div>
+<div class="tip">💡 大問の形を知ると「何を練習すべきか」が決まる。<b>仕訳型(第1問)・勘定記入型(第2問)・作成型(第3問)・計算型(第4・5問)</b>のどれで出るかを、論点ごとに覚えましょう。まちがえたら解説で「なぜこの大問なのか」を確認。</div>
+<div id="fq-play"></div>
 </div>
 </div>
 
@@ -1843,6 +2725,188 @@ footer{background:#141416;color:#9a9ea6;font-size:12px;padding:36px 20px 24px;ma
 
 <div class="tip">💡 <b>学習のサイクル</b>:①まず解いてみる → ②間違えた用語は<a href="glossary.html">用語集</a>で確認 → ③「まちがいだけ再挑戦」で完璧にする。理論問題のミスは本試験の第2問の空欄補充にも直結します。</div></section>
 
+<section id="mock"><h2><span class="chip e">模試</span> 本試験形式 模試(縮小版)</h2>
+<p class="lead">本試験と同じ<b>大問5問構成(第1問 仕訳/第2問 個別論点/第3問 決算問題/第4問 工業簿記・基礎/第5問 工業簿記・発展)</b>で主要論点を抜粋した縮小版模試。制限時間<b>90分</b>。全項目を埋めて「採点する」を押すと自動採点(<b>総合得点7割で合格ライン</b>)。まちがえた項目は解説で戻り学習。大問ごとの得点も表示されるので、<a href="drill.html">分野わけドリル</a>で出題形を確認しながら弱点を潰しましょう。</p>
+<div class="chips"><a href="#q1">第1問 仕訳</a><a href="#q2">第2問 個別論点</a><a href="#q3">第3問 決算問題</a><a href="#q4">第4問 工業簿記 基礎</a><a href="#q5">第5問 工業簿記 発展</a></div>
+<div class="tip">💡 金額の入力は「,」や「円」がついていても・いなくても採点できます(例: 581,000 / 581000 / 581000円)。科目名の入力は漢字で(例: 当座預金)。迷ったら<a href="glossary.html">用語集</a>を見ないで、本番同様に解いてみましょう。</div>
+
+<section data-q="第1問">
+<div class="card acc" id="q1">
+<div class="cardhead"><h3>第1問 仕訳問題(商業簿記) — 本試験は5題×4点</h3><span class="freq s1">各項目2点</span></div>
+<p class="ex-q">(1) 商品100,000円を仕入れ、代金は掛とした。後日、買掛金の支払いについて2%の値引を受け、残額を当座預金から支払った。</p>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td><input class="blank" data-t="t" data-a="買掛金" data-p="2" style="width:120px;font-size:16px"></td><td><input class="blank" data-a="100000" data-p="2" style="width:110px;font-size:16px;text-align:right"></td><td><input class="blank" data-t="t" data-a="当座預金" data-p="2" style="width:120px;font-size:16px"></td><td><input class="blank" data-a="98000" data-p="2" style="width:110px;font-size:16px;text-align:right"></td></tr>
+<tr><td class="nb"><input class="blank" data-t="t" data-a="" data-p="2" style="width:120px;font-size:16px"></td><td class="nb"><input class="blank" data-a="" data-p="2" style="width:110px;font-size:16px;text-align:right"></td><td><input class="blank" data-t="t" data-a="仕入" data-alt="商品" data-p="2" style="width:120px;font-size:16px"></td><td><input class="blank" data-a="2000" data-p="2" style="width:110px;font-size:16px;text-align:right"></td></tr>
+</table>
+<p class="ex-q">(2) 満期日までに3か月ある受取手形500,000円を銀行で割り引き、手取額485,000円を当座預金に入金した。</p>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td><input class="blank" data-t="t" data-a="当座預金" data-p="2" style="width:120px;font-size:16px"></td><td><input class="blank" data-a="485000" data-p="2" style="width:110px;font-size:16px;text-align:right"></td><td><input class="blank" data-t="t" data-a="受取手形" data-p="2" style="width:120px;font-size:16px"></td><td><input class="blank" data-a="500000" data-p="2" style="width:110px;font-size:16px;text-align:right"></td></tr>
+<tr><td><input class="blank" data-t="t" data-a="受取手形割引料" data-alt="手形割引料|割引料" data-p="2" style="width:120px;font-size:16px"></td><td><input class="blank" data-a="15000" data-p="2" style="width:110px;font-size:16px;text-align:right"></td><td><input class="blank" data-t="t" data-a="受取手形割引" data-alt="手形割引" data-p="2" style="width:120px;font-size:16px"></td><td><input class="blank" data-a="500000" data-p="2" style="width:110px;font-size:16px;text-align:right"></td></tr>
+</table>
+<details class="ansbox"><summary>第1問の解説を見る</summary>
+<div class="ansbox-body">
+<ol class="ex-step">
+<li>(1) 掛で仕入れた時点で(借)仕入100,000/(貸)買掛金100,000。支払時に2%値引=2,000円を受けているので、負債は全額消し、現金支出は98,000、差額2,000は<b>仕入の控除(貸方)</b>。</li>
+<li>(2) 手形を割り引いた瞬間、手形は手元からなくなる(貸方 受取手形500,000)が、<b>不渡りのとき弁済する義務が残る</b>ので対照勘定「受取手形割引」を貸方に。手取額との差15,000は受取手形割引料(営業外費用)。</li>
+</ol>
+</div>
+</details>
+</div>
+</section>
+
+<section data-q="第2問">
+<div class="card acc" id="q2">
+<div class="cardhead"><h3>第2問 商業簿記 個別論点(連結会計・税効果・銀行勘定調整表など)</h3><span class="freq s1">各項目4点</span></div>
+<p class="ex-q">(1) 当座預金の帳簿残高500,000円、銀行残高481,000円。未記入預入80,000円、未渡小切手100,000円、銀行手数料2,000円(未記入)、預金利息3,000円(未記入)。→ 調整後残高は <input class="blank" data-a="581000" data-p="4" style="width:110px;font-size:16px;text-align:right"> 円。未渡小切手について修正仕訳は <select class="blank" data-a="不要" data-p="4" style="font-size:16px"><option value="">選択</option><option>必要</option><option>不要</option></select></p>
+<p class="ex-q">(2) 期首貸倒引当金残高12,000円、期末の売掛金等の残高に基づく必要引当額は28,000円。→ 決算整理で計上する貸倒引当金設定額は <input class="blank" data-a="16000" data-p="4" style="width:110px;font-size:16px;text-align:right"> 円。貸倒引当金の貸借対照表上の表示は <select class="blank" data-a="売掛金等の控除項目" data-p="4" style="font-size:16px"><option value="">選択</option><option>売掛金等の控除項目</option><option>負債</option><option>評価・換算差額等</option></select></p>
+<p class="ex-q">(3) 一時差異200,000円、法定実効税率30.5%。→ 将来の課税所得の追加(加算)が見込まれる場合、計上する繰延税金資産は <input class="blank" data-a="61000" data-p="4" style="width:110px;font-size:16px;text-align:right"> 円。その他有価証券の評価差額に係る税効果は <select class="blank" data-a="純資産" data-p="4" style="font-size:16px"><option value="">選択</option><option>純資産</option><option>損益計算書</option><option>費用</option></select> の部で計算する。</p>
+<p class="ex-q">(4) P社はS社株式の80%を800,000円で取得した。取得時のS社純資産(時価評価後)は900,000円。当期のS社純利益は100,000円(配当なし)、S社当期末純資産は950,000円。のれんは5年で償却(取得の翌期から)。</p>
+<ol class="ex-step">
+<li>連結上ののれん <input class="blank" data-a="80000" data-p="4" style="width:110px;font-size:16px;text-align:right"> 円</li>
+<li>取得時の非支配株主持分 <input class="blank" data-a="180000" data-p="4" style="width:110px;font-size:16px;text-align:right"> 円</li>
+<li>のれんの年間償却額 <input class="blank" data-a="16000" data-p="4" style="width:100px;font-size:16px;text-align:right"> 円(償却の借方科目 <input class="blank" data-t="t" data-a="のれん償却費" data-alt="のれん償却" data-p="4" style="width:120px;font-size:16px">)</li>
+<li>非支配株主に帰属する当期純損益 <input class="blank" data-a="20000" data-p="4" style="width:110px;font-size:16px;text-align:right"> 円</li>
+<li>連結BS上の非支配株主持分(当期末) <input class="blank" data-a="190000" data-p="4" style="width:110px;font-size:16px;text-align:right"> 円</li>
+</ol>
+<details class="ansbox"><summary>第2問の解説を見る</summary>
+<div class="ansbox-body">
+<ol class="ex-step">
+<li>(1) 500,000+80,000+3,000−2,000=581,000(帳簿側)/481,000+100,000=581,000(銀行側)。未渡小切手は<b>企業がすでに記帳済み</b>だから修正仕訳は不要。</li>
+<li>(2) 28,000−12,000=16,000を補充。設定仕訳:(借)貸倒引当金繰入16,000/(貸)貸倒引当金16,000。表示は売掛金等の控除項目。</li>
+<li>(3) 200,000×30.5%=61,000。その他有価証券の評価差額は損益計算書を通さず純資産(その他有価証券評価差額金)に直接計上なので、税効果も純資産側。</li>
+<li>(4) のれん=800,000−900,000×80%=80,000。NCI=900,000×20%=180,000。償却=80,000÷5=16,000/(借)のれん償却費。利益振替=100,000×20%=20,000。検算:子当期末純資産950,000×20%=190,000=取得時180,000+20,000 ✓ 一致。</li>
+</ol>
+</div>
+</details>
+</div>
+</section>
+
+<section data-q="第3問">
+<div class="card acc" id="q3">
+<div class="cardhead"><h3>第3問 商業簿記 決算問題(精算表・財務諸表・本支店会計)</h3><span class="freq s1">各項目4点</span></div>
+<p class="ex-q">(1) 期末に支店から本店へ現金50,000円を送金した(支店は記帳済み、本店は未記入)。→ 本店帳簿の未達取引の補正仕訳:</p>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td><input class="blank" data-t="t" data-a="当座預金" data-p="4" style="width:120px;font-size:16px"></td><td><input class="blank" data-a="50000" data-p="4" style="width:110px;font-size:16px;text-align:right"></td><td><input class="blank" data-t="t" data-a="支店" data-p="4" style="width:120px;font-size:16px"></td><td><input class="blank" data-a="50000" data-p="4" style="width:110px;font-size:16px;text-align:right"></td></tr>
+</table>
+<p class="ex-q">(2) 残高試算表:売上600,000円・仕入400,000円・賃金120,000円。決算整理:期末商品棚卸高100,000円、備品の減価償却費18,000円。→ 当期純利益は <input class="blank" data-a="162000" data-p="4" style="width:110px;font-size:16px;text-align:right"> 円。備品の減価償却費の表示区分は <select class="blank" data-a="販売費および一般管理費" data-p="4" style="font-size:16px"><option value="">選択</option><option>販売費および一般管理費</option><option>営業外費用</option><option>特別損失</option></select></p>
+<details class="ansbox"><summary>第3問の解説を見る</summary>
+<div class="ansbox-body">
+<ol class="ex-step">
+<li>(1) 支店は「(借)本店/(貸)当座預金」で記帳済み。本店の銀行口座には入金済みなので、本店は「(借)当座預金/(貸)支店」を補正記入する。<b>未達取引は「記帳していない側」が補正する</b>。</li>
+<li>(2) 売上原価=400,000−100,000=300,000。当期純利益=600,000−300,000−120,000−18,000=<b>162,000円</b>。備品(営業用資産)の減価償却費は販売費および一般管理費(営業外費用になるのは営業外資産・営業外債権の償却)。</li>
+</ol>
+</div>
+</details>
+</div>
+</section>
+
+<section data-q="第4問">
+<div class="card acc" id="q4">
+<div class="cardhead"><h3>第4問 工業簿記(1)費目別計算の仕訳+(2)原価計算</h3><span class="freq s1">各項目4点</span></div>
+<p class="ex-q">(1) 材料を出庫した(直接材料費250,000円・間接材料費50,000円)。</p>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td><input class="blank" data-t="t" data-a="製造" data-p="4" style="width:120px;font-size:16px"></td><td><input class="blank" data-a="250000" data-p="4" style="width:110px;font-size:16px;text-align:right"></td><td><input class="blank" data-t="t" data-a="材料" data-p="4" style="width:120px;font-size:16px"></td><td><input class="blank" data-a="300000" data-p="4" style="width:110px;font-size:16px;text-align:right"></td></tr>
+<tr><td><input class="blank" data-t="t" data-a="製造間接費" data-alt="製造間接費配賦" data-p="4" style="width:120px;font-size:16px"></td><td><input class="blank" data-a="50000" data-p="4" style="width:110px;font-size:16px;text-align:right"></td><td class="nb"><input class="blank" data-t="t" data-a="" data-p="4" style="width:120px;font-size:16px"></td><td class="nb"><input class="blank" data-a="" data-p="4" style="width:110px;font-size:16px;text-align:right"></td></tr>
+</table>
+<p class="ex-q">(2) 予定製造間接費600,000円、予定直接労働時間2,000時間。実際の発生額は620,000円、実際の直接労働時間は2,000時間。→ 予定配賦率は <input class="blank" data-a="300" data-p="4" style="width:90px;font-size:16px;text-align:right"> 円/時間、配賦差異は <input class="blank" data-a="20000" data-p="4" style="width:100px;font-size:16px;text-align:right"> 円で、その差異は <select class="blank" data-a="借方(配賦不足)" data-p="4" style="font-size:16px"><option value="">選択</option><option>借方(配賦不足)</option><option>貸方(配賦超過)</option></select> に計上。</p>
+<p class="ex-q">(3) 火災により原材料を焼失した。この損失は <select class="blank" data-a="非原価" data-p="4" style="font-size:16px"><option value="">選択</option><option>原価</option><option>非原価</option></select> である。</p>
+<p class="ex-q">(4) 個別原価計算:直接材料費200,000円、直接労務費150,000円、製造間接費は予定配賦率250円/時間×実際直接労働時間400時間。→ 製造原価は <input class="blank" data-a="450000" data-p="4" style="width:110px;font-size:16px;text-align:right"> 円。</p>
+<p class="ex-q">(5) 総合原価計算(平均法・材料費のみ):期首仕掛品40個(20,000円)、当期投入360個(材料費460,000円)、完成320個、期末仕掛品80個(材料は投入時に全部消費)。→ 期末仕掛品の材料費は <input class="blank" data-a="96000" data-p="4" style="width:110px;font-size:16px;text-align:right"> 円。</p>
+<details class="ansbox"><summary>第4問の解説を見る</summary>
+<div class="ansbox-body">
+<ol class="ex-step">
+<li>(1) 直接費は「製造」へ、間接費は<b>必ず「製造間接費」経由</b>(製造に直入れは誤り)。(借)製造250,000・製造間接費50,000/(貸)材料300,000。</li>
+<li>(2) 配賦率=600,000÷2,000=300円。配賦額=300×2,000=600,000。実際620,000>配賦600,000なので<b>配賦不足20,000=借方</b>(足りなかったから足す)。</li>
+<li>(3) 火災は「異常な状態を原因とするもの」=非原価(営業外費用または特別損失へ)。</li>
+<li>(4) 間接費=250×400=100,000。200,000+150,000+100,000=<b>450,000</b>。直接費は実額、間接費は予定配賦というのが個別原価の型。</li>
+<li>(5) 平均単価=(20,000+460,000)÷(40+360)=1,200円。期末仕掛品=80×1,200=<b>96,000</b>。分子に期首・分母に期首換算量を入れるのが平均法。</li>
+</ol>
+</div>
+</details>
+</div>
+</section>
+
+<section data-q="第5問">
+<div class="card acc" id="q5">
+<div class="cardhead"><h3>第5問 工業簿記 標準原価計算・直接原価計算・CVP分析</h3><span class="freq s1">各項目4点</span></div>
+<p class="ex-q">(1) 標準原価計算:標準消費量2kg/個×標準価格500円/kg。実際生産量100個、実際消費量210kg、実際価格480円/kg。→ 材料費数量差異 <input class="blank" data-a="5000" data-p="4" style="width:100px;font-size:16px;text-align:right"> 円( <select class="blank" data-a="不利(借方)" data-p="4" style="font-size:16px"><option value="">選択</option><option>不利(借方)</option><option>有利(貸方)</option></select> )、材料費価格差異 <input class="blank" data-a="4200" data-p="4" style="width:100px;font-size:16px;text-align:right"> 円( <select class="blank" data-a="有利(貸方)" data-p="4" style="font-size:16px"><option value="">選択</option><option>不利(借方)</option><option>有利(貸方)</option></select> )。</p>
+<p class="ex-q">(2) CVP分析:単価800円、変動費500円/個、固定費450,000円。→ 損益分岐販売量 <input class="blank" data-a="1500" data-p="4" style="width:100px;font-size:16px;text-align:right"> 個、利益150,000円に必要な販売量 <input class="blank" data-a="2000" data-p="4" style="width:100px;font-size:16px;text-align:right"> 個。</p>
+<p class="ex-q">(3) 理論:期末の製品在庫が増えた場合、全部原価計算の当期利益は直接原価計算より <select class="blank" data-a="大きい" data-p="4" style="font-size:16px"><option value="">選択</option><option>大きい</option><option>小さい</option><option>同じ</option></select>。</p>
+<details class="ansbox"><summary>第5問の解説を見る</summary>
+<div class="ansbox-body">
+<ol class="ex-step">
+<li>(1) 標準消費量=2×100=200kg。数量差異=(210−200)×500=<b>5,000円 不利(借方)</b>。価格差異=210×(480−500)=−4,200 → <b>4,200円 有利(貸方)</b>。比較基準は「実際数量×標準価格」。</li>
+<li>(2) 限界利益=800−500=300円。450,000÷300=<b>1,500個</b>。(450,000+150,000)÷300=<b>2,000個</b>。</li>
+<li>(3) 全部原価計算は固定製造間接費を在庫に含める → 在庫が増えると固定費が次期に繰り越されて当期費用が減る → <b>利益は大きい</b>。</li>
+</ol>
+</div>
+</details>
+</div>
+</section>
+
+<div class="card pla" id="result" style="display:none">
+<div class="cardhead"><h3>採点結果</h3></div>
+<div id="resultbody" style="font-size:16px"></div>
+</div>
+
+<div class="chips" style="margin-top:14px">
+<button class="btn-score" id="btnscore" type="button">🔍 採点する</button>
+<button class="btn-score" id="btnopen" type="button">📖 全解説を開く</button>
+<button class="btn-score" id="btnreset" type="button">🔄 やり直す</button>
+</div>
+<div class="warn" style="margin-top:14px">⚠️ 本模試は主要論点を抜粋した<b>縮小版</b>です(本試験は100点満点・大問5問・試験時間90分。第2問・第3問は分量が多くなります)。実際の本試験では過去問・予想問題で分量感を掴んでください。</div>
+
+
+<script>
+(function(){
+function norm(s){return (s==null?'':String(s)).replace(/[\s,、]/g,'').replace(/円$|個$|時間$/,'');}
+function chk(el){
+ var ok,v=norm(el.value);
+ if(el.tagName==='SELECT'){ok=el.value===el.dataset.a;}
+ else if(el.dataset.a===''){ok=v==='';}
+ else if(el.dataset.t==='t'){var alts=(el.dataset.a+'|'+(el.dataset.alt||'')).split('|');ok=v!==''&&alts.indexOf(v)>=0;}
+ else{ok=v===norm(el.dataset.a);}
+ return ok;
+}
+document.getElementById('btnscore').addEventListener('click',function(){
+ var total=0,pts=0,rows=[];
+ document.querySelectorAll('section[data-q]').forEach(function(sec){
+  var name=sec.dataset.q,sp=0,st=0;
+  sec.querySelectorAll('.blank').forEach(function(el){
+   var p=parseInt(el.dataset.p||'4',10);st+=p;
+   var ok=chk(el);el.classList.remove('ok','bad');el.classList.add(ok?'ok':'bad');sp+=ok?p:0;
+  });
+  total+=st;pts+=sp;rows.push({n:name,p:sp,t:st});
+ });
+ var pct=total?Math.round(pts/total*100):0;
+ var pass=pct>=70;
+ var html='<p style="font-size:20px;margin:6px 0"><b>'+pts+' / '+total+'点(率 '+pct+'%) — '+(pass?'✅ 合格ライン到達(7割)':'❌ 合格ライン未達(7割)')+'</b></p>';
+ rows.forEach(function(r){html+='<p style="margin:2px 0">'+r.n+': <b>'+r.p+' / '+r.t+'点</b></p>';});
+ html+='<p style="margin-top:8px;color:#585d63">まちがえた項目(赤枠)は下の解説で戻り学習 → 同じ論点の丁寧版ページにも戻りましょう。</p>';
+ document.getElementById('resultbody').innerHTML=html;
+ document.getElementById('result').style.display='block';
+ if(window.showToast)window.showToast(pts+' / '+total+'点(率 '+pct+'%)');
+});
+document.getElementById('btnopen').addEventListener('click',function(){
+ document.querySelectorAll('.ansbox').forEach(function(d){d.open=true;});
+});
+document.getElementById('btnreset').addEventListener('click',function(){
+ document.querySelectorAll('.blank').forEach(function(el){el.classList.remove('ok','bad');if(el.tagName==='SELECT'){el.selectedIndex=0;}else{el.value='';}});
+ document.getElementById('result').style.display='none';
+});
+})();
+</script>
+<style>
+.blank.ok{border-color:#3a8f5a;background:#eef7f0}
+.blank.bad{border-color:#c04747;background:#fbeeec}
+.btn-score{font-size:15px;padding:9px 16px;border:1px solid #cfcfc4;border-radius:999px;background:#fffdf8;cursor:pointer;margin-right:8px}
+.btn-score:hover{background:#f3efe4;transform:translateY(-1px)}
+</style></section>
+
 <section id="plan"><h2><span class="chip p">合格戦略</span> 得点設計・学習プラン・ひっかけリスト</h2>
 <p class="lead">知識と同じくらい「<b>解く順番と時間配分</b>」が合格を分けます。自分の戦略を試験前に固定しておきましょう。</p>
 <div class="chips">
@@ -1997,7 +3061,7 @@ footer{background:#141416;color:#9a9ea6;font-size:12px;padding:36px 20px 24px;ma
 </div>
 <div class="fcol">
 <p class="fh">学習ページ</p>
-<p class="fs flinks"><a href="../index.html">ホーム</a><a href="../pages/exam.html">試験の全体像</a><a href="../pages/sho-boki-1.html">商業簿記①</a><a href="../pages/sho-boki-2.html">商業簿記②</a><a href="../pages/sho-boki-3.html">商業簿記③</a><a href="../pages/ko-boki-1.html">工業簿記①</a><a href="../pages/ko-boki-2.html">工業簿記②</a><a href="../pages/ko-boki-3.html">工業簿記③</a><a href="../pages/drill.html">実戦ドリル</a><a href="../pages/shiwake.html">仕訳問題集</a><a href="../pages/term-quiz.html">用語クイズ</a><a href="../pages/strategy.html">合格戦略</a><a href="../pages/glossary.html">用語集</a></p>
+<p class="fs flinks"><a href="../index.html">ホーム</a><a href="exam.html">試験の全体像</a><a href="sho-boki-1.html">商業簿記①</a><a href="sho-boki-2.html">商業簿記②</a><a href="renketsu.html">連結会計</a><a href="sho-boki-3.html">商業簿記③</a><a href="sho-lecture.html">商簿講義ノート</a><a href="ko-boki-1.html">工業簿記①</a><a href="ko-boki-2.html">工業簿記②</a><a href="ko-boki-3.html">工業簿記③</a><a href="ko-lecture.html">工簿講義ノート</a><a href="drill.html">実戦ドリル</a><a href="shiwake.html">仕訳問題集</a><a href="term-quiz.html">用語クイズ</a><a href="mock.html">模試</a><a href="strategy.html">合格戦略</a><a href="glossary.html">用語集</a></p>
 </div>
 <div class="fcol">
 <p class="fh">ご注意</p>
@@ -2017,13 +3081,17 @@ var NAV=[
  ["pages/exam.html","📘 試験の全体像"],
  ["pages/sho-boki-1.html","📗 商業簿記①"],
  ["pages/sho-boki-2.html","📕 商業簿記②"],
+ ["pages/renketsu.html","🔗 連結会計","動画10回"],
  ["pages/sho-boki-3.html","📙 商業簿記③"],
+ ["pages/sho-lecture.html","📝 商簿講義ノート","動画35回"],
  ["pages/ko-boki-1.html","🏭 工業簿記①"],
  ["pages/ko-boki-2.html","⚙️ 工業簿記②"],
  ["pages/ko-boki-3.html","📊 工業簿記③"],
+ ["pages/ko-lecture.html","📝 工簿講義ノート","動画35回"],
  ["pages/drill.html","✏️ 実戦ドリル"],
  ["pages/shiwake.html","📓 仕訳問題集"],
  ["pages/term-quiz.html","🔤 用語クイズ"],
+ ["pages/mock.html","🏆 本試験形式模試","自動採点"],
  ["pages/strategy.html","🎯 合格戦略"],
  ["pages/glossary.html","📖 用語集"]
 ];
@@ -2105,6 +3173,81 @@ document.addEventListener('click',function(e){
  var b=e.target.closest?e.target.closest('nav.tabs button'):null;
  if(b){setTimeout(buildTOC,50);}
 });
+
+/* ===== ハンバーガーメニュー + ドロワー(モバイル) ===== */
+/* モバイルタブバー(下固定・主要セクションへの切替UI) */
+var TABBAR=[
+ ["index.html","🏠","ホーム"],
+ ["pages/sho-boki-1.html","📗","商簿"],
+ ["pages/ko-boki-1.html","🏭","工簿"],
+ ["pages/drill.html","✏️","ドリル"],
+ ["pages/mock.html","🏆","模試"]
+];
+/* allinone.html(1ファイル版)では pages/X.html へのリンクをセクション切替に変換する */
+var SECID={"index.html":"exam","pages/exam.html":"exam","pages/sho-boki-1.html":"c1","pages/sho-boki-2.html":"c2","pages/renketsu.html":"renketsu","pages/sho-boki-3.html":"c3","pages/sho-lecture.html":"sl","pages/ko-boki-1.html":"k1","pages/ko-boki-2.html":"k2","pages/ko-boki-3.html":"k3","pages/ko-lecture.html":"kl","pages/drill.html":"drill","pages/shiwake.html":"shiwake","pages/term-quiz.html":"termq","pages/mock.html":"mock","pages/strategy.html":"plan","pages/glossary.html":"word"};
+var RROOT=nav?nav.getAttribute('data-root')||"":"";
+var IS_ALLINONE=document.querySelector('nav.tabs button[data-t]')!==null;
+var curPath=nav?nav.getAttribute('data-current')||"":"";
+
+function gotoAllinone(id){
+ var secs=document.querySelectorAll('main > section');
+ var hit=false;
+ for(var i=0;i<secs.length;i++){var on=secs[i].id===id;secs[i].classList.toggle('active',on);if(on)hit=true;}
+ var btn=document.querySelector('nav.tabs button[data-t="'+id+'"]');
+ if(btn)btn.click();
+ if(hit)window.scrollTo({top:0,behavior:'smooth'});
+}
+function navJump(e){
+ var a=e.target.closest('a[data-href]');if(!a)return;
+ var href=a.getAttribute('data-href');
+ if(!IS_ALLINONE)return; /* 通常ページは本来のリンクで遷移 */
+ e.preventDefault();
+ var id=SECID[href]||'exam';
+ gotoAllinone(id);
+ closeDrawer();
+}
+document.addEventListener('click',navJump);
+
+/* ドロワー本体を生成 */
+var dOv=document.createElement('div');dOv.className='drawer-ov';
+var dEl=document.createElement('aside');dEl.className='drawer';dEl.setAttribute('aria-hidden','true');
+var GROUPS=[
+ ["はじめに",1,1],
+ ["商業簿記",2,6],
+ ["工業簿記",7,10],
+ ["演習",11,13],
+ ["テスト・直前対策",14,16]
+];
+var dh='<div class="drawer-head"><span class="flogo">簿</span> 目次からえらぶ<button class="drawer-x" aria-label="閉じる">×</button></div><div class="drawer-body">';
+dh+='<a href="'+RROOT+'index.html" data-href="index.html" class="dhome'+(curPath==="index.html"?" act":"")+'">🏠 ホーム</a>';
+for(var gi=0;gi<GROUPS.length;gi++){
+ dh+='<p class="dgroup">'+GROUPS[gi][0]+'</p>';
+ for(var ni=GROUPS[gi][1];ni<=GROUPS[gi][2];ni++){
+  var it=NAV[ni];
+  dh+='<a href="'+RROOT+it[0]+'" data-href="'+it[0]+'"'+(curPath===it[0]?' class="act"':'')+'>'+it[1]+(it[2]?'<span class="nbadge">'+it[2]+'</span>':'')+'</a>';
+ }
+}
+dh+='</div>';
+dEl.innerHTML=dh;
+document.body.appendChild(dOv);document.body.appendChild(dEl);
+var burger=document.createElement('button');burger.className='navburger';burger.type='button';burger.setAttribute('aria-label','メニューを開く');burger.setAttribute('aria-expanded','false');burger.innerHTML='<span></span><span></span><span></span>';
+document.body.appendChild(burger);
+function openDrawer(){dEl.classList.add('open');dOv.classList.add('show');burger.classList.add('on');burger.setAttribute('aria-expanded','true');document.body.style.overflow='hidden';}
+function closeDrawer(){dEl.classList.remove('open');dOv.classList.remove('show');burger.classList.remove('on');burger.setAttribute('aria-expanded','false');document.body.style.overflow='';}
+burger.addEventListener('click',function(){dEl.classList.contains('open')?closeDrawer():openDrawer();});
+dOv.addEventListener('click',closeDrawer);
+dEl.querySelector('.drawer-x').addEventListener('click',closeDrawer);
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeDrawer();});
+
+/* モバイルタブバー(下固定)を生成 */
+var tb=document.createElement('nav');tb.className='tabbar';
+var tbh='';
+for(var ti=0;ti<TABBAR.length;ti++){
+ var t2=TABBAR[ti];
+ tbh+='<a href="'+RROOT+t2[0]+'" data-href="'+t2[0]+'"'+(curPath===t2[0]?' class="act"':'')+'><span class="tbi">'+t2[1]+'</span><span class="tbl2">'+t2[2]+'</span></a>';
+}
+tb.innerHTML=tbh;
+document.body.appendChild(tb);
 
 /* ===== トースト(操作フィードバック) ===== */
 window.showToast=function(msg){
@@ -2214,14 +3357,125 @@ var QAQ=[
 {"cat":"計","q":"標準操業度1,000時間・固定費標準配賦率200円/時間。実際操業度900時間のときの操業度差異は?","ch":["20,000円 不利","20,000円 有利","10,000円 不利","25,000円 不利"],"a":"20,000円 不利","exp":"200×(1,000−900)=20,000円不利。実際操業度が標準を下回ると不利。"},
 {"cat":"計","q":"固定費300,000円・限界利益率40%のときの損益分岐点売上高は?","ch":["750,000円","700,000円","800,000円","1,200,000円"],"a":"750,000円","exp":"固定費÷限界利益率=300,000÷0.4=750,000円。"},
 {"cat":"計","q":"平均法:材料費360,000円、分母は完成品900個+月末仕掛品100個(材料100%)。月末仕掛品の材料費は?","ch":["36,000円","40,000円","32,400円","39,600円"],"a":"36,000円","exp":"単価360円×100個=36,000円。完成品は差額324,000円。"},
-{"cat":"工","q":"直接原価計算で期末在庫に含めないのは?","ch":["固定製造間接費","直接材料費","直接労務費","変動間接費"],"a":"固定製造間接費","exp":"固定費は期間費用として当期計上。全部原価計算と利益が異なる理由。"}
+{"cat":"工","q":"直接原価計算で期末在庫に含めないのは?","ch":["固定製造間接費","直接材料費","直接労務費","変動間接費"],"a":"固定製造間接費","exp":"固定費は期間費用として当期計上。全部原価計算と利益が異なる理由。"},
+{"cat":"商","q":"連結の開始仕訳とは?","ch":["これまでの連結修正仕訳を当期首の数字でやり直す仕訳","子会社株式を取得したときの個別の仕訳","グループ内の債権債務を相殺する仕訳","のれんを償却する仕訳"],"a":"これまでの連結修正仕訳を当期首の数字でやり直す仕訳","exp":"資本金・利益剰余金「当期首残高」などの科目名を使い、前期末までの状態を再現する。"},
+{"cat":"商","q":"連結ののれんの償却は?","ch":["取得の翌期から20年以内(問題指定の年数)で均等償却","償却しない(減損のみ)","3年以内で定率償却","取得の当期から5年で償却"],"a":"取得の翌期から20年以内(問題指定の年数)で均等償却","exp":"借方 のれん償却/貸方 のれん。表示は販売費および一般管理費または営業外費用。"},
+{"cat":"商","q":"非支配株主持分の検算方法は?","ch":["当期末の子会社純資産×非支配持分","子会社株式×親持分","のれん×非支配持分","親の純資産×持分"],"a":"当期末の子会社純資産×非支配持分","exp":"NCI=期首NCI+NCI分の当期純利益−NCI分の配当でも検算できる。"},
+{"cat":"商","q":"土地売買の未実現利益の特徴は?","ch":["土地は売れない限り残るので売却益は全額未実現","翌期に半分だけ消す","原価の50%だけ消す","消去しない"],"a":"土地は売れない限り残るので売却益は全額未実現","exp":"商品と違い減価償却しないため、翌期も利益剰余金当期首残高などで消去を続ける。"},
+{"cat":"商","q":"銀行勘定調整表で、未渡小切手の扱いは?","ch":["企業は記帳済みなので修正仕訳は不要","企業も未記入なので修正仕訳が必要","銀行残高から減らして調整する","負債(当座借越)に振り替える"],"a":"企業は記帳済みなので修正仕訳は不要","exp":"小切手は振り出した時点で帳簿に記入済み。まだ銀行で引落がないだけだから銀行残高側で調整し、修正仕訳は不要。"},
+{"cat":"商","q":"銀行勘定調整表で修正仕訳が必要なものは?","ch":["未記入預入・銀行手数料・預金利息","未渡小切手","未達取引","対照勘定"],"a":"未記入預入・銀行手数料・預金利息","exp":"企業がまだ知らない(未記入)ものだけが修正対象。原則「企業側の未記入だけ仕訳」"},
+{"cat":"商","q":"償還請求権なしで売掛金300,000円を290,000円で売却(ファクタリング)したときの処理は?","ch":["借 当座預金290,000・売掛金譲渡損10,000/貸 売掛金300,000","借 当座預金290,000/貸 売掛金290,000(10,000は翌期)","対照勘定を用いる","借 当座預金300,000/貸 売掛金300,000+売掛金譲渡益10,000"],"a":"借 当座預金290,000・売掛金譲渡損10,000/貸 売掛金300,000","exp":"償還請求権なし=リスクごと売り切るので売掛金は消える。差額10,000は売掛金譲渡損(営業外費用)。"},
+{"cat":"商","q":"電子記録債権の特徴として正しいのは?","ch":["手形と同様に裏書・割引・譲渡ができ対照勘定の発想を使う","不渡りの概念はないので対照勘定は使わない","資産として計上できない","すべて営業外費用で処理する"],"a":"手形と同様に裏書・割引・譲渡ができ対照勘定の発想を使う","exp":"電子記録債権も手形と同じ扱い。裏書譲渡なら「電子記録債権裏書」を対照勘定で。"},
+{"cat":"商","q":"買替(交換)の際に認識するのは?","ch":["古い備品の帳簿価額と新備品の対価の差額(交換差損益)","新備品の取得価額のみ","古い備品の時価のみ","交換差損益は認識しない"],"a":"古い備品の帳簿価額と新備品の対価の差額(交換差損益)","exp":"除却(帳簿価額を消す)+新規取得の組合せ。差額がプラスなら交換差益、マイナスなら交換差損。"},
+{"cat":"商","q":"割賦購入で「利息を区別しない」簡便法の処理は?","ch":["取得価額に総額を計上し支払のたびに未払金を減らす","割賦未実現利息を立てる","支払のたびに支払利息を計上","取得価額は現価のみ"],"a":"取得価額に総額を計上し支払のたびに未払金を減らす","exp":"簡便法は利息込み総額で資産計上。本命の②方式(割賦未実現利息)は現価で資産・総額との差を割賦未実現利息に。"},
+{"cat":"商","q":"給与計算で、給料から天引きした社会保険料・源泉所得税の処理は?","ch":["預り金(負債)に計上","その期の費用に計上","利益剰余金から控除","未払金ではなく直接現金と相殺"],"a":"預り金(負債)に計上","exp":"天引き分は従業員に代わって預かっているだけ。納付時に預り金を消す。会社負担分は法定福利費。"},
+{"cat":"工","q":"原価にならないもの(非原価)はどれ?","ch":["火災による原材料の焼失","製造用の機械の減価償却費","直接労務費","間接材料費"],"a":"火災による原材料の焼失","exp":"異常な状態を原因とするものは非原価。営業外費用または特別損失へ。"},
+{"cat":"工","q":"予定消費賃率を用いたときの賃率差異の処理は?","ch":["経費(または労務費)で処理","販売費および一般管理費","特別損失","処理しない"],"a":"経費(または労務費)で処理","exp":"予定賃率×実際作業時間と実際支払額の差=賃率差異。経費で処理するのが試験の定石。"},
+{"cat":"工","q":"工程の途中で追加材料を投入したとき「加工助成型」の処理は?","ch":["追加材料費を加工費に加算する","材料費の換算量に加える","非原価とする","仕損費として処理する"],"a":"追加材料費を加工費に加算する","exp":"増産型なら材料費の換算量に加算。加工助成型(塗料など)は加工費に加算。"},
+{"cat":"計","q":"高低点法(最小二乗法の簡便法):操業度200時間で費用52,000円、600時間で84,000円。変動費率は?","ch":["80円/時間","130円/時間","200円/時間","260円/時間"],"a":"80円/時間","exp":"変動費率=(84,000−52,000)÷(600−200)=32,000÷400=80円。固定費=52,000−80×200=36,000円。"},
+{"cat":"計","q":"直接原価計算:単価700円、変動費400円、固定費600,000円。貢献利益(限界利益)率は?","ch":["約42.9%","約57.1%","40%","85.7%"],"a":"約42.9%","exp":"限界利益300円÷単価700円=42.9%。損益分岐売上高=600,000÷0.429≈1,400,000円。"},
+{"cat":"計","q":"固定予算と変動予算の違いとして正しいのは?","ch":["固定予算は操業度を1本に決めた予算","変動予算は操業度を決めない予算","固定予算は管理可能費のみ","変動予算は固定費しか予算化しない"],"a":"固定予算は操業度を1本に決めた予算","exp":"変動予算は複数の操業度段階で予算を組む(実際操業度に合わせて評価できる)。"},
+{"cat":"工","q":"本社工場会計で、工場の帳簿上「本社勘定」は?","ch":["工場から見た資本(純資産)にあたる","資産にあたる","負債にあたる","対照勘定にあたる"],"a":"工場から見た資本(純資産)にあたる","exp":"本社の帳簿では「工場勘定」=資産。工場の帳簿では「本社勘定」=資本。必ず対になる(未達調整に注意)。"},
+{"cat":"工","q":"販売費計算における販売費の分類に含まれないのは?","ch":["製造間接費の配賦額","受注費・販売促進費","荷送費・荷役費","売掛金回収費"],"a":"製造間接費の配賦額","exp":"製造間接費は工場(製造)原価。販売費は営業活動に関する費用(広告・荷送・回収など)。"}
 ];
 
+var FQ=[
+{"cat": "商", "t": "商品売買(三分法・売上原価対立法)", "a": 1, "exp": "第1問の仕訳5題の定番。決算整理(繰越商品)の知識は第3問の精算表でも使う。"},
+{"cat": "商", "t": "商品評価損・棚卸減耗損", "a": 1, "exp": "評価損は売上原価へ、減耗損は原価性で区分。仕訳としては第1問。"},
+{"cat": "商", "t": "契約資産・契約負債(収益認識)", "a": 1, "exp": "収益認識の仕訳は第1問の5題に入る頻出論点。"},
+{"cat": "商", "t": "手形の裏書・割引・不渡り・更改", "a": 1, "exp": "対照勘定をふくむ手形の仕訳は第1問の定番。"},
+{"cat": "商", "t": "電子記録債権の譲渡・売却", "a": 1, "exp": "手形と同じ扱いの仕訳問題として第1問。"},
+{"cat": "商", "t": "貸倒引当金の設定(差額補充法・個別+一括)", "a": 1, "exp": "仕訳としては第1問。個別評価と一括評価の組合せは第2問レベルの計算になることも。"},
+{"cat": "商", "t": "有価証券の4分類・評価・売却(勘定記入)", "a": 2, "exp": "勘定記入型の総合問題として第2問が本命。単発の仕訳なら第1問でも出る。"},
+{"cat": "商", "t": "銀行勘定調整表", "a": 2, "exp": "帳簿残高と銀行残高の突合・作表は第2問型。修正仕訳の知識が土台。"},
+{"cat": "商", "t": "減価償却(定率法・月割償却・期中取得)", "a": 1, "exp": "償却額の計算+仕訳は第1問の定番。"},
+{"cat": "商", "t": "固定資産の総合問題(建設仮勘定・圧縮記帳・除却・貯蔵品)", "a": 2, "exp": "複数論点を1つの勘定記入にまとめて出すのが第2問型。"},
+{"cat": "商", "t": "リース取引(利子込み法・利子抜き法)", "a": 1, "exp": "リースの仕訳は第1問(利子抜き法が出た回も)。"},
+{"cat": "商", "t": "割賦購入(割賦未実現利息)", "a": 1, "exp": "利息の期間配分までふくむ仕訳は第1問レベル。"},
+{"cat": "商", "t": "引当金(商品保証・賞与・修繕・返品調整)", "a": 1, "exp": "繰入・取崩・表示区分をふくむ仕訳は第1問。"},
+{"cat": "商", "t": "法人税等・事業税の計上", "a": 1, "exp": "自社に関係する税金の計上仕訳は第1問。"},
+{"cat": "商", "t": "株式発行・自己株式・配当の仕訳", "a": 1, "exp": "利益準備金の積立をふくむ仕訳は第1問。株主資本等変動計算書そのものは第2問。"},
+{"cat": "商", "t": "社債(発行・利払・償還)", "a": 1, "exp": "社債の仕訳は第1問。端数利息の表示まで問われることも。"},
+{"cat": "商", "t": "消費税(税込経理・税抜経理)", "a": 1, "exp": "仕入・売上の税処理の仕訳は第1問。決算整理は第3問でも使う。"},
+{"cat": "商", "t": "外貨建取引・為替予約", "a": 1, "exp": "外貨の仕訳・決算換算は第1問にも出る(為替予約が第1問に出た回も)。"},
+{"cat": "商", "t": "給与計算(預り金・法定福利費)", "a": 1, "exp": "給与の天引きの仕訳は第1問レベル。"},
+{"cat": "連", "t": "のれんの計算・償却(連結)", "a": 2, "exp": "連結会計は第2問の個別論点。のれんの算定・償却は連結の入口。"},
+{"cat": "連", "t": "連結開始仕訳・非支配株主持分", "a": 2, "exp": "連結の開始仕訳・NCI計算は第2問。"},
+{"cat": "連", "t": "グループ内取引の消去(未実現利益・債権債務相殺)", "a": 2, "exp": "連結修正仕訳は第2問。ダウン・アップの使い分けまで問われる。"},
+{"cat": "商", "t": "株主資本等変動計算書", "a": 2, "exp": "列ごとに増減を追う作表問題は第2問の本命論点。"},
+{"cat": "商", "t": "税効果会計(繰延税金資産・負債)", "a": 2, "exp": "一時差異×法定実効税率の計算+表示は第2問。"},
+{"cat": "商", "t": "勘定記入・伝票制・仕訳日計表", "a": 2, "exp": "記帳規則や伝票制の問題は第2問。"},
+{"cat": "工", "t": "原価と非原価の判別", "a": 4, "exp": "工業簿記は第4問・第5問の担当。基礎理論は第4問に混在する。"},
+{"cat": "工", "t": "材料費・労務費・経費の消費額計算と仕訳", "a": 4, "exp": "第4問(1)は費目別計算の仕訳3題(各4点)。ここを満点にするのが合格の型。"},
+{"cat": "工", "t": "予定消費賃率と賃率差異", "a": 4, "exp": "費目別計算(労務費)は第4問(1)。"},
+{"cat": "工", "t": "製造間接費の予定配賦と配賦差異", "a": 4, "exp": "配賦率の計算+差異の借方・貸方判定は第4問。"},
+{"cat": "工", "t": "部門別計算(補助部門費の配賦・相互配賦法)", "a": 4, "exp": "第4問(2)の配点が高い論点。相互配賦法は計算型で出る。"},
+{"cat": "工", "t": "個別原価計算(指図書別・仕損処理)", "a": 4, "exp": "第4問(2)。直接費+予定配賦の型を正確に。"},
+{"cat": "工", "t": "総合原価計算(平均法・先入先出法・仕損・減損)", "a": 4, "exp": "第4問(2)の大黒柱。換算量の置き場所がすべて。"},
+{"cat": "工", "t": "工程別総合原価計算(累加法)", "a": 4, "exp": "前工程費の振替をふくむ計算は第4問(2)。"},
+{"cat": "工", "t": "等級別・組別総合原価計算", "a": 4, "exp": "等価係数・組別指図書の計算は第4問(2)。"},
+{"cat": "工", "t": "製造原価報告書の作成", "a": 4, "exp": "第4問(2)の作成問題。『当期総製造費用→当期製品製造原価』の流れを正確に。"},
+{"cat": "工", "t": "本社・工場会計(工場勘定・本社勘定)", "a": 4, "exp": "第4問(1)の費目別計算の仕訳として出た回もある。"},
+{"cat": "工", "t": "追加材料(増産型・加工助成型)", "a": 4, "exp": "換算量の判定をふくむ総合原価は第4問(2)。"},
+{"cat": "工", "t": "標準原価計算の差異分析(価格差異・数量差異)", "a": 5, "exp": "第5問は標準原価の差異分析・直接原価・CVPの12点。"},
+{"cat": "工", "t": "CVP分析(損益分岐点・必要売上高)", "a": 5, "exp": "貢献利益で固定費を回収する計算は第5問。"},
+{"cat": "工", "t": "直接原価計算(全部原価計算との利益比較)", "a": 5, "exp": "在庫増減と利益の大小関係の判定は第5問。"},
+{"cat": "工", "t": "変動費・固定費の分解(高低点法)", "a": 5, "exp": "CVPの前段の計算として第5問。"}
+];
+
+var FIELDS=[["第1問","仕訳問題(商業簿記)","20点"],["第2問","個別論点(連結会計など)","20点"],["第3問","決算問題(精算表・本支店)","20点"],["第4問","工業簿記 基礎(費目別・原価計算)","28点"],["第5問","工業簿記 発展(標準原価・CVP)","12点"]];
+
+/* ---- 分野わけドリル ---- */
+var fqDeck=[],fqIdx=0,fqScore=0,fqStreak=0,fqBest=0,fqWrong=[],fqLock=false;
+function fqBar(){return '<div class="qprog"><span>第 '+(fqIdx+1)+" 問 / "+fqDeck.length+" 問</span><span>正解 "+fqScore+" ・ 連続正解 "+fqStreak+"(最高 "+fqBest+")</span></div><div class=\"qbar\"><i style=\"width:"+Math.round(fqIdx/fqDeck.length*100)+"%\"></i></div>";}
+function fqStart(){var cat=document.getElementById("fq-cat").value;fqDeck=FQ.filter(function(x){return cat==="all"||x.cat===cat;});sh(fqDeck);fqIdx=0;fqScore=0;fqStreak=0;fqWrong=[];fqLock=false;fqRender(null);}
+function fqRender(res){
+ var box=document.getElementById("fq-play");
+ if(fqIdx>=fqDeck.length){fqResult(box);return;}
+ var q=fqDeck[fqIdx],h=fqBar();
+ h+='<p class="fqtopic">'+(fqIdx+1)+". <b>"+esc(q.t)+"</b> は、どの大問(分野)で出る?</p>";
+ h+='<div class="fqgrid">';
+ FIELDS.forEach(function(f,i){var n=i+1,cls="fqopt";
+  if(res){if(n===q.a)cls+=" ok";else if(res.pick===n)cls+=" ng";else cls+=" dim";}
+  h+='<button type="button" class="'+cls+'" data-n="'+n+'"><span class="fqn">'+f[0]+'</span><span class="fqt">'+esc(f[1])+'</span><span class="fqp">'+f[2]+"</span></button>";});
+ h+='</div>';
+ if(res){h+='<div class="qjudge '+(res.ok?"ok":"ng")+'">'+(res.ok?"⭕ 正解!":"❌ 正解は "+FIELDS[q.a-1][0]+"("+FIELDS[q.a-1][1]+")")+'</div><div class="qexp">💡 '+esc(q.exp)+'</div><div style="margin-top:12px"><button class="btn primary" id="fq-next">'+(fqIdx+1<fqDeck.length?"次の問題へ ▶":"結果を見る ▶")+"</button></div>";}
+ box.innerHTML=h;
+ if(!res){box.querySelectorAll(".fqopt").forEach(function(b){b.addEventListener("click",function(){if(fqLock)return;fqLock=true;fqJudge(parseInt(b.getAttribute("data-n"),10));});});}
+ else{document.getElementById("fq-next").addEventListener("click",function(){fqIdx++;fqLock=false;fqRender(null);});}
+}
+function fqJudge(pick){
+ var q=fqDeck[fqIdx],ok=pick===q.a;
+ if(ok){q._ok=true;fqScore++;fqStreak++;if(fqStreak>fqBest)fqBest=fqStreak;if(window.showToast)showToast("連続正解 "+fqStreak+"問 🔥");}
+ else{q._ok=false;fqStreak=0;fqWrong.push(q);}
+ fqRender({pick:pick,ok:ok});
+}
+function fqResult(box){
+ var pct=fqDeck.length?Math.round(fqScore/fqDeck.length*100):0;
+ var h='<div class="card"><h3>結果発表 🎉</h3><p style="font-size:17px"><b>'+fqDeck.length+" 問中 "+fqScore+" 問正解("+pct+"%)</b> ・ 連続正解最高 "+fqBest+" 問</p><div class=\"qsummary\"><div class=\"stline\">";
+ fqDeck.forEach(function(q,i){h+='<span class="stpill '+(q._ok?"good":"bad")+'">'+(i+1)+"問目 "+(q._ok?"○":"×")+"</span>";});
+ h+='</div></div><div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap"><button class="btn primary" id="fq-again">もう一度(全問)</button>';
+ if(fqWrong.length)h+='<button class="btn ghost" id="fq-wrong">まちがいだけ再テスト('+fqWrong.length+"問)</button>";
+ h+="</div></div>";
+ box.innerHTML=h;
+ document.getElementById("fq-again").addEventListener("click",fqStart);
+ var w=document.getElementById("fq-wrong");
+ if(w)w.addEventListener("click",function(){fqDeck=fqWrong.concat();sh(fqDeck);fqIdx=0;fqScore=0;fqStreak=0;fqWrong=[];fqLock=false;fqRender(null);if(window.showToast)showToast("まちがえた"+fqDeck.length+"問に再挑戦!");});
+}
+document.getElementById("fq-start").addEventListener("click",fqStart);
+
 /* モード切替 */
-var ms=document.getElementById("mode-sw"),mq=document.getElementById("mode-qa");
-var sb=document.getElementById("sw-box"),qb=document.getElementById("qa-box");
-ms.addEventListener("click",function(){ms.classList.add("on");mq.classList.remove("on");sb.style.display="";qb.style.display="none";});
-mq.addEventListener("click",function(){mq.classList.add("on");ms.classList.remove("on");qb.style.display="none";sb.style.display="";});
+var MODES=[["mode-sw","sw-box"],["mode-qa","qa-box"],["mode-fq","fq-box"]];
+MODES.forEach(function(m){
+ var btn=document.getElementById(m[0]),box=document.getElementById(m[1]);
+ if(!btn||!box)return;
+ btn.addEventListener("click",function(){
+  MODES.forEach(function(m2){
+   var b2=document.getElementById(m2[0]),x2=document.getElementById(m2[1]);
+   if(b2&&x2){var on=m2[0]===m[0];b2.classList.toggle("on",on);x2.style.display=on?"":"none";}
+  });
+ });
+});
 
 /* ---- 仕訳ドリル ---- */
 var swDeck=[],swIdx=0,swScore=0,swStreak=0,swBest=0,swWrong=[];

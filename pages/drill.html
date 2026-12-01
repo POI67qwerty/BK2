@@ -15,12 +15,13 @@
 <main>
 <nav class="crumb"><a href="../index.html">ホーム</a> › 実戦ドリル</nav>
 <h2><span class="chip p">実戦ドリル</span> 問題を解いてその場で採点(仕訳・択一)</h2>
-<p class="lead">アプリ風のドリルモード。本試験の答案形式どおり<b>借方|貸方を横並びで入力</b>(科目を選択+金額を入力)するか、<b>4択</b>で解答 → その場で採点・解説・連続正解数をチェック。範囲を絞って反復練習にどうぞ。iPhoneからは仕訳入力欄を横にスライドできます。</p>
+<p class="lead">アプリ風のドリルモード。本試験の答案形式どおり<b>借方|貸方を横並びで入力</b>(科目を選択+金額を入力)するか、<b>4択</b>で解答、または<b>「この論点はどの大問で出る?」の分野わけ</b>に挑戦 → その場で採点・解説・連続正解数をチェック。範囲を絞って反復練習にどうぞ。iPhoneからは仕訳入力欄を横にスライドできます。</p>
 
 <div class="card pla">
 <div class="qmtabs">
 <button id="mode-sw" class="on">📝 仕訳ドリル(入力式・21問)</button>
-<button id="mode-qa">🧠 択一ドリル(4択・30問)</button>
+<button id="mode-qa">🧠 択一ドリル(4択・49問)</button>
+<button id="mode-fq">🗺 分野わけドリル(41問)</button>
 </div>
 
 <div id="sw-box">
@@ -49,6 +50,21 @@
 </div>
 <div id="qa-play"></div>
 </div>
+
+<div id="fq-box" style="display:none">
+<div class="qsettings">
+<label>出題範囲</label>
+<select id="fq-cat">
+<option value="all">全部(ランダム)</option>
+<option value="商">商業簿記系のみ</option>
+<option value="連">連結会計のみ</option>
+<option value="工">工業簿記のみ</option>
+</select>
+<button id="fq-start" class="btn primary">▶ スタート</button>
+</div>
+<div class="tip">💡 大問の形を知ると「何を練習すべきか」が決まる。<b>仕訳型(第1問)・勘定記入型(第2問)・作成型(第3問)・計算型(第4・5問)</b>のどれで出るかを、論点ごとに覚えましょう。まちがえたら解説で「なぜこの大問なのか」を確認。</div>
+<div id="fq-play"></div>
+</div>
 </div>
 
 <div class="tip">💡 <b>使い方のコツ</b>:①まず商業簿記・工業簿記を1周 → ②まちがえた問題だけ再挑戦 → ③連続正解10問を目指す。金額は「1,000」「1,000円」どちらの入力でも採点できます。</div>
@@ -62,7 +78,7 @@
 </div>
 <div class="fcol">
 <p class="fh">学習ページ</p>
-<p class="fs flinks"><a href="../index.html">ホーム</a><a href="../pages/exam.html">試験の全体像</a><a href="../pages/sho-boki-1.html">商業簿記①</a><a href="../pages/sho-boki-2.html">商業簿記②</a><a href="../pages/sho-boki-3.html">商業簿記③</a><a href="../pages/ko-boki-1.html">工業簿記①</a><a href="../pages/ko-boki-2.html">工業簿記②</a><a href="../pages/ko-boki-3.html">工業簿記③</a><a href="../pages/drill.html">実戦ドリル</a><a href="../pages/shiwake.html">仕訳問題集</a><a href="../pages/term-quiz.html">用語クイズ</a><a href="../pages/strategy.html">合格戦略</a><a href="../pages/glossary.html">用語集</a></p>
+<p class="fs flinks"><a href="../index.html">ホーム</a><a href="exam.html">試験の全体像</a><a href="sho-boki-1.html">商業簿記①</a><a href="sho-boki-2.html">商業簿記②</a><a href="renketsu.html">連結会計</a><a href="sho-boki-3.html">商業簿記③</a><a href="sho-lecture.html">商簿講義ノート</a><a href="ko-boki-1.html">工業簿記①</a><a href="ko-boki-2.html">工業簿記②</a><a href="ko-boki-3.html">工業簿記③</a><a href="ko-lecture.html">工簿講義ノート</a><a href="drill.html">実戦ドリル</a><a href="shiwake.html">仕訳問題集</a><a href="term-quiz.html">用語クイズ</a><a href="mock.html">模試</a><a href="strategy.html">合格戦略</a><a href="glossary.html">用語集</a></p>
 </div>
 <div class="fcol">
 <p class="fh">ご注意</p>

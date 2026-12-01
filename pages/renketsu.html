@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>連結会計 完全マスター(動画10回の要約) | 簿記2級 合格まとめノート</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<div class="topbar">
+<h1>簿記2級 合格まとめノート</h1>
+<p>商業簿記・工業簿記の論点を仕訳・例題・ひっかけポイントで整理。2026年11月時点の出題区分表に準拠</p>
+</div>
+<nav class="tabs" data-root="../" data-current="pages/renketsu.html"></nav>
+<main>
+<nav class="crumb"><a href="../index.html">ホーム</a> › 連結会計 完全マスター</nav>
+<h2><span class="chip c">連結会計</span> 動画10回の内容を、用語から順にじっくり</h2>
+<p class="lead">YouTube「<b>簿記2級 連結会計(全10回)完全マスター</b>」(ふくしままさゆき氏)の内容を、動画を見なくても流れがわかるように要約した学習ノートです。連結が初めての人向けに、<b>用語の意味 → なぜそうするのか → 仕訳の手順 → 例題</b>の順で丁寧に解説します。</p>
+<div class="chips">
+<a href="#r0">用語ミニ辞典</a><a href="#r1">① 序論</a><a href="#r2">② 支配獲得日(前半)</a><a href="#r3">③ 支配獲得日(後半)</a><a href="#r4">④ 取得日以後</a><a href="#r5">⑤ 開始仕訳</a><a href="#r6">⑥ 償却・振替・配当</a><a href="#r7">⑦ 債権債務</a><a href="#r8">⑧ 土地</a><a href="#r9">⑨ 商品売買</a><a href="#r10">⑩ 手形</a><a href="#r11">総まとめ</a>
+</div>
+
+<div class="info">💡 <b>試験での位置づけ</b>:連結会計は第2問の定番で配点20点。1問まるごと出たら捨てるのは危険ですが、<b>「開始仕訳」「グループ内売上高と仕入高の相殺」などの取りやすい行だけ埋めて部分点を狙う</b>戦略も有効です。このページを1周すれば、少なくとも部分点のとり方はわかるようになります。</div>
+
+<div class="card acc" id="r0">
+<div class="cardhead"><h3>連結会計の用語ミニ辞典(まずここから)</h3><span class="freq s3">必読</span></div>
+<p>連結会計は「用語がわからないから理解できない」ことがほとんど。まず10個の言葉を確実にします。</p>
+<table class="tbl">
+<tr><th>用語</th><th>意味(ざっくり)</th></tr>
+<tr><td><b>親会社・子会社</b></td><td>他の会社の意思決定(議決権)を<b>50%超</b>支配している会社が親、支配される会社が子。</td></tr>
+<tr><td><b>個別財務諸表</b></td><td>親会社・子会社が<b>それぞれ1社分だけで</b>作る決算書(通常の簿記で作るやつ)。</td></tr>
+<tr><td><b>連結財務諸表</b></td><td>親+子を<b>1つの大きな会社とみなして</b>作る決算書(連結貸借対照表・連結損益計算書)。</td></tr>
+<tr><td><b>連結精算表</b></td><td>親と子の個別財務諸表を横に並べ、「連結修正欄」で調整して連結財務諸表を作るための表。</td></tr>
+<tr><td><b>連結修正仕訳</b></td><td>連結を作るとき<b>だけ</b>行う仕訳。実際の帳簿には記入しない(精算表や答案の枠の中で書く)。</td></tr>
+<tr><td><b>資本連結</b></td><td>親の「子会社株式(投資額)」と子の「資本(資本金+利益剰余金)」を相殺する処理。</td></tr>
+<tr><td><b>成果連結</b></td><td>利益に影響する調整(債権債務の相殺・未実現利益の消去など)。資本連結とセットで覚える。</td></tr>
+<tr><td><b>のれん</b></td><td>買収価格が「子会社の純資産(時価評価後)×親持分」を超えたぶん。買収の対価として支払った「将来のもうけ力」。</td></tr>
+<tr><td><b>非支配株主持分</b></td><td>子会社の純資産のうち、<b>親以外の株主(少数株主)</b>に帰属する部分。連結BSでは純資産に表示。</td></tr>
+<tr><td><b>タイムテーブル</b></td><td>子会社の純資産が「支配獲得日 → 前期末 → 当期末」にどう動いたかを整理する<b>下書きの表</b>。2年目以降はこれを書いてから仕訳に入るのが定石。</td></tr>
+</table>
+<div class="tip">💡 <b>連結のたった1つの原理</b>:「親と子の決算を<b>足し算</b>して、<b>グループ内部の取引を引き算</b>する」。あとの全部がこの1行の応用です。</div>
+</div>
+
+<div class="card acc" id="r1">
+<div class="cardhead"><h3>第1回 序論 — なぜ連結するのか、何をやるのか</h3><span class="freq s2">頻出★★</span></div>
+<h4>なぜ連結が必要か(動画の最初の問い)</h4>
+<p>親会社が子会社を買うと、親の貸借対照表には「<b>子会社株式 600</b>」としか載りません。子会社がどんな資産を持ち、どんな利益を出しているかは見えない。でも現実には「親+子」で1つのグループとして動いている。そこで<b>グループ全体を1つの会社とみなして決算書を作り直す</b>——これが連結会計です。</p>
+<h4>連結修正仕訳の全体マップ(この10回の地図)</h4>
+<ol class="steps">
+<li><b>資本連結(開始仕訳)</b>:親の「子会社株式」と子の「資本」を相殺(②③⑤で詳しく)</li>
+<li><b>当期の調整</b>:のれんの償却・子会社利益の振替・子会社配当金の修正(⑥)</li>
+<li><b>債権債務の相殺</b>:グループ内の売掛金・買掛金を消す(+貸倒引当金の調整)(⑦)</li>
+<li><b>未実現利益の消去</b>:グループ内売買で期末在庫・土地に残った利益を消す(⑧⑨)</li>
+<li><b>手形の相殺</b>:グループ内で受け取った・振り出した手形を消す(⑩)</li>
+</ol>
+<div class="tip">💡 3〜5の「利益に関わる調整」をまとめて<b>成果連結</b>と呼びます。試験では「資本連結+成果連結」の順に書いていくのが定石。</div>
+</div>
+
+<div class="card acc" id="r2">
+<div class="cardhead"><h3>第2回 支配獲得日(前半) — 100%取得の資本連結</h3><span class="freq s3">頻出★★★</span></div>
+<p><b>支配獲得日</b>=子会社株式を買った日。まず「買った日」の連結修正仕訳を練習します(全額取得・時価評価差額なしの最もシンプルな形)。</p>
+<div class="example">
+<div class="ex-head"><span class="ex-tag">例題</span><b>100%取得の資本連結</b></div>
+<div class="ex-body">
+<p class="ex-q">P社はS社株式をすべて600で取得した(支配獲得日)。S社の資本金は400、利益剰余金は150。子の資産・負債に時価と帳簿価額の差はない。</p>
+<details class="ansbox"><summary>解答・解説を見る</summary>
+<div class="ansbox-body">
+<ol class="ex-step">
+<li>まず親会社の個別帳簿を確認:取得時の仕訳は「借方 子会社株式600/貸方 当座預金600」。この<b>子会社株式</b>が連結では消えるターゲット。</li>
+<li>子会社の純資産(CP)を合計:資本金400+利益剰余金150=<b>550</b>。</li>
+<li>のれんを計算:取得価額600−純資産550×100%=<b>50</b>。</li>
+<li>資本連結の仕訳:「子の資本を借方で消す+のれん/親の投資を貸方で消す」</li>
+</ol>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">子会社資本金</td><td class="amt">¥400</td><td class="credt">子会社株式</td><td class="amt">¥600</td></tr>
+<tr><td class="dept">子会社利益剰余金</td><td class="amt">¥150</td><td class="credt"></td><td class="amt"></td></tr>
+<tr><td class="dept">のれん</td><td class="amt">¥50</td><td class="credt"></td><td class="amt"></td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 資本連結:親の投資600と子の資本550を相殺すると50あまる=のれん</td></tr>
+</table>
+<p class="ex-ans">のれん50(借方)・資本連結の仕訳は上のとおり</p>
+<p class="ex-why">なぜ「のれん」が出るのか:子会社の帳簿上の純資産は550なのに、600円も払った。「なんか価値のあるもの(ブランド力・顧客・将来のもうけ力)」を50円分買ったと解釈する——これがのれんです。</p>
+</div>
+</details>
+</div>
+</div>
+</div>
+
+<div class="card acc" id="r3">
+<div class="cardhead"><h3>第3回 支配獲得日(後半) — 80%取得・時価評価・非支配株主持分</h3><span class="freq s3">頻出★★★</span></div>
+<p>ここが連結の最初の山場。3つの新要素が入ります。<b>①部分保有(80%だけ取得)</b>、<b>②子の資産の時価評価</b>、<b>③非支配株主持分(NCI)</b>。</p>
+<ol class="steps">
+<li><b>子の純資産を時価に直す</b>:土地や建物が帳簿価額より高ければ、まず「借方 固定資産/貸方 利益剰余金」で評価替えする</li>
+<li><b>時価評価後の純資産を出す</b>:資本金+利益剰余金(評価替え後)</li>
+<li><b>親持分で相殺する</b>:純資産×取得割合のぶんだけ子会社株式を消す。のれん=取得価額−親持分</li>
+<li><b>残りは非支配株主持分へ</b>:純資産×(100%−取得割合)を「他人の持ち分」として純資産に表示</li>
+</ol>
+<div class="example">
+<div class="ex-head"><span class="ex-tag">例題</span><b>80%取得+時価評価差額</b></div>
+<div class="ex-body">
+<p class="ex-q">P社はS社株式の80%を600で取得した。S社の資本金は500、利益剰余金は150。S社の固定資産は帳簿価額より60高い時価がある。</p>
+<details class="ansbox"><summary>解答・解説を見る</summary>
+<div class="ansbox-body">
+<ol class="ex-step">
+<li>時価評価:Sの固定資産を60上げる「借方 固定資産60/貸方 利益剰余金60」→Sの純資産は(500+150)+60=<b>710</b></li>
+<li>親持分=710×80%=<b>568</b> → のれん=600−568=<b>32</b></li>
+<li>非支配株主持分=710×20%=<b>142</b></li>
+<li>資本連結の仕訳を組み立てる</li>
+</ol>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">固定資産</td><td class="amt">¥60</td><td class="credt">子会社株式</td><td class="amt">¥600</td></tr>
+<tr><td class="dept">子会社資本金</td><td class="amt">¥500</td><td class="credt">非支配株主持分</td><td class="amt">¥142</td></tr>
+<tr><td class="dept">子会社利益剰余金</td><td class="amt">¥210</td><td class="credt"></td><td class="amt"></td></tr>
+<tr><td class="dept">のれん</td><td class="amt">¥32</td><td class="credt"></td><td class="amt"></td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 子会社利益剰余金210=取得時の150+時価評価差額60(評価替えをまとめて1本に書く場合)</td></tr>
+</table>
+<p class="ex-ans">のれん32・非支配株主持分142</p>
+<p class="ex-why"><b>検算が大事</b>:のれん=取得価額600−(710×80%=568)=32 ✓/NCI=710×20%=142 ✓。借方合計60+500+210+32=802=貸方合計600+142+60=802 ✓。3通りのチェックができる状態まで式を書けるようにしておく。</p>
+</div>
+</details>
+</div>
+</div>
+</div>
+
+<div class="card acc" id="r4">
+<div class="cardhead"><h3>第4回 取得日以後 — 毎期の流れと連結精算表</h3><span class="freq s3">頻出★★★</span></div>
+<p>取得した<b>翌年度以降</b>、連結は毎期同じ手順で行います。全体の手順はこの5ステップ。</p>
+<ol class="steps">
+<li><b>タイムテーブルを書く</b>:子の純資産の推移とNCI・のれんを下書き(2年目以降は必須)</li>
+<li><b>開始仕訳</b>:資本連結を「当期首の数字」でやり直す(⑤)</li>
+<li><b>当期の調整</b>:のれん償却・子会社利益の振替・配当の修正(⑥)</li>
+<li><b>成果連結</b>:債権債務・貸倒引当金・未実現利益・手形(⑦〜⑩)</li>
+<li><b>検算</b>:NCIと のれんが「仕訳」と「タイムテーブル」で一致するか確認</li>
+</ol>
+<h4>連結精算表の構造(答案の形)</h4>
+<table class="tbl">
+<tr><th>勘定</th><th colspan="2">個別財務諸表(P社・S社)</th><th colspan="2">連結修正</th><th colspan="2">連結財務諸表</th></tr>
+<tr><td>売上などのPL科目</td><td>借方</td><td>貸方</td><td>借方</td><td>貸方</td><td>借方</td><td>貸方</td></tr>
+<tr><td>資産・負債・純資産</td><td>借方</td><td>貸方</td><td>借方</td><td>貸方</td><td>借方</td><td>貸方</td></tr>
+</table>
+<div class="tip">💡 連結精算表は「親と子の決算を並べて足す → 連結修正欄で引き算・調整 → 連結欄に合計」の8桁精算表の親戚。当期純利益の行を通じてPLとBSがつながるのも精算表と同じです。</div>
+</div>
+
+<div class="card acc" id="r5">
+<div class="cardhead"><h3>第5回 開始仕訳 — 2年目以降は「当期首の数字」でやり直す</h3><span class="freq s3">頻出★★★</span></div>
+<p><b>開始仕訳</b>とは、これまでの連結修正仕訳(取得時の資本連結+前期までの調整)を、<b>当期首残高という科目名で一気にやり直す仕訳</b>。2年目以降の連結はここから始まります。</p>
+<h4>タイムテーブルの書き方(例題の下ごしらえ)</h4>
+<p>以下の例題で使う設定:P社はX1年4月1日にS社株式80%を600で取得/S社は資本金500・利益剰余金200/のれんは取得の翌期から10年で均等償却/1年目のS社純利益120・配当50。</p>
+<table class="tbl">
+<tr><th>項目</th><th>支配獲得日(X1.4.1)</th><th>当期首(X2.4.1=前期末)</th><th>計算メモ</th></tr>
+<tr><td>子の純資産</td><td class="num">700(500+200)</td><td class="num">770</td><td>700+利益120−配当50</td></tr>
+<tr><td>非支配株主持分</td><td class="num">140(700×20%)</td><td class="num">154</td><td>770×20%。内訳:140+利益24−配当10</td></tr>
+<tr><td>のれん</td><td class="num">40(600−700×80%)</td><td class="num">36</td><td>40−前期償却4(10年償却)</td></tr>
+</table>
+<div class="tip">💡 タイムテーブルは<b>「子の純資産」「NCI」「のれん」の3行を、支配獲得日→当期首→当期末と追いかける</b>だけ。これが埋まれば開始仕訳は機械的に書けます。</div>
+<div class="example">
+<div class="ex-head"><span class="ex-tag">例題</span><b>2年目の開始仕訳</b></div>
+<div class="ex-body">
+<p class="ex-q">上のタイムテーブルの設定で、連結第2年度(X2年4月1日〜)の開始仕訳を示しなさい。</p>
+<details class="ansbox"><summary>解答・解説を見る</summary>
+<div class="ansbox-body">
+<ol class="ex-step">
+<li>タイムテーブルから当期首の数字を写す:資本金500/利益剰余金270/のれん36/NCI154</li>
+<li>子の資本を借方で消し、親の投資とNCIを貸方へ</li>
+<li>貸借の差額(前期までの調整の親持分分)を「利益剰余金当期首残高」で調整する</li>
+</ol>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">子会社資本金当期首残高</td><td class="amt">¥500</td><td class="credt">子会社株式</td><td class="amt">¥600</td></tr>
+<tr><td class="dept">子会社利益剰余金当期首残高</td><td class="amt">¥270</td><td class="credt">非支配株主持分当期首残高</td><td class="amt">¥154</td></tr>
+<tr><td class="dept">のれん</td><td class="amt">¥36</td><td class="credt">利益剰余金当期首残高</td><td class="amt">¥52</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 借方806=貸方806で一致</td></tr>
+</table>
+<p class="ex-ans">開始仕訳は上のとおり(貸方の利益剰余金当期首残高52)</p>
+<p class="ex-why">貸方の52の正体:「前期までに親の利益剰余金に入った子会社関連の調整」の合計=前期利益の親持分96−配当修正40−のれん償却4=<b>52</b>。<b>検算</b>:NCI=770×20%=154 ✓/のれん=40−4=36 ✓/借貸一致806=806 ✓。開始仕訳はこの3つの検算ができるまで繰り返すのがコツ。</p>
+</div>
+</details>
+</div>
+</div>
+</div>
+
+<div class="card acc" id="r6">
+<div class="cardhead"><h3>第6回 のれんの償却・子会社利益の振替・配当の修正</h3><span class="freq s3">頻出★★★</span></div>
+<p>当期の連結修正仕訳は<b>この3つが毎年出る</b>。開始仕訳のあとに必ず書きます。</p>
+<h4>① のれんの償却</h4>
+<p>のれんは<b>取得の翌期から、20年以内(試験では10年など問題で指定)で均等償却</b>します。</p>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">のれん償却</td><td class="amt">¥4</td><td class="credt">のれん</td><td class="amt">¥4</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ のれん40÷10年=年4。のれん償却は連結損益計算書の販売費および一般管理費(または営業外費用)に表示</td></tr>
+</table>
+<h4>② 子会社利益の振替</h4>
+<p>子の純利益のうち<b>親以外の株主の分(NCI分)</b>を、NCIに振り替えます。親持分分は開始仕訳の利益剰余金調整に組み込まれています。</p>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">非支配株主に帰属する当期純損益</td><td class="amt">¥24</td><td class="credt">非支配株主持分当期変動額</td><td class="amt">¥24</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 1年目の例:S純利益120×20%=24をNCIへ。「非支配株主に帰属する当期純損益」は連結損益計算書の当期純利益の下に表示</td></tr>
+</table>
+<h4>③ 子会社配当金の修正</h4>
+<p>子が配当を出した場合、親の帳簿には「受取配当金(収益)」、子の帳簿には「剰余金の配当(利益剰余金の減少)」がある。連結では<b>グループ内部の配当はなかったこと</b>にする。</p>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">剰余金の配当</td><td class="amt">¥50</td><td class="credt">受取配当金</td><td class="amt">¥40</td></tr>
+<tr><td></td><td></td><td class="credt">非支配株主持分当期変動額</td><td class="amt">¥10</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 子の配当50を消す。親が受け取った40は親の収益から消し、NCIが受け取った10はNCIの減少に</td></tr>
+</table>
+<div class="warn">⚠️ 3本は毎年<b>ほぼ同じ形</b>。金額だけタイムテーブルから読み替えます。のれん償却の表示科目は教科書により「のれん償却費」と書かれることもあります。</div>
+</div>
+
+<div class="card acc" id="r7">
+<div class="cardhead"><h3>第7回 債権債務の相殺と貸倒引当金</h3><span class="freq s2">頻出★★</span></div>
+<h4>債権債務の相殺(成果連結の入口)</h4>
+<p>親が子に商品を売って売掛金200が生まれていたら、子には買掛金200がある。<b>グループ内部の債権債務は外部には存在しない</b>ので消します。</p>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">買掛金</td><td class="amt">¥200</td><td class="credt">売掛金</td><td class="amt">¥200</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ グループ内の買掛金・売掛金を相殺(金額は必ず一致)</td></tr>
+</table>
+<h4>貸倒引当金の調整</h4>
+<p>子の売掛金(グループ内債権)には貸倒引当金が設定されているかもしれません。でも相手はグループ内なので<b>貸倒の心配は不要</b>。引当金を消します。</p>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">貸倒引当金</td><td class="amt">¥10</td><td class="credt">貸倒引当金繰入</td><td class="amt">¥6</td></tr>
+<tr><td></td><td></td><td class="credt">利益剰余金当期首残高</td><td class="amt">¥4</td></tr>
+<tr><td colspan="4" style="background:#fafafc;font-size:12px;color:#585d63">↑ 引当金10を消す。当期に繰り入れた6は「貸倒引当金繰入」(今期の費用)から消し、前期から繰り越した分4は「利益剰余金当期首残高」の修正(前期の費用の取り消し)</td></tr>
+</table>
+<div class="tip">💡 ポイントは<b>「当期の費用なら当期の科目で消す、前期の費用なら利益剰余金当期首残高で消す」</b>という科目の使い分け。部分点を狙うなら、まず金額の大きな債権債務の相殺を確実に書きます。</div>
+</div>
+
+<div class="card acc" id="r8">
+<div class="cardhead"><h3>第8回 土地の未実現利益(ダウンストリームとアップストリーム)</h3><span class="freq s2">頻出★★</span></div>
+<p><b>未実現利益</b>=グループ内で売買したものがまだグループの中に残っているぶんの利益。「外に売れていない利益」なので連結では消します。土地は特別で、<b>土地は売れない限りずっと残る</b>ので、売却益は<b>全額</b>が未実現になります。</p>
+<h4>ダウンストリーム(親→子に売った)</h4>
+<p>親の帳簿に「土地売却益100(特別利益)」がある。売った土地は子が持っている。利益がついたのは親側なので、<b>親の売却益を全額消す</b>だけ。</p>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">土地売却益</td><td class="amt">¥100</td><td class="credt">土地</td><td class="amt">¥100</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 親の特別利益100を消し、子の帳簿上の土地を原価に戻す</td></tr>
+</table>
+<h4>アップストリーム(子→親に売った)</h4>
+<p>利益がついたのは<b>子会社側</b>。子の利益は親80%・NCI20%の持ち分なので、<b>按分して消す</b>。</p>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">子会社利益剰余金</td><td class="amt">¥80</td><td class="credt">土地</td><td class="amt">¥100</td></tr>
+<tr><td class="dept">非支配株主持分</td><td class="amt">¥20</td><td class="credt"></td><td class="amt"></td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 子の売却益100を消す。親持分80%分=80は「子会社利益剰余金」、NCI20%分=20は「非支配株主持分」から消す</td></tr>
+</table>
+<h4>翌期はどうなる?</h4>
+<p>土地は翌期以降も残っているので、<b>翌期の連結でも同じ消去を続ける</b>必要があります。ただし売却益はもう今期の科目にはないので、<b>「利益剰余金当期首残高」(アップストリームは子会社利益剰余金・非支配株主持分)で消す</b>形に変わります。</p>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">利益剰余金当期首残高(親持分分)</td><td class="amt">¥80</td><td class="credt">土地</td><td class="amt">¥100</td></tr>
+<tr><td class="dept">非支配株主持分</td><td class="amt">¥20</td><td class="credt"></td><td class="amt"></td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ アップストリームの翌期。ダウンストリームなら借方は「土地売却益→利益剰余金当期首残高100」になる</td></tr>
+</table>
+</div>
+
+<div class="card acc" id="r9">
+<div class="cardhead"><h3>第9回 商品売買の未実現利益(一番よく出る)</h3><span class="freq s3">頻出★★★</span></div>
+<p>親から子へ商品400を売った(売上400・仕入400)。2つの処理をセットで行います。</p>
+<ol class="steps">
+<li><b>グループ内の売上・仕入を相殺</b>:親の売上と子の仕入を消す</li>
+<li><b>期末在庫の未実現利益を消す</b>:子がまだ売り残した商品に含まれる利益を消す</li>
+</ol>
+<h4>① 相殺消去</h4>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">売上</td><td class="amt">¥400</td><td class="credt">仕入</td><td class="amt">¥400</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ グループ内の売上高・仕入高を消す。部分点の鉄板行</td></tr>
+</table>
+<h4>② 未実現利益の消去(ダウンストリーム・利益50が期末在庫に残った)</h4>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">仕入</td><td class="amt">¥50</td><td class="credt">商品</td><td class="amt">¥50</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 在庫に含まれる利益50を消す(「借方 仕入」で当期の売上原価を上げ、利益を打ち消す)</td></tr>
+</table>
+<h4>アップストリーム(子→親へ売った場合)</h4>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">子会社利益剰余金</td><td class="amt">¥40</td><td class="credt">商品</td><td class="amt">¥50</td></tr>
+<tr><td class="dept">非支配株主持分</td><td class="amt">¥10</td><td class="credt"></td><td class="amt"></td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 利益50は子の利益なので親持分80%=40・NCI20%=10に按分して消す</td></tr>
+</table>
+<h4>翌期の処理(前期の未実現利益をどうするか)</h4>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">利益剰余金当期首残高(ダウン)</td><td class="amt">¥50</td><td class="credt">商品</td><td class="amt">¥50</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 期首在庫を原価に戻す処理。前期に消した利益を「当期首残高」で再度消しておくと、商品が売れたときに利益が自然に当期に現れる。アップストリームなら借方は子会社利益剰余金・非支配株主持分に按分</td></tr>
+</table>
+</div>
+
+<div class="card acc" id="r10">
+<div class="cardhead"><h3>第10回 手形の相殺</h3><span class="freq s1">頻出★</span></div>
+<p>親が子から手形を受け取っていたら、親の「受取手形」と子の「支払手形」が同じ額で存在します。グループ内部の手形も外部の債権債務ではないので相殺します。</p>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">支払手形</td><td class="amt">¥300</td><td class="credt">受取手形</td><td class="amt">¥300</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 子の支払手形と親の受取手形を相殺</td></tr>
+<tr><td class="dept">割引手形</td><td class="amt">¥300</td><td class="credt">受取手形</td><td class="amt">¥300</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 子がこの手形を銀行で割り引いていた場合:個別帳簿では「割引手形(対照勘定)」になっているので、連結では相手がグループ内(親)であることを表す元の形に戻してから相殺する</td></tr>
+</table>
+<div class="tip">💡 手形の連結は<b>相殺+割引されていたら対照勘定を戻す</b>の2パターンだけ。なお、割引手形・裏書手形はグループ外の相手がいる場合(=本当の偶発債務)は連結でも残ります。</div>
+</div>
+
+<div class="card acc" id="r11">
+<div class="cardhead"><h3>総まとめ — 連結問題の解き方(答案を書く手順)</h3><span class="freq s3">頻出★★★</span></div>
+<ol class="steps">
+<li><b>資料を色分け</b>:持分割合・取得価額・取得時の子の資本・のれんの償却年数を丸で囲む</li>
+<li><b>タイムテーブルを書く</b>:子の純資産/NCI/のれんを「支配獲得日→当期首→当期末」で整理</li>
+<li><b>開始仕訳</b>:当期首の数字で資本連結(資本金・利益剰余金当期首残高・のれん ⇄ 子会社株式・NCI当期首残高・利益剰余金当期首残高)</li>
+<li><b>当期の3本</b>:のれん償却/利益の振替/配当の修正</li>
+<li><b>成果連結</b>:債権債務→貸倒引当金→未実現利益(商品・土地)→手形 の順</li>
+<li><b>検算</b>:NCI=当期末純資産×持分/のれん=タイムテーブルの残高/借貸一致 の3点</li>
+</ol>
+<div class="formula">のれん = 子会社株式の取得価額 − 支配獲得日の子会社純資産(時価評価後)×親持分<br>非支配株主持分 = 子会社純資産(時価評価後)×(1−親持分)<br>NCI当期末 = NCI当期首 + NCI分の当期純利益 − NCI分の配当</div>
+<div class="tip">💡 部分点戦略:時間がないときは<b>「開始仕訳の資本金・利益剰余金」「グループ内売上高と仕入高の相殺」「のれん償却」</b>の行だけでも確実に書く。1行ずつ採点されるので、取りやすい行から埋めるのが合格への近道です。</div>
+<div class="warn">⚠️ 教科書・講師により科目名に揺れがあります(「のれん償却/のれん償却費」「子会社利益剰余金/利益剰余金」など)。試験では問題文や答案様式の指定する科目名に従ってください。</div>
+</div>
+
+<div class="pager" data-pager></div>
+</main>
+<footer>
+<div class="fwrap">
+<div class="fcol fbrand">
+<p class="fb"><span class="flogo">簿</span>簿記2級 合格まとめノート</p>
+<p class="fs">商業簿記60点+工業簿記40点を「型」で積み上げる学習ノート。2026年11月時点の出題区分表に準拠(2027年3月試験まで適用)。</p>
+</div>
+<div class="fcol">
+<p class="fh">学習ページ</p>
+<p class="fs flinks"><a href="../index.html">ホーム</a><a href="exam.html">試験の全体像</a><a href="sho-boki-1.html">商業簿記①</a><a href="sho-boki-2.html">商業簿記②</a><a href="renketsu.html">連結会計</a><a href="sho-boki-3.html">商業簿記③</a><a href="sho-lecture.html">商簿講義ノート</a><a href="ko-boki-1.html">工業簿記①</a><a href="ko-boki-2.html">工業簿記②</a><a href="ko-boki-3.html">工業簿記③</a><a href="ko-lecture.html">工簿講義ノート</a><a href="drill.html">実戦ドリル</a><a href="shiwake.html">仕訳問題集</a><a href="term-quiz.html">用語クイズ</a><a href="mock.html">模試</a><a href="strategy.html">合格戦略</a><a href="glossary.html">用語集</a></p>
+</div>
+<div class="fcol">
+<p class="fh">ご注意</p>
+<p class="fs">本サイトは学習用のまとめです。仕訳・計算例は学習用の例示であり、実務の適用や最新の試験情報は必ず日本商工会議所の公式サイトでご確認ください。2027年4月以降は出題区分表の改定予定があります(2027年6月試験以降は新区分表を確認)。</p>
+</div>
+</div>
+<p class="fc">簿記2級 合格まとめノート — 学習用まとめサイト</p>
+</footer>
+<script src="../js/common.js"></script>
+</body>
+</html>

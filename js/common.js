@@ -8,13 +8,17 @@ var NAV=[
  ["pages/exam.html","📘 試験の全体像"],
  ["pages/sho-boki-1.html","📗 商業簿記①"],
  ["pages/sho-boki-2.html","📕 商業簿記②"],
+ ["pages/renketsu.html","🔗 連結会計","動画10回"],
  ["pages/sho-boki-3.html","📙 商業簿記③"],
+ ["pages/sho-lecture.html","📝 商簿講義ノート","動画35回"],
  ["pages/ko-boki-1.html","🏭 工業簿記①"],
  ["pages/ko-boki-2.html","⚙️ 工業簿記②"],
  ["pages/ko-boki-3.html","📊 工業簿記③"],
+ ["pages/ko-lecture.html","📝 工簿講義ノート","動画35回"],
  ["pages/drill.html","✏️ 実戦ドリル"],
  ["pages/shiwake.html","📓 仕訳問題集"],
  ["pages/term-quiz.html","🔤 用語クイズ"],
+ ["pages/mock.html","🏆 本試験形式模試","自動採点"],
  ["pages/strategy.html","🎯 合格戦略"],
  ["pages/glossary.html","📖 用語集"]
 ];
@@ -96,6 +100,81 @@ document.addEventListener('click',function(e){
  var b=e.target.closest?e.target.closest('nav.tabs button'):null;
  if(b){setTimeout(buildTOC,50);}
 });
+
+/* ===== ハンバーガーメニュー + ドロワー(モバイル) ===== */
+/* モバイルタブバー(下固定・主要セクションへの切替UI) */
+var TABBAR=[
+ ["index.html","🏠","ホーム"],
+ ["pages/sho-boki-1.html","📗","商簿"],
+ ["pages/ko-boki-1.html","🏭","工簿"],
+ ["pages/drill.html","✏️","ドリル"],
+ ["pages/mock.html","🏆","模試"]
+];
+/* allinone.html(1ファイル版)では pages/X.html へのリンクをセクション切替に変換する */
+var SECID={"index.html":"exam","pages/exam.html":"exam","pages/sho-boki-1.html":"c1","pages/sho-boki-2.html":"c2","pages/renketsu.html":"renketsu","pages/sho-boki-3.html":"c3","pages/sho-lecture.html":"sl","pages/ko-boki-1.html":"k1","pages/ko-boki-2.html":"k2","pages/ko-boki-3.html":"k3","pages/ko-lecture.html":"kl","pages/drill.html":"drill","pages/shiwake.html":"shiwake","pages/term-quiz.html":"termq","pages/mock.html":"mock","pages/strategy.html":"plan","pages/glossary.html":"word"};
+var RROOT=nav?nav.getAttribute('data-root')||"":"";
+var IS_ALLINONE=document.querySelector('nav.tabs button[data-t]')!==null;
+var curPath=nav?nav.getAttribute('data-current')||"":"";
+
+function gotoAllinone(id){
+ var secs=document.querySelectorAll('main > section');
+ var hit=false;
+ for(var i=0;i<secs.length;i++){var on=secs[i].id===id;secs[i].classList.toggle('active',on);if(on)hit=true;}
+ var btn=document.querySelector('nav.tabs button[data-t="'+id+'"]');
+ if(btn)btn.click();
+ if(hit)window.scrollTo({top:0,behavior:'smooth'});
+}
+function navJump(e){
+ var a=e.target.closest('a[data-href]');if(!a)return;
+ var href=a.getAttribute('data-href');
+ if(!IS_ALLINONE)return; /* 通常ページは本来のリンクで遷移 */
+ e.preventDefault();
+ var id=SECID[href]||'exam';
+ gotoAllinone(id);
+ closeDrawer();
+}
+document.addEventListener('click',navJump);
+
+/* ドロワー本体を生成 */
+var dOv=document.createElement('div');dOv.className='drawer-ov';
+var dEl=document.createElement('aside');dEl.className='drawer';dEl.setAttribute('aria-hidden','true');
+var GROUPS=[
+ ["はじめに",1,1],
+ ["商業簿記",2,6],
+ ["工業簿記",7,10],
+ ["演習",11,13],
+ ["テスト・直前対策",14,16]
+];
+var dh='<div class="drawer-head"><span class="flogo">簿</span> 目次からえらぶ<button class="drawer-x" aria-label="閉じる">×</button></div><div class="drawer-body">';
+dh+='<a href="'+RROOT+'index.html" data-href="index.html" class="dhome'+(curPath==="index.html"?" act":"")+'">🏠 ホーム</a>';
+for(var gi=0;gi<GROUPS.length;gi++){
+ dh+='<p class="dgroup">'+GROUPS[gi][0]+'</p>';
+ for(var ni=GROUPS[gi][1];ni<=GROUPS[gi][2];ni++){
+  var it=NAV[ni];
+  dh+='<a href="'+RROOT+it[0]+'" data-href="'+it[0]+'"'+(curPath===it[0]?' class="act"':'')+'>'+it[1]+(it[2]?'<span class="nbadge">'+it[2]+'</span>':'')+'</a>';
+ }
+}
+dh+='</div>';
+dEl.innerHTML=dh;
+document.body.appendChild(dOv);document.body.appendChild(dEl);
+var burger=document.createElement('button');burger.className='navburger';burger.type='button';burger.setAttribute('aria-label','メニューを開く');burger.setAttribute('aria-expanded','false');burger.innerHTML='<span></span><span></span><span></span>';
+document.body.appendChild(burger);
+function openDrawer(){dEl.classList.add('open');dOv.classList.add('show');burger.classList.add('on');burger.setAttribute('aria-expanded','true');document.body.style.overflow='hidden';}
+function closeDrawer(){dEl.classList.remove('open');dOv.classList.remove('show');burger.classList.remove('on');burger.setAttribute('aria-expanded','false');document.body.style.overflow='';}
+burger.addEventListener('click',function(){dEl.classList.contains('open')?closeDrawer():openDrawer();});
+dOv.addEventListener('click',closeDrawer);
+dEl.querySelector('.drawer-x').addEventListener('click',closeDrawer);
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeDrawer();});
+
+/* モバイルタブバー(下固定)を生成 */
+var tb=document.createElement('nav');tb.className='tabbar';
+var tbh='';
+for(var ti=0;ti<TABBAR.length;ti++){
+ var t2=TABBAR[ti];
+ tbh+='<a href="'+RROOT+t2[0]+'" data-href="'+t2[0]+'"'+(curPath===t2[0]?' class="act"':'')+'><span class="tbi">'+t2[1]+'</span><span class="tbl2">'+t2[2]+'</span></a>';
+}
+tb.innerHTML=tbh;
+document.body.appendChild(tb);
 
 /* ===== トースト(操作フィードバック) ===== */
 window.showToast=function(msg){

@@ -413,3 +413,62 @@ footer{background:#141416;color:#9a9ea6;font-size:12px;padding:36px 20px 24px;ma
 .flinks a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
 .fc{max-width:880px;margin:28px auto 0;padding-top:16px;border-top:1px solid #2a2b2e;font-size:11px;color:#6d7178;text-align:left}
 @media(max-width:640px){.fwrap{grid-template-columns:1fr;gap:20px}}
+
+/* --- 分野わけドリル(大問当て) --- */
+.fqtopic{font-size:16.5px;line-height:1.75;margin:14px 0 12px}
+.fqgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.fqopt{display:flex;flex-direction:column;gap:3px;align-items:flex-start;text-align:left;border:1.5px solid var(--line-strong);border-radius:12px;background:#fff;padding:12px 14px;cursor:pointer;font-family:inherit;transition:transform .18s var(--ease),box-shadow .18s var(--ease),border-color .18s,background .18s}
+@media(hover:hover){.fqopt:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(28,28,30,.10)}}
+.fqopt .fqn{font-weight:800;font-size:14.5px;color:var(--ink)}
+.fqopt .fqt{font-size:12.5px;color:var(--sub);line-height:1.5}
+.fqopt .fqp{font-size:11px;font-weight:700;color:var(--accent2)}
+.fqopt.ok{border-color:var(--ok);background:var(--ok-soft)}
+.fqopt.ng{border-color:var(--danger);background:var(--danger-soft)}
+.fqopt.dim{opacity:.45}
+@media(max-width:560px){.fqgrid{grid-template-columns:1fr}}
+
+/* ===== ハンバーガーメニュー(三本線) ===== */
+.navburger{display:none;position:fixed;top:9px;right:10px;z-index:110;width:42px;height:42px;border:1px solid var(--line-strong);border-radius:11px;background:rgba(255,255,255,.95);backdrop-filter:blur(6px);cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:4.5px;box-shadow:var(--shadow-hi);transition:transform .18s var(--ease)}
+.navburger span{display:block;width:17px;height:2px;border-radius:2px;background:var(--ink);transition:transform .25s var(--ease),opacity .2s}
+.navburger.on span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
+.navburger.on span:nth-child(2){opacity:0}
+.navburger.on span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
+@media(hover:hover){.navburger:hover{transform:translateY(-1px)}}
+@media(max-width:900px){.navburger{display:flex}nav.tabs{padding-right:56px}}
+
+/* ===== ドロワー(画面左からスライドイン) ===== */
+.drawer-ov{position:fixed;inset:0;background:rgba(20,20,22,.45);backdrop-filter:blur(2px);opacity:0;pointer-events:none;transition:opacity .25s var(--ease);z-index:115}
+.drawer-ov.show{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;left:0;bottom:0;width:min(320px,86vw);background:#fffdf9;box-shadow:14px 0 40px rgba(20,20,22,.18);transform:translateX(-105%);transition:transform .3s var(--ease);z-index:120;overflow-y:auto;border-right:1px solid var(--line)}
+.drawer.open{transform:none}
+.drawer-head{display:flex;align-items:center;gap:10px;font-weight:800;font-size:15px;padding:16px 18px;border-bottom:1px solid var(--line);position:sticky;top:0;background:#fffdf9;z-index:2}
+.drawer-x{margin-left:auto;width:34px;height:34px;border:1px solid var(--line);border-radius:9px;background:#fff;font-size:17px;color:var(--sub);cursor:pointer;font-family:inherit}
+.drawer-x:hover{background:var(--gray-soft);color:var(--ink)}
+.drawer-body{padding:10px 12px 26px}
+.drawer-body a{display:flex;align-items:center;gap:6px;padding:9px 12px;border-radius:10px;color:var(--ink);text-decoration:none;font-size:14px;font-weight:600;transition:background .15s}
+.drawer-body a:hover{background:var(--accent-soft)}
+.drawer-body a.act{background:var(--accent-soft);color:var(--accent)}
+.drawer-body a.dhome{font-weight:800;border-bottom:1px dashed var(--line);border-radius:10px 10px 0 0;margin-bottom:4px}
+.dgroup{font-size:10.5px;font-weight:800;letter-spacing:.18em;color:var(--faint);margin:14px 8px 4px}
+.nbadge{margin-left:auto;font-size:10px;font-weight:800;color:#fff;background:var(--accent2);border-radius:99px;padding:2px 8px;flex:0 0 auto}
+@media(prefers-reduced-motion:reduce){.drawer,.drawer-ov,.navburger span{transition:none}}
+
+/* ===== タブバー(画面下部固定・モバイル標準) ===== */
+.tabbar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:105;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-top:1px solid var(--line);padding:6px 8px calc(6px + env(safe-area-inset-bottom));}
+.tabbar a{flex:1;display:flex;flex-direction:column;align-items:center;gap:1px;text-decoration:none;color:var(--faint);font-size:10px;font-weight:700;padding:4px 0;border-radius:10px;transition:color .15s,background .15s}
+.tabbar a .tbi{font-size:19px;line-height:1.15;filter:grayscale(1);opacity:.6;transition:filter .15s,opacity .15s,transform .18s var(--ease)}
+.tabbar a.act{color:var(--accent)}
+.tabbar a.act .tbi{filter:none;opacity:1;transform:translateY(-1px)}
+.tabbar a:hover{color:var(--sub)}
+@media(max-width:700px){
+ .tabbar{display:flex}
+ body{padding-bottom:calc(66px + env(safe-area-inset-bottom))}
+ .totop{bottom:calc(78px + env(safe-area-inset-bottom))}
+ .toast{bottom:calc(78px + env(safe-area-inset-bottom))}
+}
+@media(prefers-reduced-motion:reduce){.tabbar a .tbi{transition:none}}
+
+/* カードのNEWバッジ(カードレイアウト補助) */
+.pc-badge{position:absolute;top:10px;right:12px;font-size:10px;font-weight:800;color:#fff;background:var(--accent2);border-radius:99px;padding:3px 9px;box-shadow:0 2px 8px rgba(146,95,10,.25)}
+.pc-badge.b-new{background:#3a8f5a;box-shadow:0 2px 8px rgba(58,143,90,.28)}
+@media print{.navburger,.drawer,.drawer-ov,.tabbar{display:none!important}}
