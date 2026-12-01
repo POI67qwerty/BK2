@@ -472,3 +472,54 @@ footer{background:#141416;color:#9a9ea6;font-size:12px;padding:36px 20px 24px;ma
 .pc-badge{position:absolute;top:10px;right:12px;font-size:10px;font-weight:800;color:#fff;background:var(--accent2);border-radius:99px;padding:3px 9px;box-shadow:0 2px 8px rgba(146,95,10,.25)}
 .pc-badge.b-new{background:#3a8f5a;box-shadow:0 2px 8px rgba(58,143,90,.28)}
 @media print{.navburger,.drawer,.drawer-ov,.tabbar{display:none!important}}
+
+/* ===== 図解センター(PL・BS・分類フロー) ===== */
+.plchart{max-width:560px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.plrow{display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding:7px 14px;border-top:1px dashed var(--line);align-items:baseline}
+.plrow:first-child{border-top:0}
+.plrow .pll{font-weight:700;font-size:14px}
+.plrow .plv{font-weight:800;font-variant-numeric:tabular-nums;text-align:right;min-width:64px}
+.plrow .plw{grid-column:1/-1;font-size:11.5px;color:var(--sub)}
+.plrow.p1{background:#fbfbf9}
+.plrow.psum{background:var(--accent-soft)}
+.plrow.psum .pll{color:var(--accent);font-weight:800}
+.plrow.pfinal{background:var(--ink);color:#fff}
+.plrow.pfinal .plw{color:#c9c9cf}
+@media(max-width:520px){.plrow{grid-template-columns:1fr auto}.plrow .plw{display:none}}
+.stairmap{display:flex;flex-direction:column;gap:8px;max-width:620px;margin:0 auto}
+.stair{border-radius:11px;padding:11px 16px;color:#fff}
+.stair b{display:block;font-size:14px}
+.stair span{font-size:12.5px;opacity:.92}
+.s-top{background:#33518f;margin-left:0}
+.s-mid{background:#5b6069;margin-left:34px}
+.s-low{background:#8b5514;margin-left:68px}
+@media(max-width:560px){.s-mid{margin-left:16px}.s-low{margin-left:32px}}
+.bsgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:640px){.bsgrid{grid-template-columns:1fr}}
+.bshead{margin:0 0 6px;font-weight:800;font-size:14px;color:var(--sub);letter-spacing:.06em}
+.bsbox{background:#fff;border:1px solid var(--line);border-radius:11px;padding:10px 14px;margin-bottom:10px}
+.bsbox.b-flow{border-left:4px solid var(--accent2)}
+.bsbox.b-fix{border-left:4px solid #8b5514}
+.bsbox.b-defer{border-left:4px dashed var(--line-strong);opacity:.85}
+.bsbox.b-eq{border-left:4px solid var(--accent)}
+.bst{margin:0 0 6px;font-size:13.5px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.bst .bsr{font-size:11px;color:var(--sub)}
+.bsl{margin:0;padding-left:18px;font-size:12.5px;line-height:1.75;color:var(--ink)}
+.flowq{max-width:520px;margin:0 auto;display:flex;flex-direction:column;gap:4px}
+.fqbox{border-radius:11px;padding:12px 16px;color:#fff}
+.fqbox b{display:block;font-size:14px;margin-bottom:3px}
+.fqbox span{font-size:12.5px;opacity:.94}
+.fq1{background:#33518f}
+.fq2{background:#0e7a70}
+.fqarrow{text-align:center;font-size:12px;color:var(--sub);font-weight:700;padding:2px 0}
+.cycflow{display:flex;align-items:stretch;gap:6px;flex-wrap:wrap;max-width:680px;margin:6px auto 10px}
+.cyc{flex:1 1 150px;background:#fff;border:1.5px solid var(--accent2);border-radius:11px;padding:10px;text-align:center;font-weight:800;font-size:13.5px;display:flex;flex-direction:column;justify-content:center;gap:3px}
+.cyc .cyce{font-size:10.5px;font-weight:700;color:var(--sub)}
+.cyca{align-self:center;font-size:12px;font-weight:800;color:var(--accent2);flex:0 0 auto}
+.fig-note{font-size:12px;color:var(--faint);text-align:center;margin:8px 0 0}
+
+/* ===== フローティング図解ボタン(いつでも図解へ) ===== */
+.figjump{position:fixed;left:16px;bottom:16px;z-index:104;display:inline-flex;align-items:center;gap:7px;background:#fff;border:1px solid var(--line-strong);border-radius:99px;padding:10px 16px;font-size:13px;font-weight:800;color:var(--ink);text-decoration:none;box-shadow:var(--shadow-hi);transition:transform .18s var(--ease),box-shadow .18s}
+.figjump:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(28,28,30,.14);color:var(--accent)}
+@media(max-width:700px){.figjump{bottom:calc(78px + env(safe-area-inset-bottom));left:12px;padding:9px 14px;font-size:12px}}
+@media print{.figjump{display:none!important}}

@@ -92,19 +92,20 @@
 <table class="tbl">
 <tr><th>原因</th><th>企業</th><th>銀行</th><th>修正仕訳は?</th><th>なぜ</th></tr>
 <tr><td>未記入預入(先に銀行へ預けた)</td><td>未記入</td><td>記帳済</td><td><b>必要</b></td><td>企業が遅れている</td></tr>
-<tr><td>未渡小切手(振出済・まだ銀行で引落)</td><td>記帳済</td><td>未記入</td><td><b>不要</b></td><td>銀行が遅れているだけ</td></tr>
+<tr><td>未取付小切手(振出済・まだ銀行で取り付け)</td><td>記帳済</td><td>未記入</td><td><b>不要</b></td><td>銀行が遅れているだけ(銀行側で調整)</td></tr>
+<tr><td>未渡小切手(振り出したが<b>まだ渡していない</b>)</td><td>未記入</td><td>未記入</td><td><b>必要</b></td><td>渡したときに記帳するから、まだ帳簿にない</td></tr>
 <tr><td>銀行手数料(銀行が引落済)</td><td>未記入</td><td>記帳済</td><td><b>必要</b></td><td>企業が知らない支出</td></tr>
 <tr><td>預金利息(銀行が入金済)</td><td>未記入</td><td>記帳済</td><td><b>必要</b></td><td>企業が知らない収入</td></tr>
 </table>
 <div class="example">
 <div class="ex-head"><span class="ex-tag">例題</span><b>3パターンを同じ取引で書き分ける</b></div>
 <div class="ex-body">
-<p class="ex-q">当座預金勘定残高500,000円、銀行残高481,000円。原因:①未記入預入80,000 ②未渡小切手100,000 ③銀行手数料2,000(未記入) ④預金利息3,000(未記入)。</p>
+<p class="ex-q">当座預金勘定残高500,000円、銀行残高481,000円。原因:①未記入預入80,000 ②未取付小切手100,000 ③銀行手数料2,000(未記入) ④預金利息3,000(未記入)。</p>
 <details class="ansbox"><summary>解答・解説を見る</summary>
 <div class="ansbox-body">
 <ol class="ex-step">
 <li>帳簿残高側:500,000+80,000+3,000−2,000=<b>581,000</b>(調整後残高)</li>
-<li>銀行残高側:481,000+未渡小切手100,000=<b>581,000</b> ✓ 両者一致</li>
+<li>銀行残高側:481,000+未取付小切手100,000=<b>581,000</b> ✓ 両者一致</li>
 <li>修正仕訳は<b>企業が未記入の①③④だけ</b>:(借)当座預金83,000/(貸)売掛金80,000・受取利息3,000 と (借)支払手数料2,000/(貸)当座預金2,000 → 結果、帳簿残高は581,000=調整後残高になる</li>
 </ol>
 <p><b>パターン② 企業残高基準法</b>:「企業残高500,000」を起点に1列で銀行残高481,000まで調整 → 500,000+預入80,000+利息3,000−手数料2,000−未渡小切手100,000=481,000。</p>
@@ -648,7 +649,7 @@
 </table>
 <h4>ひっかけトップ10(35回全体で繰り返し警告されるもの)</h4>
 <ol class="steps">
-<li>未渡小切手=帳簿は正しい=修正仕訳<b>不要</b></li>
+<li>未取付小切手(渡してある)=帳簿は正しい=修正仕訳<b>不要</b>。ただし<b>未渡小切手(まだ渡していない)は記帳していないので必要</b></li>
 <li>仕入割引は売上原価の控除/売上割引は収益の控除(書く場所が逆)</li>
 <li>裏書手形・割引手形は貸倒引当金の計算対象<b>外</b>(対照勘定)</li>
 <li>自己株式の処分益はPLに<b>載らない</b>(その他資本剰余金)</li>
@@ -682,7 +683,7 @@
 </div>
 <div class="fcol">
 <p class="fh">学習ページ</p>
-<p class="fs flinks"><a href="../index.html">ホーム</a><a href="exam.html">試験の全体像</a><a href="sho-boki-1.html">商業簿記①</a><a href="sho-boki-2.html">商業簿記②</a><a href="renketsu.html">連結会計</a><a href="sho-boki-3.html">商業簿記③</a><a href="sho-lecture.html">商簿講義ノート</a><a href="ko-boki-1.html">工業簿記①</a><a href="ko-boki-2.html">工業簿記②</a><a href="ko-boki-3.html">工業簿記③</a><a href="ko-lecture.html">工簿講義ノート</a><a href="drill.html">実戦ドリル</a><a href="shiwake.html">仕訳問題集</a><a href="term-quiz.html">用語クイズ</a><a href="mock.html">模試</a><a href="strategy.html">合格戦略</a><a href="glossary.html">用語集</a></p>
+<p class="fs flinks"><a href="../index.html">ホーム</a><a href="fig.html">図解センター</a><a href="exam.html">試験の全体像</a><a href="sho-boki-1.html">商業簿記①</a><a href="sho-boki-2.html">商業簿記②</a><a href="renketsu.html">連結会計</a><a href="sho-boki-3.html">商業簿記③</a><a href="sho-lecture.html">商簿講義ノート</a><a href="ko-boki-1.html">工業簿記①</a><a href="ko-boki-2.html">工業簿記②</a><a href="ko-boki-3.html">工業簿記③</a><a href="ko-lecture.html">工簿講義ノート</a><a href="drill.html">実戦ドリル</a><a href="shiwake.html">仕訳問題集</a><a href="term-quiz.html">用語クイズ</a><a href="mock.html">模試</a><a href="strategy.html">合格戦略</a><a href="glossary.html">用語集</a></p>
 </div>
 <div class="fcol">
 <p class="fh">ご注意</p>

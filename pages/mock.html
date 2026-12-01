@@ -48,7 +48,7 @@
 <section data-q="第2問">
 <div class="card acc" id="q2">
 <div class="cardhead"><h3>第2問 商業簿記 個別論点(連結会計・税効果・銀行勘定調整表など)</h3><span class="freq s1">各項目4点</span></div>
-<p class="ex-q">(1) 当座預金の帳簿残高500,000円、銀行残高481,000円。未記入預入80,000円、未渡小切手100,000円、銀行手数料2,000円(未記入)、預金利息3,000円(未記入)。→ 調整後残高は <input class="blank" data-a="581000" data-p="4" style="width:110px;font-size:16px;text-align:right"> 円。未渡小切手について修正仕訳は <select class="blank" data-a="不要" data-p="4" style="font-size:16px"><option value="">選択</option><option>必要</option><option>不要</option></select></p>
+<p class="ex-q">(1) 当座預金の帳簿残高500,000円、銀行残高481,000円。未記入預入80,000円、未取付小切手100,000円、銀行手数料2,000円(未記入)、預金利息3,000円(未記入)。→ 調整後残高は <input class="blank" data-a="581000" data-p="4" style="width:110px;font-size:16px;text-align:right"> 円。未渡小切手について修正仕訳は <select class="blank" data-a="不要" data-p="4" style="font-size:16px"><option value="">選択</option><option>必要</option><option>不要</option></select></p>
 <p class="ex-q">(2) 期首貸倒引当金残高12,000円、期末の売掛金等の残高に基づく必要引当額は28,000円。→ 決算整理で計上する貸倒引当金設定額は <input class="blank" data-a="16000" data-p="4" style="width:110px;font-size:16px;text-align:right"> 円。貸倒引当金の貸借対照表上の表示は <select class="blank" data-a="売掛金等の控除項目" data-p="4" style="font-size:16px"><option value="">選択</option><option>売掛金等の控除項目</option><option>負債</option><option>評価・換算差額等</option></select></p>
 <p class="ex-q">(3) 一時差異200,000円、法定実効税率30.5%。→ 将来の課税所得の追加(加算)が見込まれる場合、計上する繰延税金資産は <input class="blank" data-a="61000" data-p="4" style="width:110px;font-size:16px;text-align:right"> 円。その他有価証券の評価差額に係る税効果は <select class="blank" data-a="純資産" data-p="4" style="font-size:16px"><option value="">選択</option><option>純資産</option><option>損益計算書</option><option>費用</option></select> の部で計算する。</p>
 <p class="ex-q">(4) P社はS社株式の80%を800,000円で取得した。取得時のS社純資産(時価評価後)は900,000円。当期のS社純利益は100,000円(配当なし)、S社当期末純資産は950,000円。のれんは5年で償却(取得の翌期から)。</p>
@@ -62,7 +62,7 @@
 <details class="ansbox"><summary>第2問の解説を見る</summary>
 <div class="ansbox-body">
 <ol class="ex-step">
-<li>(1) 500,000+80,000+3,000−2,000=581,000(帳簿側)/481,000+100,000=581,000(銀行側)。未渡小切手は<b>企業がすでに記帳済み</b>だから修正仕訳は不要。</li>
+<li>(1) 500,000+80,000+3,000−2,000=581,000(帳簿側)/481,000+100,000=581,000(銀行側)。未取付小切手は<b>企業がすでに記帳済み</b>(渡してある)だから修正仕訳は不要。</li>
 <li>(2) 28,000−12,000=16,000を補充。設定仕訳:(借)貸倒引当金繰入16,000/(貸)貸倒引当金16,000。表示は売掛金等の控除項目。</li>
 <li>(3) 200,000×30.5%=61,000。その他有価証券の評価差額は損益計算書を通さず純資産(その他有価証券評価差額金)に直接計上なので、税効果も純資産側。</li>
 <li>(4) のれん=800,000−900,000×80%=80,000。NCI=900,000×20%=180,000。償却=80,000÷5=16,000/(借)のれん償却費。利益振替=100,000×20%=20,000。検算:子当期末純資産950,000×20%=190,000=取得時180,000+20,000 ✓ 一致。</li>
@@ -204,7 +204,7 @@ document.getElementById('btnreset').addEventListener('click',function(){
 </div>
 <div class="fcol">
 <p class="fh">学習ページ</p>
-<p class="fs flinks"><a href="../index.html">ホーム</a><a href="exam.html">試験の全体像</a><a href="sho-boki-1.html">商業簿記①</a><a href="sho-boki-2.html">商業簿記②</a><a href="renketsu.html">連結会計</a><a href="sho-boki-3.html">商業簿記③</a><a href="sho-lecture.html">商簿講義ノート</a><a href="ko-boki-1.html">工業簿記①</a><a href="ko-boki-2.html">工業簿記②</a><a href="ko-boki-3.html">工業簿記③</a><a href="ko-lecture.html">工簿講義ノート</a><a href="drill.html">実戦ドリル</a><a href="shiwake.html">仕訳問題集</a><a href="term-quiz.html">用語クイズ</a><a href="mock.html">模試</a><a href="strategy.html">合格戦略</a><a href="glossary.html">用語集</a></p>
+<p class="fs flinks"><a href="../index.html">ホーム</a><a href="fig.html">図解センター</a><a href="exam.html">試験の全体像</a><a href="sho-boki-1.html">商業簿記①</a><a href="sho-boki-2.html">商業簿記②</a><a href="renketsu.html">連結会計</a><a href="sho-boki-3.html">商業簿記③</a><a href="sho-lecture.html">商簿講義ノート</a><a href="ko-boki-1.html">工業簿記①</a><a href="ko-boki-2.html">工業簿記②</a><a href="ko-boki-3.html">工業簿記③</a><a href="ko-lecture.html">工簿講義ノート</a><a href="drill.html">実戦ドリル</a><a href="shiwake.html">仕訳問題集</a><a href="term-quiz.html">用語クイズ</a><a href="mock.html">模試</a><a href="strategy.html">合格戦略</a><a href="glossary.html">用語集</a></p>
 </div>
 <div class="fcol">
 <p class="fh">ご注意</p>

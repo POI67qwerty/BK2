@@ -6,6 +6,7 @@
 var NAV=[
  ["index.html","🏠 ホーム"],
  ["pages/exam.html","📘 試験の全体像"],
+ ["pages/fig.html","📊 図解センター"],
  ["pages/sho-boki-1.html","📗 商業簿記①"],
  ["pages/sho-boki-2.html","📕 商業簿記②"],
  ["pages/renketsu.html","🔗 連結会計","動画10回"],
@@ -111,7 +112,7 @@ var TABBAR=[
  ["pages/mock.html","🏆","模試"]
 ];
 /* allinone.html(1ファイル版)では pages/X.html へのリンクをセクション切替に変換する */
-var SECID={"index.html":"exam","pages/exam.html":"exam","pages/sho-boki-1.html":"c1","pages/sho-boki-2.html":"c2","pages/renketsu.html":"renketsu","pages/sho-boki-3.html":"c3","pages/sho-lecture.html":"sl","pages/ko-boki-1.html":"k1","pages/ko-boki-2.html":"k2","pages/ko-boki-3.html":"k3","pages/ko-lecture.html":"kl","pages/drill.html":"drill","pages/shiwake.html":"shiwake","pages/term-quiz.html":"termq","pages/mock.html":"mock","pages/strategy.html":"plan","pages/glossary.html":"word"};
+var SECID={"index.html":"exam","pages/exam.html":"exam","pages/fig.html":"fig","pages/sho-boki-1.html":"c1","pages/sho-boki-2.html":"c2","pages/renketsu.html":"renketsu","pages/sho-boki-3.html":"c3","pages/sho-lecture.html":"sl","pages/ko-boki-1.html":"k1","pages/ko-boki-2.html":"k2","pages/ko-boki-3.html":"k3","pages/ko-lecture.html":"kl","pages/drill.html":"drill","pages/shiwake.html":"shiwake","pages/term-quiz.html":"termq","pages/mock.html":"mock","pages/strategy.html":"plan","pages/glossary.html":"word"};
 var RROOT=nav?nav.getAttribute('data-root')||"":"";
 var IS_ALLINONE=document.querySelector('nav.tabs button[data-t]')!==null;
 var curPath=nav?nav.getAttribute('data-current')||"":"";
@@ -139,11 +140,11 @@ document.addEventListener('click',navJump);
 var dOv=document.createElement('div');dOv.className='drawer-ov';
 var dEl=document.createElement('aside');dEl.className='drawer';dEl.setAttribute('aria-hidden','true');
 var GROUPS=[
- ["はじめに",1,1],
- ["商業簿記",2,6],
- ["工業簿記",7,10],
- ["演習",11,13],
- ["テスト・直前対策",14,16]
+ ["はじめに",1,2],
+ ["商業簿記",3,7],
+ ["工業簿記",8,11],
+ ["演習",12,14],
+ ["テスト・直前対策",15,17]
 ];
 var dh='<div class="drawer-head"><span class="flogo">簿</span> 目次からえらぶ<button class="drawer-x" aria-label="閉じる">×</button></div><div class="drawer-body">';
 dh+='<a href="'+RROOT+'index.html" data-href="index.html" class="dhome'+(curPath==="index.html"?" act":"")+'">🏠 ホーム</a>';
@@ -175,6 +176,11 @@ for(var ti=0;ti<TABBAR.length;ti++){
 }
 tb.innerHTML=tbh;
 document.body.appendChild(tb);
+
+/* ===== フローティング図解ボタン ===== */
+var fj=document.createElement('a');fj.className='figjump';fj.textContent='📊 図解を見る';
+fj.href=RROOT+'pages/fig.html';fj.setAttribute('data-href','pages/fig.html');
+document.body.appendChild(fj);
 
 /* ===== トースト(操作フィードバック) ===== */
 window.showToast=function(msg){

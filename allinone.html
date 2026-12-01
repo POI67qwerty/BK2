@@ -480,6 +480,57 @@ footer{background:#141416;color:#9a9ea6;font-size:12px;padding:36px 20px 24px;ma
 .pc-badge.b-new{background:#3a8f5a;box-shadow:0 2px 8px rgba(58,143,90,.28)}
 @media print{.navburger,.drawer,.drawer-ov,.tabbar{display:none!important}}
 
+/* ===== 図解センター(PL・BS・分類フロー) ===== */
+.plchart{max-width:560px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.plrow{display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding:7px 14px;border-top:1px dashed var(--line);align-items:baseline}
+.plrow:first-child{border-top:0}
+.plrow .pll{font-weight:700;font-size:14px}
+.plrow .plv{font-weight:800;font-variant-numeric:tabular-nums;text-align:right;min-width:64px}
+.plrow .plw{grid-column:1/-1;font-size:11.5px;color:var(--sub)}
+.plrow.p1{background:#fbfbf9}
+.plrow.psum{background:var(--accent-soft)}
+.plrow.psum .pll{color:var(--accent);font-weight:800}
+.plrow.pfinal{background:var(--ink);color:#fff}
+.plrow.pfinal .plw{color:#c9c9cf}
+@media(max-width:520px){.plrow{grid-template-columns:1fr auto}.plrow .plw{display:none}}
+.stairmap{display:flex;flex-direction:column;gap:8px;max-width:620px;margin:0 auto}
+.stair{border-radius:11px;padding:11px 16px;color:#fff}
+.stair b{display:block;font-size:14px}
+.stair span{font-size:12.5px;opacity:.92}
+.s-top{background:#33518f;margin-left:0}
+.s-mid{background:#5b6069;margin-left:34px}
+.s-low{background:#8b5514;margin-left:68px}
+@media(max-width:560px){.s-mid{margin-left:16px}.s-low{margin-left:32px}}
+.bsgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:640px){.bsgrid{grid-template-columns:1fr}}
+.bshead{margin:0 0 6px;font-weight:800;font-size:14px;color:var(--sub);letter-spacing:.06em}
+.bsbox{background:#fff;border:1px solid var(--line);border-radius:11px;padding:10px 14px;margin-bottom:10px}
+.bsbox.b-flow{border-left:4px solid var(--accent2)}
+.bsbox.b-fix{border-left:4px solid #8b5514}
+.bsbox.b-defer{border-left:4px dashed var(--line-strong);opacity:.85}
+.bsbox.b-eq{border-left:4px solid var(--accent)}
+.bst{margin:0 0 6px;font-size:13.5px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.bst .bsr{font-size:11px;color:var(--sub)}
+.bsl{margin:0;padding-left:18px;font-size:12.5px;line-height:1.75;color:var(--ink)}
+.flowq{max-width:520px;margin:0 auto;display:flex;flex-direction:column;gap:4px}
+.fqbox{border-radius:11px;padding:12px 16px;color:#fff}
+.fqbox b{display:block;font-size:14px;margin-bottom:3px}
+.fqbox span{font-size:12.5px;opacity:.94}
+.fq1{background:#33518f}
+.fq2{background:#0e7a70}
+.fqarrow{text-align:center;font-size:12px;color:var(--sub);font-weight:700;padding:2px 0}
+.cycflow{display:flex;align-items:stretch;gap:6px;flex-wrap:wrap;max-width:680px;margin:6px auto 10px}
+.cyc{flex:1 1 150px;background:#fff;border:1.5px solid var(--accent2);border-radius:11px;padding:10px;text-align:center;font-weight:800;font-size:13.5px;display:flex;flex-direction:column;justify-content:center;gap:3px}
+.cyc .cyce{font-size:10.5px;font-weight:700;color:var(--sub)}
+.cyca{align-self:center;font-size:12px;font-weight:800;color:var(--accent2);flex:0 0 auto}
+.fig-note{font-size:12px;color:var(--faint);text-align:center;margin:8px 0 0}
+
+/* ===== フローティング図解ボタン(いつでも図解へ) ===== */
+.figjump{position:fixed;left:16px;bottom:16px;z-index:104;display:inline-flex;align-items:center;gap:7px;background:#fff;border:1px solid var(--line-strong);border-radius:99px;padding:10px 16px;font-size:13px;font-weight:800;color:var(--ink);text-decoration:none;box-shadow:var(--shadow-hi);transition:transform .18s var(--ease),box-shadow .18s}
+.figjump:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(28,28,30,.14);color:var(--accent)}
+@media(max-width:700px){.figjump{bottom:calc(78px + env(safe-area-inset-bottom));left:12px;padding:9px 14px;font-size:12px}}
+@media print{.figjump{display:none!important}}
+
 </style>
 </head>
 <body>
@@ -488,6 +539,7 @@ footer{background:#141416;color:#9a9ea6;font-size:12px;padding:36px 20px 24px;ma
 <p>商業簿記・工業簿記の論点を「仕訳・公式・ひっかけポイント」で整理した学習サイト(日商簿記2級 / 2026年11月時点の区分表に準拠)</p>
 </div>
 <nav class="tabs"><button data-t="exam" class="active">📘 試験の全体像</button>
+<button data-t="fig">📊 図解センター</button>
 <button data-t="c1">📗 商業簿記①</button>
 <button data-t="c2">📕 商業簿記②</button>
 <button data-t="renketsu">🔗 連結会計</button>
@@ -565,6 +617,207 @@ footer{background:#141416;color:#9a9ea6;font-size:12px;padding:36px 20px 24px;ma
 <li><b>計算型論点を固める</b>:総合原価計算(平均法・先入先出法)、標準原価の差異、CVP分析、連結ののれん計算は「公式+手順」を暗記して演習に移る。</li>
 <li><b>過去問・予想問題</b>:本試験形式で5〜6回分を<b>3周</b>。90分の時間計測と「解く順番」を固定する。</li>
 <li><b>直前</b>:ひっかけチェックリスト(合格戦略タブ)と縦形式・対照勘定などの形式ミスを最終確認。</li>
+</ol>
+</div></section>
+
+<section id="fig"><h2><span class="chip e">図解</span> 図解センター — PL・BS・分類の絵をいつでも見る</h2>
+<p class="lead">ふくしま氏の動画<b>「簿記2級 はじめの一歩」(共通第一歩)</b>と<b>「預金(後半)・銀行勘定調整表」</b>の内容を、動画で描いている図のまま一枚にしたページ。<b>損益計算書のひな型・貸借対照表のひな型・流動or固定の分類ルール・銀行勘定調整表・再振替仕訳</b>の5点を、いつでも開いて見返せる形にしました。ナビ横の<b>📊ボタン</b>やモバイルのメニューからいつでもここへ戻れます。</p>
+<div class="chips">
+<a href="#f0">第2回の3論点</a><a href="#f1">損益計算書のひな型</a><a href="#f2">利益の段階イメージ</a><a href="#f3">貸借対照表のひな型</a><a href="#f4">流動or固定の2つのルール</a><a href="#f5">銀行勘定調整表(預金後半)</a><a href="#f6">再振替仕訳</a>
+</div>
+
+<div class="card acc" id="f0">
+<div class="cardhead"><h3>第2回「はじめの一歩」の3論点(動画の地図)</h3><span class="freq s3">最重要・共通知識</span></div>
+<p>この動画の主張:「<b>この3つを知らないと2級の学習がかなり苦戦する</b>」。商業簿記・工業簿記の両方の土台です。</p>
+<ol class="steps">
+<li><b>損益計算書のひな型(報告式)</b> — 「丸暗記すべき」。上から順に何も見ないで言えるまで。工業簿記の直接原価計算でも使う。</li>
+<li><b>貸借対照表のひな型</b> — 「流動or固定に分ける<b>2つのルール</b>」(営業循環基準+1年基準)と「<b>流動性配列法</b>」(流動性の高い順に並べる)を理解する。</li>
+<li><b>再振替仕訳</b> — 「理解すべき」。経過勘定(前払費用など)の翌期首の仕訳。工業簿記でも学習する。</li>
+</ol>
+<div class="tip">💡 動画の冒頭の話:ニュースで「営業利益300億・経常利益200億・特別損失で当期純利益20億」と言われても、利益の段階を知らないと会社の業績が読めない。会計は「経理部だけの言葉」ではなく<b>ビジネス共通の言葉</b>だから、ひな型は社会人一般の必須知識——だからこそ最初に固める、という順序づけです。</div>
+</div>
+
+<div class="card acc" id="f1">
+<div class="cardhead"><h3>損益計算書のひな型(報告式) — 階段をそのまま図に</h3><span class="freq s3">丸暗記必須</span></div>
+<div class="plchart">
+<div class="plrow p0"><span class="pll">売上高</span><span class="plv">3,000</span><span class="plw">売った商品の収益(三分法の貸方)</span></div>
+<div class="plrow p1"><span class="pll">売上原価</span><span class="plv">1,000</span><span class="plw">売った商品の原価=「仕入値みたいなもの」</span></div>
+<div class="plrow psum"><span class="pll">売上総利益</span><span class="plv">2,000</span><span class="plw">本業の商品売買から出た利益</span></div>
+<div class="plrow p1"><span class="pll">販売費及び一般管理費</span><span class="plv">1,300</span><span class="plw">給料・減価償却費・水道光熱費・広告宣伝費など</span></div>
+<div class="plrow psum"><span class="pll">営業利益</span><span class="plv">700</span><span class="plw">本業の通常の活動から得た利益</span></div>
+<div class="plrow p1"><span class="pll">営業外収益</span><span class="plv">30</span><span class="plw">受取利息・受取配当金など(<b>利息は営業外!</b>)</span></div>
+<div class="plrow p1"><span class="pll">営業外費用</span><span class="plv">80</span><span class="plw">支払利息など(財務活動の費用がメイン)</span></div>
+<div class="plrow psum"><span class="pll">経常利益</span><span class="plv">650</span><span class="plw">日常の活動(本業+本業以外の日常)から得た利益</span></div>
+<div class="plrow p1"><span class="pll">特別利益 − 特別損失</span><span class="plv">−450</span><span class="plw">固定資産売却損益・災害損失など非日常</span></div>
+<div class="plrow psum"><span class="pll">税引前当期純利益</span><span class="plv">200</span><span class="plw">税金を引く前の最終利益</span></div>
+<div class="plrow p1"><span class="pll">法人税・住民税及び事業税</span><span class="plv">60</span><span class="plw">法人税等と事業税(事業税は別行)</span></div>
+<div class="plrow pfinal"><span class="pll">当期純利益</span><span class="plv">140</span><span class="plw">最終的な利益。ここまで1本道</span></div>
+</div>
+<p class="fig-note">数字の例は動画のたとえ話(1個10円で100個仕入れて1個30円で全部売る → 売上高3,000/売上原価1,000/売上総利益2,000)に、販管費以下は同じ流れを続けたもの。売上総利益までの数字は動画と同じ。</p>
+<div class="tip">💡 暗唱の区切り(講義の覚え方):①「売上高から売上原価を引いて<b>売上総利益</b>、そこから販売費及び一般管理費を引いて<b>営業利益</b>」②「営業外収益を足して営業外費用を引いて<b>経常利益</b>」③「特別利益を足して特別損失を引いて<b>税引前当期純利益</b>、法人税・住民税及び事業税を引いて<b>当期純利益</b>」— 3つに分けて声に出して覚える。</div>
+<div class="warn">⚠️ 利益は<b>上から順に小さくなるとは限らない</b>:売上総利益→営業利益は必ず減るが、営業外収益が大きければ経常利益は増え得る。特別利益が大きければ税引前も増え得る。「段階がある」ことだけが確実。</div>
+</div>
+
+<div class="card acc" id="f2">
+<div class="cardhead"><h3>利益の段階イメージ図 — 「日常か非日常か」で縦に割る</h3><span class="freq s3">理解の核</span></div>
+<div class="stairmap">
+<div class="stair s-top"><b>本業(日常のさらに本業)</b><span>売上高 → 売上原価 → 売上総利益 → 販管費 → <b>営業利益</b></span></div>
+<div class="stair s-mid"><b>本業以外の日常</b><span>受取利息・支払利息などの財務活動 → <b>経常利益</b></span></div>
+<div class="stair s-low"><b>非日常</b><span>固定資産売却損益・災害損失 → <b>税引前当期純利益</b> → 税引後 → <b>当期純利益</b></span></div>
+</div>
+<h4>なぜ報告式なのか(動画の「本質」)</h4>
+<p>勘定式(3級の左右型)でも報告式(2級の縦型)でも書いている内容は同じ。報告式にするのは「<b>何で儲けたのか・どうやって儲けたのか</b>」を上から読めるようにするため。さらに実務の感覚として:</p>
+<div class="formula">経営者の一般論:<b>収益はなるべく上の段階に・費用はなるべく下の段階に</b>持っていきたい<br>→ 巨額の費用が発生しても、区分を正しく分ければ営業利益・経常利益は大きく見え、<br>「通常の営業はうまくいっている」ことが伝わる。区分判断に迷うときの原点がここ</div>
+<div class="tip">💡 もちろん不正な振替はNG。ただし「どの区分に載せるか迷ったら、この感覚を自覚して判断する」——これが理論問題で「営業外費用と特別損失の区分」を問う意図です。</div>
+</div>
+
+<div class="card acc" id="f3">
+<div class="cardhead"><h3>貸借対照表のひな型 — 報告式・流動性配列法</h3><span class="freq s3">丸暗記必須</span></div>
+<div class="bsgrid">
+<div class="bscol">
+<p class="bshead">資産の部</p>
+<div class="bsbox b-flow">
+<p class="bst"><b>流動資産</b><span class="bsr">現金化が早い</span></p>
+<ul class="bsl">
+<li><b>当座資産</b>:現金・普通預金・当座預金・売掛金・受取手形</li>
+<li><b>棚卸資産</b>:商品・繰越商品・貯蔵品</li>
+<li><b>その他</b>:前払費用・未収収益・短期貸付金</li>
+</ul>
+</div>
+<div class="bsbox b-fix">
+<p class="bst"><b>固定資産</b></p>
+<ul class="bsl">
+<li><b>有形固定資産</b>:建物・機械装置・車両運搬具・工具器具備品・土地・建設仮勘定</li>
+<li><b>無形固定資産</b>:のれん・特許権・ソフトウェア</li>
+<li><b>投資その他の資産</b>:投資不動産・子会社株式・その他有価証券・長期貸付金</li>
+</ul>
+</div>
+<div class="bsbox b-defer"><p class="bst">繰延資産<span class="bsr">2級では「費用にするものしか出ない」ので計上しない(名前だけ知っておく)</span></p></div>
+</div>
+<div class="bscol">
+<p class="bshead">負債の部・純資産の部</p>
+<div class="bsbox b-flow">
+<p class="bst"><b>流動負債</b><span class="bsr">支払が早い</span></p>
+<ul class="bsl">
+<li>買掛金・支払手形・未払金・預り金・前受収益・契約負債</li>
+<li>短期借入金・引当金(1年以内の部分)</li>
+<li>長期借入金のうち1年以内に返済する分</li>
+</ul>
+</div>
+<div class="bsbox b-fix">
+<p class="bst"><b>固定負債</b></p>
+<ul class="bsl">
+<li>社債・長期借入金・退職給付引当金</li>
+</ul>
+</div>
+<div class="bsbox b-eq">
+<p class="bst"><b>純資産の部</b><span class="bsr">流動/固定に分けない</span></p>
+<ul class="bsl">
+<li><b>株主資本</b>:資本金+資本剰余金(払込資本)/利益剰余金(利益の溜まり)−自己株式(控除)</li>
+<li><b>評価・換算差額等</b>:その他有価証券評価差額金(税効果後)</li>
+<li><b>新株予約権</b></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="formula"><b>流動性配列法</b> = 資産・負債を「流動性(現金化・支払いの早さ)が高い順」に並べる決まり<br>→ 流動資産の上に当座資産、負債は流動負債が上。純資産は流動/固定に分けない</div>
+<div class="tip">💡 動画のイメージ:3級のBSは「資産の箱・負債の箱・純資産の箱」の3つの大箱。2級では資産と負債の箱が<b>流動/固定に細分類</b>される、というのが第一歩。繰延資産(創立費など)は「資産にも費用にもなれる特殊なもの」だが、2級では費用化するものしか出ないので絵からは外してOK(名前だけ)。</div>
+</div>
+
+<div class="card acc" id="f4">
+<div class="cardhead"><h3>流動or固定の分け方 — 2つのルールのフローチャート</h3><span class="freq s3">BS分類の判定器</span></div>
+<p>動画で語る「2つのルール(分類の基準)」。判定はこの順番で:</p>
+<div class="flowq">
+<div class="fqbox fq1"><b>ルール① 営業循環基準</b><span>「主たる営業活動のサイクル内にあるか?」<br>→ はい = <b>流動</b>(1年を超えても流動のまま)</span></div>
+<div class="fqarrow">↓ いいえ(サイクル外)</div>
+<div class="fqbox fq2"><b>ルール② 1年基準</b><span>「決算日から1年以内に現金化/支払いが来るか?」<br>→ はい = 流動 / いいえ = <b>固定</b></span></div>
+</div>
+<h4>ルール①の循環を図で</h4>
+<div class="cycflow">
+<div class="cyc c1">現金<div class="cyce">預金もここ</div></div>
+<div class="cyca">仕入 →</div>
+<div class="cyc c2">商品<div class="cyce">棚卸資産</div></div>
+<div class="cyca">販売(掛)→</div>
+<div class="cyc c3">売掛金・受取手形<div class="cyce">売上債権</div></div>
+<div class="cyca">回収 →</div>
+</div>
+<p>この輪の中にある<b>棚卸資産・売上債権(売掛金・受取手形)・買入債務(買掛金・支払手形)</b>は、たとえ1年を超えても<b>営業循環基準で流動</b>。逆に言うと「1年基準を適用しない」のがこのグループの特権。</p>
+<h4>ルール②の典型例(サイクル外の債権債務)</h4>
+<table class="tbl">
+<tr><th>帳簿上の科目</th><th>決算日から1年以内?</th><th>表示</th></tr>
+<tr><td>長期貸付金(3年返済)</td><td>1年以内に返済期限が来るぶん</td><td><b>貸付金</b>(流動資産)</td></tr>
+<tr><td>長期借入金(2年後に返済)</td><td>1年以内に返済するぶん</td><td><b>要返済長期借入金</b>(流動負債)</td></tr>
+<tr><td>社債(5年後償還)</td><td>1年以内に償還期が来たら</td><td>流動負債へ(それ以外は固定)</td></tr>
+</table>
+<h4>預金の分類(第3〜4回と接続)</h4>
+<table class="tbl">
+<tr><th>預金の種類</th><th>分類</th><th>なぜ</th></tr>
+<tr><td>普通預金・当座預金・通知預金</td><td><b>流動資産</b></td><td>いつでも引き出せる(流動性が高い)</td></tr>
+<tr><td>定期預金(預入期間1年以下)</td><td><b>流動資産</b></td><td>1年基準で1年以内に現金化</td></tr>
+<tr><td>定期預金(預入期間1年超)</td><td><b>固定資産</b>(投資その他の資産)</td><td>1年を超えると現金化が遅い</td></tr>
+</table>
+<div class="tip">💡 判定の読み方:まず「売りたい・買うたいビジネスの輪の中か?」を聞き、輪外なら「1年以内か?」を聞く。動画はこの順番を強調——逆(1年基準を先に見る)と定期預金を売上債権扱いするなど、間違い方が変質する。</div>
+</div>
+
+<div class="card acc" id="f5">
+<div class="cardhead"><h3>銀行勘定調整表(預金後半の要約) — 6項目判定と作り方の2ルール</h3><span class="freq s3">頻出★★★</span></div>
+<h4>照合作業の流れ(実務の絵)</h4>
+<ol class="steps">
+<li>銀行から<b>残高証明書</b>を取り寄せる(期末。通帳や当座勘定照合表は日常の確認用)</li>
+<li>帳簿残高と残高証明書残高を突合 → 差額があれば原因を調査</li>
+<li><b>銀行勘定調整表</b>を作って原因を整理 → 修正仕訳が必要なものだけ仕訳する</li>
+</ol>
+<h4>6項目判定表(動画の最初のクイズ)</h4>
+<table class="tbl">
+<tr><th>原因</th><th>修正仕訳</th><th>どこで調整する?</th></tr>
+<tr><td>未取付小切手(振り出して渡した・銀行未取り付け)</td><td><b>不要</b></td><td>銀行残高側 −</td></tr>
+<tr><td>時間外預け入れ(夜間金庫に預けた・銀行記帳前)</td><td><b>不要</b></td><td>銀行残高側 +</td></tr>
+<tr><td>入金連絡通知(売掛金が当座口座に入金済み・未記帳)</td><td><b>必要</b></td><td>帳簿残高側 +</td></tr>
+<tr><td>仕訳誤記入(当座預金の記帳を間違えた)</td><td><b>必要</b></td><td>帳簿残高側(訂正)</td></tr>
+<tr><td>未渡小切手(振り出したが<b>まだ渡していない</b>)</td><td><b>必要</b></td><td>帳簿残高側(渡したときに記帳するからまだ帳簿にない)</td></tr>
+<tr><td>未取立小切手(受け取った小切手・まだ取立依頼していない)</td><td><b>不要</b></td><td>銀行残高側 +</td></tr>
+</table>
+<div class="tip">💡 判定の一言:「<b>帳簿が正しくない(記帳漏れ・誤り)ものだけ修正仕訳が必要</b>」。それ以外は銀行側がまだ知らないだけ=表の中で銀行残高を動かす。</div>
+<h4>調整表の作り方:2つのルール(動画の書き方の絵)</h4>
+<div class="formula">ルールA:<b>修正仕訳が必要なものは左側(帳簿残高を動かす)・不要なものは右側(銀行残高を動かす)</b><br>ルールB:加算になるものを上に・減産になるものを下に書く(99%の慣習。明文化ルールではない)</div>
+<h4>完成図(動画の例そのまま)</h4>
+<table class="tbl">
+<tr><th>帳簿残高側</th><th>金額</th><th>銀行残高側</th><th>金額</th></tr>
+<tr><td>当座預金勘定残高</td><td class="num">¥10,000</td><td>残高証明書上の残高</td><td class="num">¥12,000</td></tr>
+<tr><td>+ 入金連絡通知(必要)</td><td class="num">¥4,000</td><td>+ 時間外預け入れ(不要)</td><td class="num">¥2,000</td></tr>
+<tr><td>− 仕訳誤記入(必要)</td><td class="num">¥1,000</td><td>− 未取付小切手(不要)</td><td class="num">¥1,000</td></tr>
+<tr><td><b>調整後残高</b></td><td class="num"><b>¥13,000</b></td><td><b>調整後残高</b></td><td class="num"><b>¥13,000</b></td></tr>
+</table>
+<ul>
+<li><b>貸借対照表に載るのは調整後残高13,000</b>(残高試算表の当座預金=修正仕訳後の額)。銀行の実際残高は12,000のまま(調整は帳簿を正すための作業)。</li>
+<li>修正仕訳は「入金連絡通知:(借)当座預金4,000/(貸)売掛金4,000」+「仕訳誤記入の訂正(1,000円ぶんの当座預金の記帳を直す)」。</li>
+<li>3パターン(両者区分調整法・企業残高基準法・銀行残高基準法)は「表の並べ方」が違うだけ → <a href="sho-lecture.html">商簿講義ノート第4回</a>で3種を同じ取引で書き分け済み。<b>両者区分調整法が一番の基本</b>で、これが作れれば他の2つも同じ中身です。</li>
+</ul>
+</div>
+
+<div class="card acc" id="f6">
+<div class="cardhead"><h3>再振替仕訳 — 「期中は現金主義・期末は発生主義」の戻し</h3><span class="freq s2">頻出★★</span></div>
+<h4>なぜ再振替するのか(動画の理屈)</h4>
+<div class="formula">期中:お金が動いたときに記帳(<b>現金主義</b>で記帳が楽)<br>期末:発生主義に合わせて決算整理(経過勘定へ振替)<br>翌期首:<b>再振替</b>で期中の記帳方式に戻す → 帳簿の流れがシンプルに保たれる</div>
+<h4>4経過勘定の整理→再振替セット(逆を書くだけ)</h4>
+<table class="tbl">
+<tr><th>経過勘定</th><th>期末の決算整理</th><th>翌期首の再振替(整理の逆)</th></tr>
+<tr><td>前払費用(例:支払家賃)</td><td>(借)前払費用/(貸)支払家賃</td><td>(借)<b>支払家賃</b>/(貸)<b>前払費用</b></td></tr>
+<tr><td>前受収益(例:受取利息)</td><td>(借)受取利息/(貸)前受収益</td><td>(借)<b>前受収益</b>/(貸)<b>受取利息</b></td></tr>
+<tr><td>未収収益</td><td>(借)未収収益/(貸)受取利息</td><td>(借)<b>受取利息</b>/(貸)<b>未収収益</b></td></tr>
+<tr><td>未払費用(例:水道光熱費)</td><td>(借)水道光熱費/(貸)未払費用</td><td>(借)<b>未払費用</b>/(貸)<b>水道光熱費</b></td></tr>
+</table>
+<div class="tip">💡 「再振替=決算整理仕訳の逆を翌期首に書く」だけ。なお、再振替をしなくても翌期末に同じ額を調整すれば損益の結果は同じになる(継続適用)。2級の問題では<b>再振替を前提とした流れ</b>で問われるので「翌期首に逆仕訳」を体に染み込ませる。工業簿記でも労務費・経費の期間対応で同型が出ます。</div>
+</div>
+
+<div class="card pla">
+<div class="cardhead"><h3>この図解の使い方</h3></div>
+<ol class="steps">
+<li><a href="#f1">PLひな型</a>を上から声に出して暗唱(3つの区切りで)</li>
+<li><a href="#f4">流動/固定判定</a>を教科書の科目一覧で実践(自分で「流動?固定?」を口ずさむ)</li>
+<li><a href="#f5">銀行勘定調整表</a>の6項目判定を問題集で反復(判定→調整→修正仕訳の3段階)</li>
+<li><a href="#f6">再振替</a>は「整理の逆」の1ルールで4経過勘定を回す</li>
+<li>詳しくは<a href="sho-lecture.html">商簿講義ノート</a>の該当回(第2・4回)と<a href="sho-boki-1.html">商業簿記①</a>へ</li>
 </ol>
 </div></section>
 
@@ -1112,7 +1365,7 @@ footer{background:#141416;color:#9a9ea6;font-size:12px;padding:36px 20px 24px;ma
 <table class="tbl">
 <tr><th>帳簿残高側</th><th>金額</th><th>銀行残高側</th><th>金額</th></tr>
 <tr><td>当座預金勘定残高</td><td class="num">¥500,000</td><td>銀行の残高</td><td class="num">¥678,000</td></tr>
-<tr><td>+ 未記入預入</td><td class="num">¥80,000</td><td>− 未渡小切手</td><td class="num">¥100,000</td></tr>
+<tr><td>+ 未記入預入</td><td class="num">¥80,000</td><td>− 未取付小切手</td><td class="num">¥100,000</td></tr>
 <tr><td>− 銀行手数料(帳簿未記入)</td><td class="num">¥2,000</td><td></td><td></td></tr>
 <tr><td><b>当座預金調整後残高</b></td><td class="num"><b>¥578,000</b></td><td><b>当座預金調整後残高</b></td><td class="num"><b>¥578,000</b></td></tr>
 </table>
@@ -1120,7 +1373,7 @@ footer{background:#141416;color:#9a9ea6;font-size:12px;padding:36px 20px 24px;ma
 <tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
 <tr><td class="dept">当座預金</td><td class="amt">¥80,000</td><td class="credt">売掛金</td><td class="amt">¥80,000</td></tr>
 <tr><td class="dept">支払手数料</td><td class="amt">¥2,000</td><td class="credt">当座預金</td><td class="amt">¥2,000</td></tr>
-<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 帳簿側の未記入取引のみ修正仕訳。未渡小切手は帳簿に記帳済みなので修正しない</td></tr>
+<tr><td colspan="4" style="background:#f8fafc;font-size:12.5px;color:#475569">↑ 帳簿側の未記入取引のみ修正仕訳。未取付小切手は帳簿に記帳済み(渡してある)なので修正しない</td></tr>
 </table>
 <div class="tip">💡 記憶法:「<b>帳簿に足りないものを帳簿に足す</b>(未記入預入・利息)」「<b>銀行にまだ払ってない小切手は銀行残高から引く</b>」。当座借越(マイナス残高)の場合は「当座借越」という負債で管理し、振替仕訳に注意。</div>
 <h4>未決算(仮受金・仮払金)</h4>
@@ -1151,7 +1404,7 @@ footer{background:#141416;color:#9a9ea6;font-size:12px;padding:36px 20px 24px;ma
 <li>自己株式の処分益は営業外収益に計上する → <b>×</b>(その他資本剰余金。純資産部門)</li>
 <li>剰余金の配当時に利益準備金へ積み立てるのは配当額の1/10 → <b>○</b>(資本金の1/4に達するまで)</li>
 <li>リースの利子込み法では支払利息を計上しない → <b>○</b>(リース料全額がリース債務の減少)</li>
-<li>銀行勘定調整表で未渡小切手は修正仕訳を必要とする → <b>×</b>(帳簿に記帳済み)</li>
+<li>銀行勘定調整表で未取付小切手は修正仕訳を必要とする → <b>×</b>(帳簿に記帳済み。未渡小切手=まだ渡していない分は必要)</li>
 <li>外貨建売掛金の換算差額は特別損失に表示する → <b>×</b>(為替差損益=営業外損益)</li>
 <li>満期保有目的債券のアコー分は受取利息に加算して計上する → <b>×</b>(受取利息から控除し社債に加算)</li>
 </ul>
@@ -1784,19 +2037,20 @@ footer{background:#141416;color:#9a9ea6;font-size:12px;padding:36px 20px 24px;ma
 <table class="tbl">
 <tr><th>原因</th><th>企業</th><th>銀行</th><th>修正仕訳は?</th><th>なぜ</th></tr>
 <tr><td>未記入預入(先に銀行へ預けた)</td><td>未記入</td><td>記帳済</td><td><b>必要</b></td><td>企業が遅れている</td></tr>
-<tr><td>未渡小切手(振出済・まだ銀行で引落)</td><td>記帳済</td><td>未記入</td><td><b>不要</b></td><td>銀行が遅れているだけ</td></tr>
+<tr><td>未取付小切手(振出済・まだ銀行で取り付け)</td><td>記帳済</td><td>未記入</td><td><b>不要</b></td><td>銀行が遅れているだけ(銀行側で調整)</td></tr>
+<tr><td>未渡小切手(振り出したが<b>まだ渡していない</b>)</td><td>未記入</td><td>未記入</td><td><b>必要</b></td><td>渡したときに記帳するから、まだ帳簿にない</td></tr>
 <tr><td>銀行手数料(銀行が引落済)</td><td>未記入</td><td>記帳済</td><td><b>必要</b></td><td>企業が知らない支出</td></tr>
 <tr><td>預金利息(銀行が入金済)</td><td>未記入</td><td>記帳済</td><td><b>必要</b></td><td>企業が知らない収入</td></tr>
 </table>
 <div class="example">
 <div class="ex-head"><span class="ex-tag">例題</span><b>3パターンを同じ取引で書き分ける</b></div>
 <div class="ex-body">
-<p class="ex-q">当座預金勘定残高500,000円、銀行残高481,000円。原因:①未記入預入80,000 ②未渡小切手100,000 ③銀行手数料2,000(未記入) ④預金利息3,000(未記入)。</p>
+<p class="ex-q">当座預金勘定残高500,000円、銀行残高481,000円。原因:①未記入預入80,000 ②未取付小切手100,000 ③銀行手数料2,000(未記入) ④預金利息3,000(未記入)。</p>
 <details class="ansbox"><summary>解答・解説を見る</summary>
 <div class="ansbox-body">
 <ol class="ex-step">
 <li>帳簿残高側:500,000+80,000+3,000−2,000=<b>581,000</b>(調整後残高)</li>
-<li>銀行残高側:481,000+未渡小切手100,000=<b>581,000</b> ✓ 両者一致</li>
+<li>銀行残高側:481,000+未取付小切手100,000=<b>581,000</b> ✓ 両者一致</li>
 <li>修正仕訳は<b>企業が未記入の①③④だけ</b>:(借)当座預金83,000/(貸)売掛金80,000・受取利息3,000 と (借)支払手数料2,000/(貸)当座預金2,000 → 結果、帳簿残高は581,000=調整後残高になる</li>
 </ol>
 <p><b>パターン② 企業残高基準法</b>:「企業残高500,000」を起点に1列で銀行残高481,000まで調整 → 500,000+預入80,000+利息3,000−手数料2,000−未渡小切手100,000=481,000。</p>
@@ -2340,7 +2594,7 @@ footer{background:#141416;color:#9a9ea6;font-size:12px;padding:36px 20px 24px;ma
 </table>
 <h4>ひっかけトップ10(35回全体で繰り返し警告されるもの)</h4>
 <ol class="steps">
-<li>未渡小切手=帳簿は正しい=修正仕訳<b>不要</b></li>
+<li>未取付小切手(渡してある)=帳簿は正しい=修正仕訳<b>不要</b>。ただし<b>未渡小切手(まだ渡していない)は記帳していないので必要</b></li>
 <li>仕入割引は売上原価の控除/売上割引は収益の控除(書く場所が逆)</li>
 <li>裏書手形・割引手形は貸倒引当金の計算対象<b>外</b>(対照勘定)</li>
 <li>自己株式の処分益はPLに<b>載らない</b>(その他資本剰余金)</li>
@@ -3461,7 +3715,7 @@ footer{background:#141416;color:#9a9ea6;font-size:12px;padding:36px 20px 24px;ma
 <section data-q="第2問">
 <div class="card acc" id="q2">
 <div class="cardhead"><h3>第2問 商業簿記 個別論点(連結会計・税効果・銀行勘定調整表など)</h3><span class="freq s1">各項目4点</span></div>
-<p class="ex-q">(1) 当座預金の帳簿残高500,000円、銀行残高481,000円。未記入預入80,000円、未渡小切手100,000円、銀行手数料2,000円(未記入)、預金利息3,000円(未記入)。→ 調整後残高は <input class="blank" data-a="581000" data-p="4" style="width:110px;font-size:16px;text-align:right"> 円。未渡小切手について修正仕訳は <select class="blank" data-a="不要" data-p="4" style="font-size:16px"><option value="">選択</option><option>必要</option><option>不要</option></select></p>
+<p class="ex-q">(1) 当座預金の帳簿残高500,000円、銀行残高481,000円。未記入預入80,000円、未取付小切手100,000円、銀行手数料2,000円(未記入)、預金利息3,000円(未記入)。→ 調整後残高は <input class="blank" data-a="581000" data-p="4" style="width:110px;font-size:16px;text-align:right"> 円。未渡小切手について修正仕訳は <select class="blank" data-a="不要" data-p="4" style="font-size:16px"><option value="">選択</option><option>必要</option><option>不要</option></select></p>
 <p class="ex-q">(2) 期首貸倒引当金残高12,000円、期末の売掛金等の残高に基づく必要引当額は28,000円。→ 決算整理で計上する貸倒引当金設定額は <input class="blank" data-a="16000" data-p="4" style="width:110px;font-size:16px;text-align:right"> 円。貸倒引当金の貸借対照表上の表示は <select class="blank" data-a="売掛金等の控除項目" data-p="4" style="font-size:16px"><option value="">選択</option><option>売掛金等の控除項目</option><option>負債</option><option>評価・換算差額等</option></select></p>
 <p class="ex-q">(3) 一時差異200,000円、法定実効税率30.5%。→ 将来の課税所得の追加(加算)が見込まれる場合、計上する繰延税金資産は <input class="blank" data-a="61000" data-p="4" style="width:110px;font-size:16px;text-align:right"> 円。その他有価証券の評価差額に係る税効果は <select class="blank" data-a="純資産" data-p="4" style="font-size:16px"><option value="">選択</option><option>純資産</option><option>損益計算書</option><option>費用</option></select> の部で計算する。</p>
 <p class="ex-q">(4) P社はS社株式の80%を800,000円で取得した。取得時のS社純資産(時価評価後)は900,000円。当期のS社純利益は100,000円(配当なし)、S社当期末純資産は950,000円。のれんは5年で償却(取得の翌期から)。</p>
@@ -3475,7 +3729,7 @@ footer{background:#141416;color:#9a9ea6;font-size:12px;padding:36px 20px 24px;ma
 <details class="ansbox"><summary>第2問の解説を見る</summary>
 <div class="ansbox-body">
 <ol class="ex-step">
-<li>(1) 500,000+80,000+3,000−2,000=581,000(帳簿側)/481,000+100,000=581,000(銀行側)。未渡小切手は<b>企業がすでに記帳済み</b>だから修正仕訳は不要。</li>
+<li>(1) 500,000+80,000+3,000−2,000=581,000(帳簿側)/481,000+100,000=581,000(銀行側)。未取付小切手は<b>企業がすでに記帳済み</b>(渡してある)だから修正仕訳は不要。</li>
 <li>(2) 28,000−12,000=16,000を補充。設定仕訳:(借)貸倒引当金繰入16,000/(貸)貸倒引当金16,000。表示は売掛金等の控除項目。</li>
 <li>(3) 200,000×30.5%=61,000。その他有価証券の評価差額は損益計算書を通さず純資産(その他有価証券評価差額金)に直接計上なので、税効果も純資産側。</li>
 <li>(4) のれん=800,000−900,000×80%=80,000。NCI=900,000×20%=180,000。償却=80,000÷5=16,000/(借)のれん償却費。利益振替=100,000×20%=20,000。検算:子当期末純資産950,000×20%=190,000=取得時180,000+20,000 ✓ 一致。</li>
@@ -3700,7 +3954,7 @@ document.getElementById('btnreset').addEventListener('click',function(){
 <div class="term"><b>貸倒引当金(個別評価)</b><span>回収不能と判断された特定債権について個別に見積る額。</span></div>
 <div class="term"><b>対照勘定</b><span>貸借が必ず発生しネットでゼロになる勘定(受取手形裏書・割引手形・債務保証義務など)。BSでは表示しない。</span></div>
 <div class="term"><b>縦形式</b><span>借方・貸方を別々の行に書く答案形式。決算整理仕訳で貸倒引当金の戻入と繰入を別行にするなど。</span></div>
-<div class="term"><b>銀行勘定調整表</b><span>帳簿残高と銀行残高のずれの原因(未記入預入・未渡小切手・手数料など)を整理し、調整後残高を揃える表。</span></div>
+<div class="term"><b>銀行勘定調整表</b><span>帳簿残高と銀行残高のずれの原因(未記入預入・未取付小切手・手数料など)を整理し、調整後残高を揃える表。</span></div>
 <div class="term"><b>売買目的有価証券</b><span>売買差益を目的に保有。期末は時価法で評価し評価差額はPLに表示。</span></div>
 <div class="term"><b>その他有価証券</b><span>売買目的・満期保有・子会社株式以外の保有目的。時価法で評価し、税効果込みの差額をその他有価証券評価差額金(純資産)に計上。</span></div>
 <div class="term"><b>その他有価証券評価差額金</b><span>その他有価証券の時価と取得原価の差から税効果を控除した額。純資産の評価・換算差額等。</span></div>
@@ -3763,7 +4017,7 @@ document.getElementById('btnreset').addEventListener('click',function(){
 </div>
 <div class="fcol">
 <p class="fh">学習ページ</p>
-<p class="fs flinks"><a href="../index.html">ホーム</a><a href="exam.html">試験の全体像</a><a href="sho-boki-1.html">商業簿記①</a><a href="sho-boki-2.html">商業簿記②</a><a href="renketsu.html">連結会計</a><a href="sho-boki-3.html">商業簿記③</a><a href="sho-lecture.html">商簿講義ノート</a><a href="ko-boki-1.html">工業簿記①</a><a href="ko-boki-2.html">工業簿記②</a><a href="ko-boki-3.html">工業簿記③</a><a href="ko-lecture.html">工簿講義ノート</a><a href="drill.html">実戦ドリル</a><a href="shiwake.html">仕訳問題集</a><a href="term-quiz.html">用語クイズ</a><a href="mock.html">模試</a><a href="strategy.html">合格戦略</a><a href="glossary.html">用語集</a></p>
+<p class="fs flinks"><a href="../index.html">ホーム</a><a href="fig.html">図解センター</a><a href="exam.html">試験の全体像</a><a href="sho-boki-1.html">商業簿記①</a><a href="sho-boki-2.html">商業簿記②</a><a href="renketsu.html">連結会計</a><a href="sho-boki-3.html">商業簿記③</a><a href="sho-lecture.html">商簿講義ノート</a><a href="ko-boki-1.html">工業簿記①</a><a href="ko-boki-2.html">工業簿記②</a><a href="ko-boki-3.html">工業簿記③</a><a href="ko-lecture.html">工簿講義ノート</a><a href="drill.html">実戦ドリル</a><a href="shiwake.html">仕訳問題集</a><a href="term-quiz.html">用語クイズ</a><a href="mock.html">模試</a><a href="strategy.html">合格戦略</a><a href="glossary.html">用語集</a></p>
 </div>
 <div class="fcol">
 <p class="fh">ご注意</p>
@@ -3781,6 +4035,7 @@ document.getElementById('btnreset').addEventListener('click',function(){
 var NAV=[
  ["index.html","🏠 ホーム"],
  ["pages/exam.html","📘 試験の全体像"],
+ ["pages/fig.html","📊 図解センター"],
  ["pages/sho-boki-1.html","📗 商業簿記①"],
  ["pages/sho-boki-2.html","📕 商業簿記②"],
  ["pages/renketsu.html","🔗 連結会計","動画10回"],
@@ -3886,7 +4141,7 @@ var TABBAR=[
  ["pages/mock.html","🏆","模試"]
 ];
 /* allinone.html(1ファイル版)では pages/X.html へのリンクをセクション切替に変換する */
-var SECID={"index.html":"exam","pages/exam.html":"exam","pages/sho-boki-1.html":"c1","pages/sho-boki-2.html":"c2","pages/renketsu.html":"renketsu","pages/sho-boki-3.html":"c3","pages/sho-lecture.html":"sl","pages/ko-boki-1.html":"k1","pages/ko-boki-2.html":"k2","pages/ko-boki-3.html":"k3","pages/ko-lecture.html":"kl","pages/drill.html":"drill","pages/shiwake.html":"shiwake","pages/term-quiz.html":"termq","pages/mock.html":"mock","pages/strategy.html":"plan","pages/glossary.html":"word"};
+var SECID={"index.html":"exam","pages/exam.html":"exam","pages/fig.html":"fig","pages/sho-boki-1.html":"c1","pages/sho-boki-2.html":"c2","pages/renketsu.html":"renketsu","pages/sho-boki-3.html":"c3","pages/sho-lecture.html":"sl","pages/ko-boki-1.html":"k1","pages/ko-boki-2.html":"k2","pages/ko-boki-3.html":"k3","pages/ko-lecture.html":"kl","pages/drill.html":"drill","pages/shiwake.html":"shiwake","pages/term-quiz.html":"termq","pages/mock.html":"mock","pages/strategy.html":"plan","pages/glossary.html":"word"};
 var RROOT=nav?nav.getAttribute('data-root')||"":"";
 var IS_ALLINONE=document.querySelector('nav.tabs button[data-t]')!==null;
 var curPath=nav?nav.getAttribute('data-current')||"":"";
@@ -3914,11 +4169,11 @@ document.addEventListener('click',navJump);
 var dOv=document.createElement('div');dOv.className='drawer-ov';
 var dEl=document.createElement('aside');dEl.className='drawer';dEl.setAttribute('aria-hidden','true');
 var GROUPS=[
- ["はじめに",1,1],
- ["商業簿記",2,6],
- ["工業簿記",7,10],
- ["演習",11,13],
- ["テスト・直前対策",14,16]
+ ["はじめに",1,2],
+ ["商業簿記",3,7],
+ ["工業簿記",8,11],
+ ["演習",12,14],
+ ["テスト・直前対策",15,17]
 ];
 var dh='<div class="drawer-head"><span class="flogo">簿</span> 目次からえらぶ<button class="drawer-x" aria-label="閉じる">×</button></div><div class="drawer-body">';
 dh+='<a href="'+RROOT+'index.html" data-href="index.html" class="dhome'+(curPath==="index.html"?" act":"")+'">🏠 ホーム</a>';
@@ -3950,6 +4205,11 @@ for(var ti=0;ti<TABBAR.length;ti++){
 }
 tb.innerHTML=tbh;
 document.body.appendChild(tb);
+
+/* ===== フローティング図解ボタン ===== */
+var fj=document.createElement('a');fj.className='figjump';fj.textContent='📊 図解を見る';
+fj.href=RROOT+'pages/fig.html';fj.setAttribute('data-href','pages/fig.html');
+document.body.appendChild(fj);
 
 /* ===== トースト(操作フィードバック) ===== */
 window.showToast=function(msg){
@@ -4070,7 +4330,7 @@ var QAQ=[
 {"cat":"商","q":"連結ののれんの償却は?","ch":["取得の翌期から20年以内(問題指定の年数)で均等償却","償却しない(減損のみ)","3年以内で定率償却","取得の当期から5年で償却"],"a":"取得の翌期から20年以内(問題指定の年数)で均等償却","exp":"借方 のれん償却/貸方 のれん。表示は販売費および一般管理費または営業外費用。"},
 {"cat":"商","q":"非支配株主持分の検算方法は?","ch":["当期末の子会社純資産×非支配持分","子会社株式×親持分","のれん×非支配持分","親の純資産×持分"],"a":"当期末の子会社純資産×非支配持分","exp":"NCI=期首NCI+NCI分の当期純利益−NCI分の配当でも検算できる。"},
 {"cat":"商","q":"土地売買の未実現利益の特徴は?","ch":["土地は売れない限り残るので売却益は全額未実現","翌期に半分だけ消す","原価の50%だけ消す","消去しない"],"a":"土地は売れない限り残るので売却益は全額未実現","exp":"商品と違い減価償却しないため、翌期も利益剰余金当期首残高などで消去を続ける。"},
-{"cat":"商","q":"銀行勘定調整表で、未渡小切手の扱いは?","ch":["企業は記帳済みなので修正仕訳は不要","企業も未記入なので修正仕訳が必要","銀行残高から減らして調整する","負債(当座借越)に振り替える"],"a":"企業は記帳済みなので修正仕訳は不要","exp":"小切手は振り出した時点で帳簿に記入済み。まだ銀行で引落がないだけだから銀行残高側で調整し、修正仕訳は不要。"},
+{"cat":"商","q":"銀行勘定調整表で、未取付小切手の扱いは?","ch":["企業は記帳済みなので修正仕訳は不要","企業も未記入なので修正仕訳が必要","負債(当座借越)に振り替える","対照勘定で両建てする"],"a":"企業は記帳済みなので修正仕訳は不要","exp":"未取付小切手=振り出して渡した(記帳済み)が銀行でまだ取り付けられていない。銀行残高側で控除して調整し、修正仕訳は不要。なお未渡小切手(まだ渡していない)はまだ記帳していないので修正仕訳が必要。"},
 {"cat":"商","q":"銀行勘定調整表で修正仕訳が必要なものは?","ch":["未記入預入・銀行手数料・預金利息","未渡小切手","未達取引","対照勘定"],"a":"未記入預入・銀行手数料・預金利息","exp":"企業がまだ知らない(未記入)ものだけが修正対象。原則「企業側の未記入だけ仕訳」"},
 {"cat":"商","q":"償還請求権なしで売掛金300,000円を290,000円で売却(ファクタリング)したときの処理は?","ch":["借 当座預金290,000・売掛金譲渡損10,000/貸 売掛金300,000","借 当座預金290,000/貸 売掛金290,000(10,000は翌期)","対照勘定を用いる","借 当座預金300,000/貸 売掛金300,000+売掛金譲渡益10,000"],"a":"借 当座預金290,000・売掛金譲渡損10,000/貸 売掛金300,000","exp":"償還請求権なし=リスクごと売り切るので売掛金は消える。差額10,000は売掛金譲渡損(営業外費用)。"},
 {"cat":"商","q":"電子記録債権の特徴として正しいのは?","ch":["手形と同様に裏書・割引・譲渡ができ対照勘定の発想を使う","不渡りの概念はないので対照勘定は使わない","資産として計上できない","すべて営業外費用で処理する"],"a":"手形と同様に裏書・割引・譲渡ができ対照勘定の発想を使う","exp":"電子記録債権も手形と同じ扱い。裏書譲渡なら「電子記録債権裏書」を対照勘定で。"},
