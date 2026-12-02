@@ -15,9 +15,10 @@
 <main>
 <nav class="crumb"><a href="../index.html">ホーム</a> › 工業簿記講義ノート</nav>
 <h2><span class="chip k">工業簿記</span> 講義ノート(動画35回の要約・詳説版)</h2>
-<p class="lead">YouTube「<b>簿記2級 工業簿記(全35回)</b>」(ふくしままさゆき氏)の内容を<b>1回ずつ</b>追い、「用語ミニ辞典 → なぜ → 手順 → 数値例 → ひっかけ」の型で深掘りした詳説版。講義の進め方「<b>はじめの一歩 → 基礎17本を番号順(部門別計算は最後) → 総合原価 → 標準原価 → CVP・直接原価 → 過去問</b>」の一本道のまま、各回の計算の中身まで入っています。既存ページで深掘り済みの論点は<a href="ko-boki-1.html">工業簿記①〜③</a>へのリンクで補完。</p>
+<p class="lead">YouTube「簿記2級 工業簿記'26年度版」(ふくしままさゆき氏・全35回)を<b>1回=1ページ</b>のつもりで追った詳説版です(前編・後編に分かれた回は1枚にまとめています)。各回とも「🎯ゴール → 📖用語ミニ辞典 → 🧭講義の流れ → 💡なぜ? → ✍️仕訳・計算の型 → 📝例題 → 🚫ひっかけ → 📌3行まとめ」の順。動画を見る前の予習にも、見た後の復習にも使えます。各回の ▶ リンクから動画へ移動できます(<span class="lbadge m">メンバー限定</span>はチャンネルメンバー向け)。</p>
+<div class="lprog" data-kind="ko"><span>📈 復習の進み具合</span><span class="lbar"><i></i></span><b>0 / 30</b></div>
 <div class="chips">
-<a href="#k0">①〜③入門・原価と非原価</a><a href="#k1">④材料費①</a><a href="#k2">⑤材料費②</a><a href="#k3">⑥⑦労務費</a><a href="#k4">⑧経費</a><a href="#k5">⑨⑩製造間接費</a><a href="#k6">⑪個別原価</a><a href="#k7">⑫仕損</a><a href="#k8">⑬⑭部門別</a><a href="#k9">⑮〜⑰総合原価</a><a href="#k10">⑱⑲副産物・減損位置</a><a href="#k11">⑳追加材料</a><a href="#k12">㉑工程別</a><a href="#k13">㉒組別等級別</a><a href="#k14">㉓〜㉕財務諸表</a><a href="#k15">㉖〜㉘標準原価</a><a href="#k16">㉙〜㉛CVP</a><a href="#k17">㉜㉝直接原価</a><a href="#k18">㉞㉟本社工場・販売費</a>
+<a href="#kword">用語</a><a href="#kl-01">①はじめの一歩</a><a href="#kl-02">②入門</a><a href="#kl-03">③原価と非原価</a><a href="#kl-04">④⑤材料費</a><a href="#kl-06">⑥⑦労務費</a><a href="#kl-08">⑧経費</a><a href="#kl-09">⑨⑩製造間接費</a><a href="#kl-11">⑪個別原価計算</a><a href="#kl-12">⑫仕損(個別)</a><a href="#kl-13">⑬部門別①基礎</a><a href="#kl-14">⑭部門別②予定配賦</a><a href="#kl-15">⑮総合①平均法</a><a href="#kl-16">⑯総合②先入先出</a><a href="#kl-17">⑰総合③度外視法</a><a href="#kl-18">⑱仕損品評価額</a><a href="#kl-19">⑲発生点不明</a><a href="#kl-20">⑳追加材料の投入</a><a href="#kl-21">㉑工程別総合原価計算</a><a href="#kl-22">㉒組別・等級別</a><a href="#kl-23">㉓原価非原価(発展)</a><a href="#kl-24">㉔㉕財務諸表</a><a href="#kl-26">㉖標準原価計算の基礎</a><a href="#kl-27">㉗シングル/パーシャル</a><a href="#kl-28">㉘固定予算</a><a href="#kl-29">㉙CVP分析</a><a href="#kl-30">㉚感度分析</a><a href="#kl-31">㉛固変分解</a><a href="#kl-32">㉜㉝直接原価計算</a><a href="#kl-34">㉞本社工場会計</a><a href="#kl-35">㉟営業費計算</a><a href="#kfinal">総まとめ</a>
 </div>
 
 <div class="card acc" id="kword">
@@ -45,381 +46,1526 @@
 </table>
 </div>
 
-<div class="card acc" id="k0">
-<div class="cardhead"><h3>第1〜3回 入門と「原価と非原価」</h3><span class="freq s3">頻出★★★</span></div>
-<h4>工業簿記の全体像(第2回)</h4>
-<p>商業簿記の「商品」を分解したものが工業簿記。<b>原価=材料費+労務費+経費</b>を積み上げて「当期総製造費用」→ 期首・期末仕掛品を加減して「当期製品製造原価」→ 期首・期末製品を加減して「売上原価」。この流れが製造原価報告書と損益計算書の両方に出る——だから費目別計算(第4問(1))がすべての入口。</p>
-<h4>原価と非原価の判定(第3回)</h4>
-<div class="formula">原価 = 製品のために払ったお金(経営目的に関連する・正常的)<br>非原価 = ①経営目的に関連しない(寄付・利息・法人税等・福利厚生費)<br>②異常な状態を原因とする(火災損失・盗難・事業休止の費用)<br>③他の目的で定められた額(税法上の目的額=圧縮記帳・特別償却などによるもの)</div>
+<div class="card acc lec ind" id="kl-01">
+<div class="cardhead"><h3><span class="lno">第1回</span> はじめの一歩(商工共通) — 工業簿記で使うPLのひな型と再振替</h3><span class="freq s3">最重要・共通知識</span></div>
+<div class="lmeta"><a href="https://www.youtube.com/watch?v=zJFGidmEcLY" target="_blank" rel="noopener">▶ 簿記2級はじめの一歩(商業簿記・工業簿記の共通知識)</a> <span class="llen">⏱ 43:22</span> <span class="lbadge f">無料</span></div>
+<div class="lgoal"><b>🎯 この回のゴール</b><span>商業簿記第2回と同じ動画。工業簿記の視点では、<b>PLの売上原価が「製造原価」から作られること</b>と、<b>直接原価計算のPL</b>・<b>経費の前払/未払</b>(再振替)で使うことを押さえる。</span></div>
+<h4>📖 用語ミニ辞典</h4>
+<dl class="ldict"><dt>売上原価(製造業)</dt><dd>期首製品棚卸高+当期製品製造原価−期末製品棚卸高。商業簿記の「仕入」が「当期製品製造原価」に置き換わる。</dd><dt>当期製品製造原価</dt><dd>当期に完成した製品の原価。製造原価報告書で計算される(第24・25回)。</dd><dt>営業利益</dt><dd>工業簿記のCVP分析・直接原価計算で「利益」と言えば通常これ。</dd><dt>再振替</dt><dd>経費の前払・未払を月初(期首)に戻す仕訳。工業簿記でも支払経費の計算で同じ発想が出る。</dd></dl>
+<h4>🧭 講義の流れ(この回で扱う順番)</h4>
+<ol class="steps"><li>損益計算書(報告式)の5段階の利益を暗記</li><li>貸借対照表の流動/固定(営業循環基準・1年基準)</li><li>再振替仕訳の意味</li><li>工業簿記へのつながり:売上原価の中身=製造原価、CVPの「利益」=営業利益</li></ol>
+<h4>💡 なぜ?(理屈)</h4>
+<p>講師が「商工共通の第一歩」としているのは、工業簿記も最終的には<b>PLの売上原価を正しく出すための計算</b>だからです。材料費・労務費・経費を集めて製品の原価を計算し(製造原価報告書)、売れた分が売上原価としてPLへ——この出口(PL)を先に知っておくと、工業簿記の計算が何のためにあるのか見失いません。</p>
+<h4>✍️ 仕訳・計算の型</h4>
 <table class="tbl">
-<tr><th>項目</th><th>原価?</th><th>なぜ</th></tr>
-<tr><td>製造用機械の減価償却費</td><td>原価(製造間接費)</td><td>製品づくりに使う設備のコスト</td></tr>
-<tr><td>工場長の給料</td><td>原価(製造間接費)</td><td>工場の運営=製品に共通して要する</td></tr>
-<tr><td>本社の利息支払</td><td>非原価(営業外費用)</td><td>財務活動。製品づくりと無関係</td></tr>
-<tr><td>火災による材料焼失</td><td>非原価(特別損失)</td><td>異常な状態を原因とする</td></tr>
-<tr><td>福利厚生費・寄付金</td><td>非原価(販管費など)</td><td>経営目的に関連しない</td></tr>
+<tr><th>商業簿記(商品売買業)</th><th>工業簿記(製造業)</th></tr>
+<tr><td>期首商品棚卸高</td><td>期首製品棚卸高</td></tr>
+<tr><td>+ 当期商品仕入高</td><td>+ <b>当期製品製造原価</b>(製造原価報告書から)</td></tr>
+<tr><td>− 期末商品棚卸高</td><td>− 期末製品棚卸高</td></tr>
+<tr><td>= 売上原価</td><td>= 売上原価(± 原価差異)</td></tr>
 </table>
-<div class="tip">💡 判定の2問:「営業活動(製品づくり)に関係あるか?」「正常な状態か?」——両方OKなら原価。理論問題はこの言い換えで来る。</div>
-</div>
-
-<div class="card acc" id="k1">
-<div class="cardhead"><h3>第4回 材料費① — 消費数量の把握</h3><span class="freq s3">頻出★★★</span></div>
-<table class="tbl">
-<tr><th>方法</th><th>仕組み</th><th>数値の動き</th></tr>
-<tr><td><b>継続記録法</b></td><td>材料仕入帳で出庫(消費)をいちいち記録</td><td>帳簿消費量=出庫記録の合計。期末に実地棚卸をして、(帳簿数量−実地数量)=<b>記帳漏れ消費量</b>を帳簿に加える</td></tr>
-<tr><td><b>棚卸計算法</b></td><td>出庫を記録しない</td><td>消費量=期首在庫+当期仕入−期末実地棚卸(すべてのズレが消費量に混ざる)</td></tr>
-</table>
+<div class="formula">直接原価計算のPL(第32・33回):売上高 − 変動売上原価 = 変動製造マージン − 変動販売費 = 貢献利益 − 固定費 = 営業利益</div>
+<div class="tip">💡 ひな型の図と虫食い暗記は <a href="fig.html">📊 図解センター</a> に。詳しい解説は<a href="sho-lecture.html">商簿講義ノート第2回</a>と同じ内容です。</div>
+<h4>📝 例題(問題→手順→計算式→答え→なぜ?)</h4>
 <div class="example">
-<div class="ex-head"><span class="ex-tag">例題</span><b>継続記録法の帳簿修正</b></div>
+<div class="ex-head"><span class="ex-tag">例題</span><b>製造業の売上原価</b></div>
 <div class="ex-body">
-<p class="ex-q">材料の帳簿残高は期末で200kg。実地棚卸の結果は195kgだった(単価500円)。継続記録法を採用している。</p>
+<p class="ex-q">期首製品50,000円、当期製品製造原価620,000円、期末製品70,000円、製造間接費配賦差異(不利)10,000円は売上原価に賦課する。売上高900,000円、販管費150,000円のとき、売上総利益と営業利益は?</p>
 <details class="ansbox"><summary>解答・解説を見る</summary>
 <div class="ansbox-body">
-<ol class="ex-step">
-<li>記帳漏れ消費量=200−195=<b>5kg</b> → 2,500円分を帳簿の消費量に追加。</li>
-<li>仕訳:(借)<b>製造2,500</b>/(貸)材料2,500。</li>
-</ol>
-<p class="ex-why"><b>なぜ?</b>継続記録法は「記録しているからこそ」ズレが見つかる。ズレ=記帳漏れの消費=正規の消費として製造に加算するのが原則(原価性があるから)。棚卸計算法だとこのズレは自動的に消費量に含まれてしまう——ここが理論問題の言い分。</p>
+<p class="ex-lbl">① 手順</p>
+<ol class="ex-step"><li>売上原価=期首+当期製品製造原価−期末</li><li>不利差異は売上原価に加算</li><li>売上総利益=売上高−売上原価、営業利益=売上総利益−販管費</li></ol>
+<p class="ex-lbl">② 計算式</p>
+<div class="formula">50,000+620,000−70,000=600,000 → +10,000=610,000/売上総利益=290,000/営業利益=140,000</div>
+<p class="ex-lbl">③ 答え</p>
+<p class="ex-ans">売上原価610,000円、売上総利益290,000円、営業利益140,000円</p>
+<p class="ex-why"><b>④ なぜ?</b> 工業簿記の差異(第9・10回・標準原価)は最終的に売上原価に足し引きされます。不利差異=原価が予定より多くかかった=売上原価に<b>加算</b>。</p>
 </div>
 </details>
 </div>
 </div>
-<h4>材料費の範囲(講義の注意点)</h4>
-<ul>
-<li><b>直送材料</b>:仕入先から工場へ直接納入。仕入帳で把握し(入庫手続きを省略)、消費時は帳簿を通さず製造へ。</li>
-<li><b>諸掛</b>(引取運賃・保険料など)は材料の取得価額に加算 — 商業簿記の商品と同じ。</li>
-<li>補助材料(接着剤・釘など)は<b>間接材料費</b> → 製造間接費経由。</li>
-</ul>
+<h4>🚫 ひっかけ・よくあるミス</h4>
+<div class="warn"><ul class="ltrap"><li>売上原価に当期総製造費用を使う → 使うのは<b>当期製品製造原価</b>(仕掛品の増減調整後)。</li><li>不利差異を売上原価から減算する。</li></ul></div>
+<div class="lsum"><b>📌 3行まとめ</b><ol><li>PLの売上原価の中身=製造原価</li><li>原価差異は売上原価で調整</li><li>ひな型は図解センターで暗記</li></ol></div>
+<p class="lnext">➡ <b>次回へ</b>:第2回「工業簿記①入門」で工業簿記の全体像(勘定連絡図)へ。 　🔗 関連:<a href="fig.html">図解センター</a> / <a href="sho-lecture.html">商簿講義ノート</a></p>
+<label class="lchk"><input type="checkbox" data-lid="ko-kl-01"> この回を復習した(チェックはこの端末に保存)</label>
 </div>
 
-<div class="card acc" id="k2">
-<div class="cardhead"><h3>第5回 材料費② — 消費価格(先入先出・移動平均)</h3><span class="freq s3">頻出★★★</span></div>
-<p>「材料費=消費数量×消費単価」。数量が決まったら単価を決める。仕組みは3級の商品有高帳と丸同じ。</p>
-<div class="example">
-<div class="ex-head"><span class="ex-tag">例題</span><b>2方法を同じ出庫で比較</b></div>
-<div class="ex-body">
-<p class="ex-q">繰越100kg@200円。10日に200kg@260円仕入、20日に180kg出庫。</p>
-<details class="ansbox"><summary>解答・解説を見る</summary>
-<div class="ansbox-body">
-<ol class="ex-step">
-<li>先入先出法:100×200=20,000+(80×260=20,800)=<b>40,800円</b>。残高=120kg×260=31,200。</li>
-<li>移動平均法:平均単価=(20,000+52,000)÷300=240円 → 出庫180×240=<b>43,200円</b>。残高=120×240=28,800。</li>
-</ol>
-<p class="ex-why"><b>なぜ?</b>値上がり局面では先入先出の期末在庫が高く・消費額が低く出る。2級では「数量表を正確に埋められるか」が問われるので、残高欄を毎行更新する書き癖をつける。</p>
-</div>
-</details>
-</div>
-</div>
-</div>
-
-<div class="card acc" id="k3">
-<div class="cardhead"><h3>第6〜7回 労務費 — 出来高給から予定消費賃率まで</h3><span class="freq s3">頻出★★★</span></div>
-<h4>消費賃金の構造</h4>
-<div class="formula">消費賃金 = 直接賃金(出来高給・時間給) + 間接賃金(工場間接労務) + 労務主費に含める賞与・福利施設負担額<br>支払賃金との差 = <b>未払賃金・前払賃金の調整</b>(労務費は「消費した期間」で対応)</div>
-<h4>直接賃金の計算(第6回)</h4>
+<div class="card acc lec ind" id="kl-02">
+<div class="cardhead"><h3><span class="lno">第2回</span> 工業簿記①入門(基礎①) — 原価の分類と勘定連絡図</h3><span class="freq s3">頻出★★★</span></div>
+<div class="lmeta"><a href="https://www.youtube.com/watch?v=trJ3tB4hqxk" target="_blank" rel="noopener">▶ 工業簿記①入門(工業簿記に挫折した人のための駆け込み寺)</a> <span class="llen">⏱ 1:17:49</span> <span class="lbadge f">無料</span></div>
+<div class="lgoal"><b>🎯 この回のゴール</b><span>製造業の原価が<b>材料→仕掛品→製品→売上原価</b>と流れる<b>勘定連絡図</b>を自分で描け、原価を「形態別」「製品との関連(直接/間接)」で分類できる。</span></div>
+<h4>📖 用語ミニ辞典</h4>
+<dl class="ldict"><dt>原価計算期間</dt><dd>原則1か月。工業簿記は月単位で原価を計算する(商業簿記は1年)。</dd><dt>材料費・労務費・経費</dt><dd>形態別分類。モノ・ヒト・それ以外。</dd><dt>製造直接費/製造間接費</dt><dd>特定の製品にいくらかかったか<b>直接わかる</b>か/わからないか。間接費は配賦する。</dd><dt>仕掛品</dt><dd>製造途中の製品(資産)。製造原価はすべていったんここに集まる。</dd><dt>配賦</dt><dd>製造間接費を一定の基準(作業時間など)で各製品に割り振ること。</dd><dt>個別原価計算/総合原価計算</dt><dd>注文ごとに原価を集計/同じ製品を大量生産し1か月分をまとめて計算。</dd></dl>
+<h4>🧭 講義の流れ(この回で扱う順番)</h4>
+<ol class="steps"><li>商業簿記との違い:「商品を買う」→「材料を買って作る」</li><li>原価の3要素(材料費・労務費・経費)× 直接/間接 = 6分類</li><li>勘定連絡図:材料・賃金・経費 → 仕掛品(直接費)/製造間接費(間接費)→ 仕掛品 → 製品 → 売上原価</li><li>原価計算の種類(個別・総合)の全体像</li><li>工業簿記がわからなくなったら、勘定連絡図に戻る</li></ol>
+<h4>💡 なぜ?(理屈)</h4>
+<p>工業簿記で挫折する人のほとんどは「今どの計算をしているのか」を見失っています。だから入門回の主役は<b>勘定連絡図</b>。どんな論点(材料費・労務費・部門別・総合原価・標準原価)も、この図のどこか1か所を詳しくしているだけです。直接費は製品に直接チャージ(仕掛品へ)、間接費はいったん製造間接費に集めてから配賦——この2本のルートさえ描ければ、後の回はすべて「部品」として収まります。</p>
+<h4>✍️ 仕訳・計算の型</h4>
 <table class="tbl">
-<tr><th>給与形態</th><th>計算</th><th>例</th></tr>
-<tr><td>出来高給</td><td>出来高×出来高賃率</td><td>50個×800円=<b>40,000円</b></td></tr>
-<tr><td>時間給(日給)</td><td>作業時間×賃率</td><td>35時間×1,500円=<b>52,500円</b></td></tr>
-<tr><td>日給月給</td><td>基本日給×就業日数+手当</td><td>日給10,000×20日+残業手当8,000=<b>208,000円</b></td></tr>
+<tr><th></th><th>直接費(仕掛品へ直接)</th><th>間接費(製造間接費へ→配賦)</th></tr>
+<tr><td>材料費</td><td>主要材料費・買入部品費</td><td>補助材料費・工場消耗品費・消耗工具器具備品費</td></tr>
+<tr><td>労務費</td><td>直接工の直接作業分</td><td>直接工の間接作業・手待、間接工賃金、工場事務員の給料など</td></tr>
+<tr><td>経費</td><td>外注加工賃・特許権使用料</td><td>減価償却費・電力料・保険料・棚卸減耗費など</td></tr>
 </table>
-<h4>予定消費賃率(第7回)の完全数値</h4>
-<div class="example">
-<div class="ex-head"><span class="ex-tag">例題</span><b>賃率差異の発生と処理</b></div>
-<div class="ex-body">
-<p class="ex-q">予定消費賃率は1時間1,000円。当月の実際直接作業時間は500時間、実際支払賃金総額は520,000円。</p>
-<details class="ansbox"><summary>解答・解説を見る</summary>
-<div class="ansbox-body">
-<ol class="ex-step">
-<li>消費賃金(帳簿)=1,000×500=<b>500,000円</b> → (借)製造500,000/(貸)賃金500,000。</li>
-<li>実際支払は520,000 → 差異20,000円(実際>予定=不利)。</li>
-<li>処理:(借)<b>賃率差異20,000</b>/(貸)賃金20,000 — 賃金勘定を実際額で閉じ、差異を「賃率差異」(または経費)で処理。試験では「経費で処理」の型が多い。</li>
-</ol>
-<p class="ex-why"><b>なぜ予定か?</b>実際の給与計算は月末締めで後からしか分からない。でも原価計算は「いつでも原価を知りたい」。だから予定賃率で先に消費額を作り、後から差額を1本で調整する。間接費の予定配賦と同じ思想。</p>
-</div>
-</details>
-</div>
-</div>
-</div>
-
-<div class="card acc" id="k4">
-<div class="cardhead"><h3>第8回 経費 — 消費額の測定と配賦</h3><span class="freq s2">頻出★★</span></div>
-<table class="tbl">
-<tr><th>測定方法</th><th>経費の例</th><th>計算</th></tr>
-<tr><td>月割計算</td><td>減価償却費・保険料・賃借料</td><td>年額÷12(または前払・未払の期間対応)</td></tr>
-<tr><td>測定計算</td><td>電力料・ガス代・水道料</td><td>メーター読み×単価</td></tr>
-<tr><td>支払計算</td><td>旅費交通費・通信費など</td><td>支払額=消費額とみなす</td></tr>
-</table>
-<p><b>動力費などの配賦</b>:部門共通の経費は配賦基準(機械運転時間・馬力数・従業員数・床面積)で各部門に配賦。例:動力費120,000円を機械運転時間(A部門400時間・B部門200時間)で配賦 → A=80,000/B=40,000。ここが<b>部門別計算の予行練習</b>——「基準量の比率で割る」感覚は第13〜14回でそのまま使う。</p>
-</div>
-
-<div class="card acc" id="k5">
-<div class="cardhead"><h3>第9〜10回 製造間接費 — 予定配賦と差異の3処理</h3><span class="freq s3">頻出★★★</span></div>
-<h4>なぜ「予定」で配賦するのか</h4>
-<p>間接費は製品ごとに直接つけられない。しかも実際発生額は月末まで分からない。だから<b>予定配賦率=年間(または月間)予定間接費÷予定操業度</b>であらかじめ決め、「実際の作業時間×予定配賦率」で即時に製品へ配賦する。実際額との差は後から1本で調整(配賦差異)。</p>
-<div class="example">
-<div class="ex-head"><span class="ex-tag">例題</span><b>配賦→差異→3つの処理</b></div>
-<div class="ex-body">
-<p class="ex-q">予定製造間接費600,000円・予定直接労働時間2,000時間。当月実際=発生額52,000円・作業時間160時間。</p>
-<details class="ansbox"><summary>解答・解説を見る</summary>
-<div class="ansbox-body">
-<ol class="ex-step">
-<li>予定配賦率=600,000÷2,000=<b>300円/時間</b>。</li>
-<li>当月配賦額=300×160=<b>48,000円</b> → (借)製造48,000/(貸)製造間接費配賦48,000。</li>
-<li>年間で見たときの差異:実際発生額590,000 − 予定配賦600,000 = −10,000 → <b>配賦超過10,000(貸方)</b>。逆に実際620,000なら配賦不足20,000(借方)。</li>
-<li>差異の3処理:①製造間接費勘定に残す(翌期へ繰越)②「製造間接費配賦差異」勘定へ③売上原価に加減(不足=原価プラス/超過=マイナス)。問題の指示に従う。</li>
-</ol>
-<p class="ex-why"><b>なぜ差異が出る?</b>予定は「操業度・費用とも計画値」。実際が計画と違えば必ずズレる。覚え方:「実際のほうが大きい=足りなかった=借方(足す)」。差異は最終的に売上原価に加減する——ここまで言えると理論も取れる。</p>
-</div>
-</details>
-</div>
-</div>
-</div>
-
-<div class="card acc" id="k6">
-<div class="cardhead"><h3>第11回 個別原価計算 — 指図書の流れと月末仕掛品</h3><span class="freq s3">頻出★★★</span></div>
-<ol class="steps">
-<li>受注ごとに<b>製造指図書</b>を発行(番号で管理)</li>
-<li>直接費は発生のつど指図書へ直接賦課(材料出庫票・作業時間票が証憑)</li>
-<li>製造間接費は<b>予定配賦率×実際作業時間</b>で月末に配賦</li>
-<li>完成したら指図書を締めて「(借)製品/(貸)製造」</li>
-<li>未完成の指図書に集まった累計額=そのまま<b>月末仕掛品</b>(進捗度は使わない!)</li>
-</ol>
+<div class="formula">勘定連絡図:材料・賃金・経費 →(直接費)→ 仕掛品 →(完成)→ 製品 →(販売)→ 売上原価<br>　　　　　　　　 →(間接費)→ 製造間接費 →(配賦)→ 仕掛品</div>
 <table class="sw">
 <tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
-<tr><td class="dept">製造(直接費)</td><td class="amt">¥450,000</td><td class="credt">材料・賃金</td><td class="amt">¥450,000</td></tr>
-<tr><td class="dept">製造(間接費配賦)</td><td class="amt">¥100,000</td><td class="credt">製造間接費</td><td class="amt">¥100,000</td></tr>
-<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 間接費も製造勘定へは「配賦」という形で入る。月末に完成800,000 → (借)製品800,000/(貸)製造800,000</td></tr>
+<tr><td class="dept">仕掛品</td><td class="amt">¥250,000</td><td class="credt">材料</td><td class="amt">¥290,000</td></tr>
+<tr><td class="dept">製造間接費</td><td class="amt">¥40,000</td><td class="credt"></td><td class="amt"></td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">材料の消費:直接250,000・間接40,000</td></tr>
 </table>
-<div class="tip">💡 ひっかけ:「個別原価計算の月末仕掛品=進捗度で換算する」は誤り。累計額がそのまま仕掛品(未完成指図書)。換算するのは総合原価計算の話。</div>
-</div>
-
-<div class="card acc" id="k7">
-<div class="cardhead"><h3>第12回 仕損 — 仕損費の計算と3つの処理</h3><span class="freq s3">頻出★★★</span></div>
-<div class="formula"><b>仕損費</b>(正常な仕損・作業が途中まで進んだ場合)<br>= 仕損品の完成品換算量 × 製品1個あたり原価 − 仕損品の評価額<br><b>処理の3形態</b>:①仕損費を当該指図書に賦課(その指図書の原価を増やす)<br>②仕損費を製造間接費に賦課(全指図書に配賦)<br>③仕損品の評価額だけを材料などに計上し仕損費をたてない</div>
-<div class="example">
-<div class="ex-head"><span class="ex-tag">例題</span><b>評価額ありの仕損</b></div>
-<div class="ex-body">
-<p class="ex-q">指図書#12で完成品1個あたり原価500円のとき、進捗度40%の状態で仕損10個発生。仕損品は1個あたり100円で売れる(副次的使用)。</p>
-<details class="ansbox"><summary>解答・解説を見る</summary>
-<div class="ansbox-body">
-<ol class="ex-step">
-<li>仕損費=10個×40%(換算4個)×500円−10個×100円=2,000−1,000=<b>1,000円</b>。</li>
-<li>①で処理:(借)製造1,000・材料(仕損品評価額)1,000/(貸)製造2,000 — 評価額ぶんは仕損品として受入。</li>
-</ol>
-<p class="ex-why"><b>なぜ評価額を引く?</b>仕損品が売れる・代用できるなら、そのぶんは「回収」できる。正味の損だけが正常なコストとして製品に加わる。<b>異常な仕損は非原価</b>——判定を必ず先に。</p>
-</div>
-</details>
-</div>
-</div>
-</div>
-
-<div class="card acc" id="k8">
-<div class="cardhead"><h3>第13〜14回 部門別計算 — 相互配賦法を数字で完全に</h3><span class="freq s3">頻出★★★</span></div>
-<p>費目別 → <b>部門別</b> → 製品別の3段階の真ん中。部門個別費は直接賦課、部門共通費は配賦基準で配賦。補助部門(動力部・修繕部など)の費を製品部門(甲・乙)へ配賦するのが山場。</p>
-<div class="example">
-<div class="ex-head"><span class="ex-tag">例題</span><b>相互配賦法の完全な数値</b></div>
-<div class="ex-body">
-<p class="ex-q">補助部門A費100,000円(Aの配賦比率:甲70%・乙30%)、補助部門B費80,000円(甲30%・乙50%・A20%)。相互配賦法で配賦せよ。</p>
-<details class="ansbox"><summary>解答・解説を見る</summary>
-<div class="ansbox-body">
-<ol class="ex-step">
-<li><b>第一次配賦</b>(各補助部門費を全額配賦):A費100,000 → 甲70,000・乙30,000。B費80,000 → 甲24,000・乙40,000・<b>A16,000</b>。</li>
-<li><b>第二次配賦</b>(補助部門が受け取ったぶんを再配賦):Aが受け取った16,000をAの比率で → 甲11,200・乙4,800。</li>
-<li><b>結果</b>:甲=70,000+24,000+11,200=<b>105,200円</b>。乙=30,000+40,000+4,800=<b>74,800円</b>。合計180,000=100,000+80,000 ✓ 検算一致。</li>
-</ol>
-<p class="ex-why"><b>なぜ相互配賦?</b>補助部門同士もお互いにサービスし合っている(動力部は修繕部に電気を使い、修繕部は動力部の機械を直す)。<b>直接配賦法</b>はこれを無視(計算が楽・正確さで劣る)、<b>相互配賦法</b>は1回だけ相互配賦(現実接近)、<b>連続配賦法</b>は差額がゼロに近づくまで繰り返す。2級の計算問題は「相互配賦(1回)+製品部門への按分」まで。</p>
-</div>
-</details>
-</div>
-</div>
-</div>
-
-<div class="card acc" id="k9">
-<div class="cardhead"><h3>第15〜17回 総合原価計算 — 平均法・先入先出法を数字で</h3><span class="freq s3">頻出★★★</span></div>
-<p>共通素材:<b>期首仕掛品100個(材料費20,000・加工費5,000・進捗度50%)、当期投入900個(材料費162,000…平均法では160,000、加工費175,000)、完成850個、期末仕掛品150個(進捗度1/3)</b>。数量整理:100+900=1,000=完成850+期末150 ✓</p>
-<div class="example">
-<div class="ex-head"><span class="ex-tag">例題</span><b>平均法の期末仕掛品原価</b></div>
-<div class="ex-body">
-<p class="ex-q">上の素材で当期材料費160,000円・当期加工費175,000円。平均法で期末仕掛品原価と完成品原価を求めよ。</p>
-<details class="ansbox"><summary>解答・解説を見る</summary>
-<div class="ansbox-body">
-<ol class="ex-step">
-<li>材料費単価=(20,000+160,000)÷(850+150)=<b>180円</b> → 期末=150×180=<b>27,000円</b>・完成=850×180=153,000円。</li>
-<li>加工費単価=(5,000+175,000)÷(850+150×1/3)=180,000÷900=<b>200円</b> → 期末=50×200=<b>10,000円</b>・完成=850×200=170,000円。</li>
-<li>期末仕掛品原価=27,000+10,000=<b>37,000円</b>。完成品原価=153,000+170,000=<b>323,000円</b>(総合計360,000=20,000+5,000+160,000+175,000 ✓)。</li>
-</ol>
-<p class="ex-ans">期末仕掛品37,000円/完成品323,000円</p>
-<p class="ex-why"><b>なぜ?</b>平均法は「期首と当期をまぜて平均」。だから分子=期首+当期、分母=<b>完成品換算量+期末仕掛品換算量</b>。材料は最初に全部投入されるので換算量=数量そのまま、加工費は進捗度で換算——これだけのルール。</p>
-</div>
-</details>
-</div>
-</div>
-<div class="formula"><b>先入先出法</b>の公式(期首から先に完成させる):<br>単価 = 当期製造費用 ÷ (完成品換算量 − 期首仕掛品換算量 + 期末仕掛品換算量)<br>完成品原価 = 期首仕掛品原価 + 当期単価 × (完成換算量 − 期首換算量)<br>例(材料):単価=162,000÷(850−100+150)=162,000÷900=<b>180円</b> → 完成=20,000(期首)+180×750=155,000円・期末=27,000円<br>→ 期首の原価がそのまま完成品に残る=「当期の出来栄え」を測るのが先入先出法</div>
-<div class="warn">⚠️ 第17回 正常仕損・減損(度外視法):正常な仕損・減損は<b>良品が負担</b>。「度外視=数量表に仕損を含めず単価を上げる」=単価=(総費用)÷(完成品+期末仕掛品換算量)に仕損を入れない。副産物評価額は月末仕掛品の計算<b>前</b>に総費用から控除。</div>
-</div>
-
-<div class="card acc" id="k10">
-<div class="cardhead"><h3>第18〜19回 副産物と「どこで減損が起きたか」問題</h3><span class="freq s2">頻出★★</span></div>
-<h4>副産物(第18回)</h4>
-<div class="formula">副産物評価額 = 副産物の数量 × 正味売却価額(売価 − 販売費および一般管理費)<br>評価額を<b>当月総製造費用から控除</b>してから完成品・期末仕掛品に配分する<br>例:副産物50個×正味売却価額1,000円=50,000円控除 → (借)副産物50,000/(貸)売上原価(または仕入)50,000</div>
-<h4>「どこで減損が起きたか分からない」問題(第19回)</h4>
-<p>減損の発生点を「完成時点」と仮定すれば完成品と同じ扱いになり<b>期末仕掛品は負担しない</b>。「工程の始点」なら期末仕掛品も按分して負担。「加工の半分」なら換算量に置く。つまり<b>減損の換算量をどの位置に置くか</b>で期末仕掛品の原価が変わる——答案では「仮定の位置 → 換算量の置き場所」を1行メモしてから計算するのが講義の推奨手順。</p>
-</div>
-
-<div class="card acc" id="k11">
-<div class="cardhead"><h3>第20回 追加材料 — 増産型か加工助成型か</h3><span class="freq s2">頻出★★</span></div>
-<table class="tbl">
-<tr><th>タイプ</th><th>扱い</th><th>期末仕掛品への影響</th></tr>
-<tr><td><b>増産型</b>(製品の重量を増やす・素材そのもの)</td><td>追加材料費を<b>材料費</b>として換算量に加える</td><td>期末仕掛品が投入点より後なら<b>負担する</b>(材料換算量を増やす)</td></tr>
-<tr><td><b>加工助成型</b>(塗料・薬品など補助的)</td><td>追加材料費を<b>加工費</b>に含める</td><td>加工費の進捗度に従って負担</td></tr>
-</table>
-<div class="tip">💡 判定のコツ:「これを入れると製品の数量・重量が増える? → 増産型」「見た目や性能を良くするだけ? → 加工助成型」。換算量の行を増やすか、加工費の列に足すか、数量表で先に決める。</div>
-</div>
-
-<div class="card acc" id="k12">
-<div class="cardhead"><h3>第21回 工程別総合原価計算 — 累加法の流れ</h3><span class="freq s2">頻出★★</span></div>
-<p>工程ごとに仕掛品勘定を持ち、完成したものを次工程へ「<b>前工程費</b>」として振り替える(累加法)。</p>
 <table class="sw">
 <tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
-<tr><td class="dept">第2工程(前工程費)</td><td class="amt">¥200,000</td><td class="credt">第1工程</td><td class="amt">¥200,000</td></tr>
-<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">↑ 第1工程で完成した200,000円ぶんを第2工程の材料(前工程費)として受け入れる</td></tr>
+<tr><td class="dept">仕掛品</td><td class="amt">¥180,000</td><td class="credt">製造間接費</td><td class="amt">¥180,000</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">製造間接費の配賦</td></tr>
 </table>
-<ul>
-<li>前工程費は<b>材料と同じ扱い</b>(最初に100%投入=換算量は数量そのまま)。</li>
-<li>工程間で売買があると内部利益が生じる → 期末には未実現利益を消す(商業簿記の本支店会計と同じ発想)。</li>
-<li>2工程目以降の加工費だけ進捗度で換算。</li>
-</ul>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">製品</td><td class="amt">¥630,000</td><td class="credt">仕掛品</td><td class="amt">¥630,000</td></tr>
+<tr><td class="dept">売上原価</td><td class="amt">¥610,000</td><td class="credt">製品</td><td class="amt">¥610,000</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">完成と販売</td></tr>
+</table>
+<h4>📝 例題(問題→手順→計算式→答え→なぜ?)</h4>
+<div class="example">
+<div class="ex-head"><span class="ex-tag">例題</span><b>勘定連絡図を数字で追う</b></div>
+<div class="ex-body">
+<p class="ex-q">材料:月初20,000・購入300,000・月末30,000(消費のうち直接250,000、残り間接)。賃金消費260,000(直接200,000)。経費100,000(直接20,000)。製造間接費は実際額を配賦。仕掛品:月初50,000・月末70,000。製品:月初40,000・月末60,000。完成品原価と売上原価は?</p>
+<details class="ansbox"><summary>解答・解説を見る</summary>
+<div class="ansbox-body">
+<p class="ex-lbl">① 手順</p>
+<ol class="ex-step"><li>材料消費=20,000+300,000−30,000=290,000 → 間接40,000</li><li>製造間接費=材料40,000+賃金60,000+経費80,000</li><li>仕掛品:月初+直接費+製造間接費−月末=完成品原価</li><li>製品:月初+完成−月末=売上原価</li></ol>
+<p class="ex-lbl">② 計算式</p>
+<div class="formula">製造間接費=180,000/完成=50,000+250,000+200,000+20,000+180,000−70,000=630,000/売上原価=40,000+630,000−60,000=610,000</div>
+<p class="ex-lbl">③ 答え</p>
+<p class="ex-ans">完成品原価630,000円、売上原価610,000円</p>
+<p class="ex-why"><b>④ なぜ?</b> 仕掛品勘定も製品勘定も「月初+増加−月末=払出」のボックス。この同じ形が工業簿記の最後(製造原価報告書・PL)まで繰り返し出てきます。</p>
+</div>
+</details>
+</div>
+</div>
+<h4>🚫 ひっかけ・よくあるミス</h4>
+<div class="warn"><ul class="ltrap"><li>直接工の賃金を全部直接労務費にする → 間接作業・手待時間分は<b>間接労務費</b>。</li><li>製造間接費を直接仕掛品の「直接費」として扱う(配賦を経由する)。</li><li>販売費・一般管理費を製造原価に含める → 製造原価ではない。</li></ul></div>
+<div class="lsum"><b>📌 3行まとめ</b><ol><li>原価=材料・労務・経費×直接/間接</li><li>直接費は仕掛品へ、間接費は製造間接費経由で配賦</li><li>迷ったら勘定連絡図に戻る</li></ol></div>
+<p class="lnext">➡ <b>次回へ</b>:第3回で「原価に入れるもの・入れないもの」(原価と非原価)。 　🔗 関連:<a href="ko-boki-1.html">工業簿記①</a></p>
+<label class="lchk"><input type="checkbox" data-lid="ko-kl-02"> この回を復習した(チェックはこの端末に保存)</label>
 </div>
 
-<div class="card acc" id="k13">
-<div class="cardhead"><h3>第22回 組別・等級別総合原価計算</h3><span class="freq s2">頻出★★</span></div>
+<div class="card acc lec ind" id="kl-03">
+<div class="cardhead"><h3><span class="lno">第3回</span> 原価と非原価(入門) — そもそも原価とは何か</h3><span class="freq s2">頻出★★</span></div>
+<div class="lmeta"><a href="https://www.youtube.com/watch?v=jLmibL5oGCo" target="_blank" rel="noopener">▶ 工業簿記【原価と非原価】入門</a> <span class="llen">⏱ 24:32</span> <span class="lbadge f">無料</span></div>
+<div class="lgoal"><b>🎯 この回のゴール</b><span><b>原価(製造原価+販売費+一般管理費)</b>と<b>非原価(営業外費用・特別損失など)</b>を区別でき、「製造原価に入れてよいか」を判断できる。</span></div>
+<h4>📖 用語ミニ辞典</h4>
+<dl class="ldict"><dt>製造原価</dt><dd>製品を作るためにかかった原価。</dd><dt>総原価</dt><dd>製造原価+販売費+一般管理費。</dd><dt>非原価項目</dt><dd>原価計算に含めないもの。経営目的に関係しないもの・異常なもの・財務活動のコスト・税金。</dd><dt>異常な状態を原因とするもの</dt><dd>火災・異常な仕損・大幅な減損など。正常な製造活動のコストではない。</dd></dl>
+<h4>🧭 講義の流れ(この回で扱う順番)</h4>
+<ol class="steps"><li>原価とは「経営目的(製品の製造・販売)のために消費した価値」</li><li>製造原価・販売費・一般管理費 = 総原価</li><li>非原価の4類型:経営目的に関係しない/異常/税金/利益処分的なもの</li><li>判定の練習</li></ol>
+<h4>💡 なぜ?(理屈)</h4>
+<p>原価は製品の値段を決めたり、業績を管理したりするための数字。そこに火災損失や支払利息が混ざると「この製品を作るのにいくらかかったか」が歪みます。だから<b>正常な製造・販売活動に関係しないものは、原価から除く</b>のです。工業簿記の問題で「これは製造原価に含めない」という資料が出たら、この回の判定基準を当てはめます。</p>
+<h4>✍️ 仕訳・計算の型</h4>
 <table class="tbl">
-<tr><th></th><th>等級別</th><th>組別</th></tr>
-<tr><td>対象</td><td>同じ製品のサイズ・品質違い(A級・B級…)</td><td>種類の違う製品(A製品・B製品…)</td></tr>
-<tr><td>考え方</td><td><b>等価係数</b>で換算して一括計算→配分</td><td>組ごとに<b>指図書</b>を作り、個別原価の要領で総合原価</td></tr>
+<tr><th>分類</th><th>例</th><th>扱い</th></tr>
+<tr><td>製造原価</td><td>材料・工員の賃金・工場の電力料・工場建物の減価償却費</td><td>製品原価</td></tr>
+<tr><td>販売費</td><td>広告宣伝費・販売員給料・発送費</td><td>総原価(製造原価ではない)</td></tr>
+<tr><td>一般管理費</td><td>本社の役員報酬・本社建物の減価償却費</td><td>総原価(製造原価ではない)</td></tr>
+<tr><td>非原価(経営目的外)</td><td>投資不動産の減価償却費・寄付金</td><td>原価にしない</td></tr>
+<tr><td>非原価(異常)</td><td>火災損失・異常な仕損・大規模なストライキ中の賃金</td><td>原価にしない</td></tr>
+<tr><td>非原価(財務・税金)</td><td>支払利息・法人税等</td><td>原価にしない</td></tr>
 </table>
+<h4>📝 例題(問題→手順→計算式→答え→なぜ?)</h4>
 <div class="example">
-<div class="ex-head"><span class="ex-tag">例題</span><b>等価係数による原価配分</b></div>
+<div class="ex-head"><span class="ex-tag">例題</span><b>製造原価の判定</b></div>
 <div class="ex-body">
-<p class="ex-q">A等級(係数2)100個、B等級(係数1)200個完成。当期完成品総合原価は30,000円。</p>
+<p class="ex-q">次のうち製造原価に含めるものを選べ。①工場の機械の減価償却費 ②本社営業部の電話代 ③借入金の支払利息 ④正常な範囲の仕損費 ⑤工場の火災による損失 ⑥工場で使う消耗品</p>
 <details class="ansbox"><summary>解答・解説を見る</summary>
 <div class="ansbox-body">
-<ol class="ex-step">
-<li>換算総量=100×2+200×1=<b>400</b>。</li>
-<li>1換算量あたり原価=30,000÷400=<b>75円</b>。</li>
-<li>A等級単価=75×2=<b>150円</b>(計15,000円)・B等級=75円(計15,000円)。合計30,000 ✓</li>
-</ol>
-<p class="ex-why"><b>なぜ?</b>1個ずつの原価が違う(素材が2倍使えるなど)サイズ違いを、係数で「同じ物差し」に揃えてから割る。組別は種類が違うのでそもそも一緒に計算できない——対象の違いを言えると理論問題は終わり。</p>
+<p class="ex-lbl">① 手順</p>
+<ol class="ex-step"><li>工場で正常な製造活動のために使ったか?</li><li>本社・営業=販売費・一般管理費</li><li>財務・異常=非原価</li></ol>
+<p class="ex-lbl">③ 答え</p>
+<p class="ex-ans">製造原価:<b>①④⑥</b>/②は販売費・一般管理費(総原価)/③⑤は非原価</p>
+<p class="ex-why"><b>④ なぜ?</b> 正常な仕損費は「製品を作るうえで避けられないコスト」なので製造原価。火災は異常なので非原価。同じ「損」でも正常か異常かで扱いが真逆になります(第23回で発展)。</p>
 </div>
 </details>
 </div>
 </div>
+<h4>🚫 ひっかけ・よくあるミス</h4>
+<div class="warn"><ul class="ltrap"><li>販売費・一般管理費を製造原価に含める。</li><li>正常な仕損費まで非原価にする。</li><li>支払利息を製造間接費にする → 財務費用で<b>非原価</b>。</li></ul></div>
+<div class="lsum"><b>📌 3行まとめ</b><ol><li>総原価=製造原価+販売費+一般管理費</li><li>異常・財務・税金・経営目的外は非原価</li><li>正常な仕損は原価</li></ol></div>
+<p class="lnext">➡ <b>次回へ</b>:第4・5回で材料費(基礎②③)。 　🔗 関連:<a href="ko-boki-1.html">工業簿記①</a></p>
+<label class="lchk"><input type="checkbox" data-lid="ko-kl-03"> この回を復習した(チェックはこの端末に保存)</label>
 </div>
 
-<div class="card acc" id="k14">
-<div class="cardhead"><h3>第23〜25回 原価と非原価(発展)と財務諸表 — 製造原価報告書を完全に</h3><span class="freq s2">頻出★★</span></div>
-<div class="formula">材料費300,000+労務費200,000+経費100,000=<b>当期総製造費用600,000</b><br>+期首仕掛品原価50,000−期末仕掛品原価80,000=<b>当期製品製造原価570,000</b><br>+期首製品棚卸高30,000−期末製品棚卸高50,000=<b>当期売上原価550,000</b></div>
-<ul>
-<li>製造原価報告書は「材料費・労務費・経費→当期総製造費用→当期製品製造原価」まで、損益計算書は「当期製品製造原価→売上原価」から始まる。<b>2表の連結点は「当期製品製造原価」</b>。</li>
-<li>作成問題のチェック:①期末仕掛品の行がBS(棚卸資産)に入る②売上原価がPL③順番を間違えない(先に総製造費用)。</li>
-<li>第23回の発展:法律・契約・税法の目的額は非原価(例:圧縮記帳による帳簿価額、租税特別措置に基づく引当金)。</li>
-</ul>
-<p>練習問題 → <a href="ko-boki-3.html">工業簿記③</a>・模試の第3問。</p>
-</div>
-
-<div class="card acc" id="k15">
-<div class="cardhead"><h3>第26〜28回 標準原価計算 — シュラッター図・シングル/パーシャル・予算</h3><span class="freq s3">頻出★★★</span></div>
-<h4>シュラッター図(第26回)</h4>
-<div class="formula">材料費差異を4隅で分解:<br>①実際数量×実際価格<br>②実際数量×<b>標準価格</b>(←比較基準の中心)<br>③標準数量×標準価格<br><b>価格差異=①−②=実際数量×(実際価格−標準価格)</b><br><b>数量差異=②−③=(実際数量−標準数量)×標準価格</b><br>不利差異(実際のほうが高い/多い)=借方・有利=貸方</div>
+<div class="card acc lec ind" id="kl-04">
+<div class="cardhead"><h3><span class="lno">第4・5回</span> 材料費(前半・後半/基礎②③) — 購入原価・消費数量・消費価格・予定消費価格</h3><span class="freq s3">頻出★★★</span></div>
+<div class="lmeta"><a href="https://www.youtube.com/watch?v=_g5rNt2lzu4" target="_blank" rel="noopener">▶ 工業簿記②【材料費(前半)】棚卸計算法など</a> <span class="llen">⏱ 42:19</span> <span class="lbadge f">無料</span><br><a href="https://www.youtube.com/watch?v=IT45cn93S4o" target="_blank" rel="noopener">▶ 工業簿記③【材料費(後半)】材料消費価格の計算</a> <span class="llen">⏱ 1:08:23</span> <span class="lbadge f">無料</span></div>
+<div class="lgoal"><b>🎯 この回のゴール</b><span>材料の<b>購入原価(購入代価+材料副費)</b>、消費数量の把握(継続記録法・棚卸計算法)、消費価格(先入先出法・平均法)、<b>予定消費価格と材料消費価格差異</b>を計算・仕訳できる。</span></div>
+<h4>📖 用語ミニ辞典</h4>
+<dl class="ldict"><dt>材料副費</dt><dd>材料の購入にかかった付随費用(引取運賃・保険料・検収費など)。購入原価に含める。</dd><dt>継続記録法</dt><dd>受入・払出のつど材料元帳に数量を記録する方法。帳簿上の月末在庫がわかり、棚卸減耗も把握できる。</dd><dt>棚卸計算法</dt><dd>払出を記録せず、月初+購入−月末実地棚卸=消費量とする方法。減耗が消費に紛れる。</dd><dt>予定消費価格</dt><dd>あらかじめ決めた単価で消費額を計算する方法。計算が早く、価格変動の影響を除ける。</dd><dt>材料消費価格差異</dt><dd>予定消費額と実際消費額の差。予定>実際=有利(貸方差異)、予定<実際=不利(借方差異)。</dd><dt>棚卸減耗費</dt><dd>帳簿数量と実地数量の差。正常なら<b>製造間接費</b>(間接経費)。</dd></dl>
+<h4>🧭 講義の流れ(この回で扱う順番)</h4>
+<ol class="steps"><li>前半:材料の種類(主要材料・買入部品・補助材料・工場消耗品・消耗工具器具備品)</li><li>前半:購入原価=購入代価+材料副費</li><li>前半:消費数量の把握(継続記録法と棚卸計算法)、棚卸減耗</li><li>後半:消費価格(先入先出法・移動平均法・総平均法)</li><li>後半:予定消費価格による消費額の計算と、材料消費価格差異</li><li>後半:差異の月次での繰越と、会計年度末に売上原価へ</li></ol>
+<h4>💡 なぜ?(理屈)</h4>
+<p>予定消費価格を使う理由は2つ。①実際の単価は月末まで確定しない(総平均法など)ので、月中に製品原価を計算できない ②材料の値上がり・値下がりという「工場の努力と無関係な要因」で製品原価がぶれるのを防ぐ。差異は「価格の予想が外れた分」として別に集計し、年度末に売上原価で調整します。</p>
+<h4>✍️ 仕訳・計算の型</h4>
+<div class="formula">購入原価 = 購入代価 + 材料副費<br>材料消費価格差異 = 予定消費額 − 実際消費額(+なら有利・−なら不利)</div>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">材料</td><td class="amt">¥206,000</td><td class="credt">買掛金</td><td class="amt">¥200,000</td></tr>
+<tr><td class="dept"></td><td class="amt"></td><td class="credt">現金</td><td class="amt">¥6,000</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">材料1,000kg@200円を掛で購入、引取運賃6,000円を現金払い</td></tr>
+</table>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">仕掛品</td><td class="amt">¥168,000</td><td class="credt">材料</td><td class="amt">¥189,000</td></tr>
+<tr><td class="dept">製造間接費</td><td class="amt">¥21,000</td><td class="credt"></td><td class="amt"></td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">予定消費価格@210円で消費(直接800kg・間接100kg)</td></tr>
+</table>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">材料</td><td class="amt">¥3,800</td><td class="credt">材料消費価格差異</td><td class="amt">¥3,800</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">実際消費額185,200円 → 予定189,000円との差3,800円は有利差異</td></tr>
+</table>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">製造間接費</td><td class="amt">¥2,060</td><td class="credt">材料</td><td class="amt">¥2,060</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">棚卸減耗(10kg×@206)は製造間接費へ</td></tr>
+</table>
+<h4>📝 例題(問題→手順→計算式→答え→なぜ?)</h4>
 <div class="example">
-<div class="ex-head"><span class="ex-tag">例題</span><b>差異の計算と仕訳</b></div>
+<div class="ex-head"><span class="ex-tag">例題</span><b>先入先出法と予定消費価格</b></div>
 <div class="ex-body">
-<p class="ex-q">標準消費量2kg/個×標準価格500円/kg。実際生産量100個に対し実際消費210kg・実際価格480円。</p>
+<p class="ex-q">月初材料200kg@205円。当月購入1,000kg@200円(引取運賃6,000円)。当月消費900kg(うち直接800kg)。月末の帳簿残300kg・実地290kg。①実際消費額(先入先出法) ②予定消費価格@210円のときの差異 ③棚卸減耗費は?</p>
 <details class="ansbox"><summary>解答・解説を見る</summary>
 <div class="ansbox-body">
-<ol class="ex-step">
-<li>標準消費量=2×100=200kg。</li>
-<li>価格差異=210×(480−500)=−4,200 → <b>4,200円 有利(貸方)</b>。</li>
-<li>数量差異=(210−200)×500=<b>5,000円 不利(借方)</b>。</li>
-<li>仕訳(消費時・パーシャルプラン):(借)製造100,000・材料費数量差異5,000/(貸)材料105,000・材料費価格差異4,200。</li>
-</ol>
-<p class="ex-why"><b>なぜ標準価格で比較?</b>価格は購買部門・数量は製造部門の責任。責任ごとに分けないと誰が直すべきか決まらない——差異分析は「管理のための分解」であって計算の目的ではない、が理論の核心。</p>
+<p class="ex-lbl">① 手順</p>
+<ol class="ex-step"><li>購入単価=(200,000+6,000)÷1,000=206</li><li>先入先出:月初200kgを先に、残り700kgを@206</li><li>予定消費額=900×210</li><li>減耗=10kg×月末単価@206</li></ol>
+<p class="ex-lbl">② 計算式</p>
+<div class="formula">①200×205+700×206=41,000+144,200=185,200 ②900×210=189,000 → 189,000−185,200=3,800(有利) ③10×206=2,060</div>
+<p class="ex-lbl">③ 答え</p>
+<p class="ex-ans">①185,200円 ②材料消費価格差異3,800円(有利・貸方差異) ③棚卸減耗費2,060円(製造間接費)</p>
+<p class="ex-why"><b>④ なぜ?</b> 有利・不利の判定は「予定より安く済んだか?」。予定189,000円に対し実際185,200円で済んだので有利。仕訳では差異が<b>貸方</b>に出ます(借方差異=不利、貸方差異=有利)。</p>
 </div>
 </details>
 </div>
 </div>
-<h4>シングル・プランとパーシャル・プラン(第27回)</h4>
+<h4>🚫 ひっかけ・よくあるミス</h4>
+<div class="warn"><ul class="ltrap"><li>材料副費を購入原価に含め忘れる。</li><li>有利差異を借方に書く → 有利は<b>貸方差異</b>。</li><li>棚卸減耗費を直接材料費にする → <b>製造間接費</b>。</li><li>補助材料・工場消耗品を直接材料費にする → 間接材料費。</li></ul></div>
+<div class="lsum"><b>📌 3行まとめ</b><ol><li>購入原価=代価+副費</li><li>予定消費額−実際消費額=差異(+有利/−不利)</li><li>棚卸減耗費は製造間接費</li></ol></div>
+<p class="lnext">➡ <b>次回へ</b>:第6・7回で労務費(基礎④⑤)。 　🔗 関連:<a href="ko-boki-1.html">工業簿記①</a></p>
+<label class="lchk"><input type="checkbox" data-lid="ko-kl-04"> この回を復習した(チェックはこの端末に保存)</label>
+</div>
+
+<div class="card acc lec ind" id="kl-06">
+<div class="cardhead"><h3><span class="lno">第6・7回</span> 労務費(前半・後半/基礎④⑤) — 直接工と間接工・要支払額・予定消費賃率</h3><span class="freq s3">頻出★★★</span></div>
+<div class="lmeta"><a href="https://www.youtube.com/watch?v=swF6EpVrPqI" target="_blank" rel="noopener">▶ 工業簿記④【労務費(前半)】</a> <span class="llen">⏱ 49:41</span> <span class="lbadge f">無料</span><br><a href="https://www.youtube.com/watch?v=1zed6qhorvU" target="_blank" rel="noopener">▶ 工業簿記⑤【労務費(後半)】予定消費賃率</a> <span class="llen">⏱ 27:53</span> <span class="lbadge f">無料</span></div>
+<div class="lgoal"><b>🎯 この回のゴール</b><span>直接工の作業時間を<b>直接作業/間接作業/手待</b>に分けて直接・間接労務費を計算し、間接工は<b>要支払額</b>で、直接工は<b>予定消費賃率</b>で計算して<b>賃率差異</b>を出せる。</span></div>
+<h4>📖 用語ミニ辞典</h4>
+<dl class="ldict"><dt>直接工</dt><dd>製品の加工を行う工員。直接作業時間分=直接労務費、間接作業・手待時間分=間接労務費。</dd><dt>間接工</dt><dd>修理工・運搬工など。賃金は全額間接労務費。</dd><dt>手待時間</dt><dd>材料待ち・機械故障などで作業できなかった時間。工員の責任ではないので賃金は払うが間接労務費。</dd><dt>要支払額</dt><dd>当月支払額−前月未払額+当月未払額。給与計算期間と原価計算期間のズレを調整した当月の消費額。</dd><dt>予定消費賃率</dt><dd>あらかじめ決めた1時間あたり賃率。予定賃率×実際作業時間で消費額を計算。</dd><dt>賃率差異</dt><dd>予定消費額と実際消費額(要支払額)の差。</dd></dl>
+<h4>🧭 講義の流れ(この回で扱う順番)</h4>
+<ol class="steps"><li>前半:賃金の支払(給与計算期間:例 前月21日〜当月20日)と消費(原価計算期間:1日〜末日)のズレ</li><li>前半:要支払額=当月支払−前月未払+当月未払</li><li>前半:直接工の就業時間の内訳(直接作業・間接作業・手待)</li><li>前半:間接工・事務員の給料は間接労務費</li><li>後半:予定消費賃率による消費額の計算</li><li>後半:賃率差異の計算と仕訳(有利・不利)</li></ol>
+<h4>💡 なぜ?(理屈)</h4>
+<p>給料日の都合で、支払いの対象期間(前月21日〜当月20日)と原価計算の期間(1日〜末日)がズレます。原価計算で知りたいのは「<b>当月1日〜末日に働いた分の賃金</b>」。だから当月支払額から「前月分(前月未払)」を引き、「当月分だがまだ払っていない(当月未払)」を足す——これが要支払額です。</p>
+<h4>✍️ 仕訳・計算の型</h4>
+<div class="formula">要支払額(実際消費額)= 当月支払額 − 前月未払額 + 当月未払額<br>直接労務費 = 予定賃率 × 直接作業時間 / 間接労務費 = 予定賃率 ×(間接作業+手待時間)</div>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">賃金</td><td class="amt">¥900,000</td><td class="credt">預り金</td><td class="amt">¥90,000</td></tr>
+<tr><td class="dept"></td><td class="amt"></td><td class="credt">現金</td><td class="amt">¥810,000</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">賃金の支払(所得税・社会保険料90,000円を控除)</td></tr>
+</table>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">賃金</td><td class="amt">¥120,000</td><td class="credt">未払賃金</td><td class="amt">¥120,000</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">前月末の未払は月初に再振替(未払賃金→賃金)</td></tr>
+</table>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">仕掛品</td><td class="amt">¥800,000</td><td class="credt">賃金</td><td class="amt">¥910,000</td></tr>
+<tr><td class="dept">製造間接費</td><td class="amt">¥110,000</td><td class="credt"></td><td class="amt"></td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">予定賃率@1,000円:直接作業800h・間接作業100h・手待10h</td></tr>
+</table>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">賃率差異</td><td class="amt">¥20,000</td><td class="credt">賃金</td><td class="amt">¥20,000</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">実際消費額930,000円との差20,000円は不利差異</td></tr>
+</table>
+<h4>📝 例題(問題→手順→計算式→答え→なぜ?)</h4>
+<div class="example">
+<div class="ex-head"><span class="ex-tag">例題</span><b>要支払額と賃率差異</b></div>
+<div class="ex-body">
+<p class="ex-q">直接工:当月支払900,000円、前月未払120,000円、当月未払150,000円。作業時間は直接作業800h・間接作業100h・手待10h。予定消費賃率@1,000円。間接工:当月支払200,000円、前月未払30,000円、当月未払40,000円。①直接労務費 ②間接労務費 ③賃率差異は?</p>
+<details class="ansbox"><summary>解答・解説を見る</summary>
+<div class="ansbox-body">
+<p class="ex-lbl">① 手順</p>
+<ol class="ex-step"><li>直接工の要支払額=900,000−120,000+150,000</li><li>直接労務費=@1,000×800h</li><li>間接労務費=直接工の(100+10)h×@1,000+間接工の要支払額</li><li>賃率差異=予定(910h×1,000)−実際</li></ol>
+<p class="ex-lbl">② 計算式</p>
+<div class="formula">直接工実際930,000/①800,000/②110,000+(200,000−30,000+40,000)=110,000+210,000=320,000/③910,000−930,000=−20,000</div>
+<p class="ex-lbl">③ 答え</p>
+<p class="ex-ans">①直接労務費800,000円 ②間接労務費320,000円 ③賃率差異20,000円(不利・借方差異)</p>
+<p class="ex-why"><b>④ なぜ?</b> 手待時間は工員の責任ではない時間なので賃金は払いますが、特定の製品のための作業ではないので<b>間接労務費</b>。間接工には予定賃率を使わず、要支払額をそのまま間接労務費にするのが一般的です。</p>
+</div>
+</details>
+</div>
+</div>
+<h4>🚫 ひっかけ・よくあるミス</h4>
+<div class="warn"><ul class="ltrap"><li>手待時間を直接労務費にする → <b>間接労務費</b>。</li><li>要支払額で前月未払を足し、当月未払を引く(符号が逆)。</li><li>予定賃率に就業時間ではなく支払対象時間を掛ける。</li><li>不利差異を貸方に書く。</li></ul></div>
+<div class="lsum"><b>📌 3行まとめ</b><ol><li>要支払額=支払−前月未払+当月未払</li><li>直接作業だけが直接労務費</li><li>予定−実際=賃率差異(−なら不利)</li></ol></div>
+<p class="lnext">➡ <b>次回へ</b>:第8回で経費(基礎⑥)。 　🔗 関連:<a href="ko-boki-1.html">工業簿記①</a></p>
+<label class="lchk"><input type="checkbox" data-lid="ko-kl-06"> この回を復習した(チェックはこの端末に保存)</label>
+</div>
+
+<div class="card acc lec ind" id="kl-08">
+<div class="cardhead"><h3><span class="lno">第8回</span> 経費(基礎⑥) — 支払経費・月割経費・測定経費・発生経費</h3><span class="freq s2">頻出★★</span></div>
+<div class="lmeta"><a href="https://www.youtube.com/watch?v=QX8mRZlDujA" target="_blank" rel="noopener">▶ 工業簿記⑥【経費】</a> <span class="llen">⏱ 48:43</span> <span class="lbadge f">無料</span></div>
+<div class="lgoal"><b>🎯 この回のゴール</b><span>経費を<b>消費額の測り方</b>で4つに分けて当月消費額を出し、<b>直接経費(外注加工賃・特許権使用料)</b>とそれ以外(製造間接費)に振り分けられる。</span></div>
+<h4>📖 用語ミニ辞典</h4>
+<dl class="ldict"><dt>支払経費</dt><dd>支払額をもとに消費額を計算(修繕費・旅費交通費など)。前払・未払を調整。</dd><dt>月割経費</dt><dd>年額や数か月分を月割りする(減価償却費・保険料・賃借料)。</dd><dt>測定経費</dt><dd>メーターで測った消費量で計算(電力料・ガス代・水道料)。支払額ではなく<b>測定額</b>。</dd><dt>発生経費</dt><dd>発生額をそのまま消費額とする(棚卸減耗費)。</dd><dt>直接経費</dt><dd>外注加工賃・特許権使用料。特定製品にかかったことが明らか → 仕掛品へ。</dd></dl>
+<h4>🧭 講義の流れ(この回で扱う順番)</h4>
+<ol class="steps"><li>経費とは材料費・労務費以外のすべて</li><li>直接経費は外注加工賃・特許権使用料(基本この2つ)</li><li>消費額の測り方による4分類</li><li>支払経費の前払・未払調整(再振替の発想)</li><li>仕訳:直接経費は仕掛品、間接経費は製造間接費</li></ol>
+<h4>💡 なぜ?(理屈)</h4>
+<p>電力料の請求書の金額(支払額)は、検針日のズレで当月分とぴったり合いません。原価計算では「当月の製造に使った分」を知りたいので、メーターで測った<b>当月の消費量</b>から計算します(測定経費)。同じ発想で、年払いの保険料は12で割り(月割経費)、支払経費は前払・未払を調整します。</p>
+<h4>✍️ 仕訳・計算の型</h4>
 <table class="tbl">
-<tr><th>方式</th><th>内容</th><th>2級試験での扱い</th></tr>
-<tr><td>シングル・プラン</td><td>材料・労務・製品すべて<b>標準原価で</b>帳簿を回す(実際との差異は勘定で拾う)</td><td>仕訳の全体像を理解する程度</td></tr>
-<tr><td>パーシャル・プラン</td><td>標準原価の<b>部分適用</b>(例:材料費だけ標準)</td><td>仕訳問題の本命</td></tr>
+<tr><th>分類</th><th>例</th><th>当月消費額の計算</th></tr>
+<tr><td>支払経費</td><td>修繕料・旅費交通費・通信費</td><td>当月支払 − 前月未払 + 当月未払(前払は逆)</td></tr>
+<tr><td>月割経費</td><td>減価償却費・保険料・賃借料</td><td>年額 ÷ 12</td></tr>
+<tr><td>測定経費</td><td>電力料・ガス代・水道料</td><td>当月の測定額</td></tr>
+<tr><td>発生経費</td><td>棚卸減耗費</td><td>当月発生額</td></tr>
 </table>
-<h4>固定予算と変動予算(第28回)</h4>
-<p><b>固定予算</b>=操業度を1本に決めた予算(実際操業度がずれると評価不能)。<b>変動予算</b>=複数の操業度段階で予算を組む(実際操業度に合わせて評価できる)。実際操業度800時間に対し固定予算が1,000時間ぶんなら「予算と実際が比べられない」——だから変動予算(または操業度差異の分析)が必要、という理屈。</p>
-</div>
-
-<div class="card acc" id="k16">
-<div class="cardhead"><h3>第29〜31回 CVP分析 — 貢献利益の発想と公式を全部数字で</h3><span class="freq s3">頻出★★★</span></div>
-<div class="formula">売上高 = 固定費 + 変動費 + 利益<br>限界利益(貢献利益)= 売上高 − 変動費/限界利益率 = 限界利益 ÷ 売上高<br>損益分岐売上高 = 固定費 ÷ 限界利益率/損益分岐販売量 = 固定費 ÷ 1個あたり限界利益<br>必要売上高 = (固定費 + 目標利益) ÷ 限界利益率/安全余裕率 = (売上高 − 損益分岐売上高) ÷ 売上高</div>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">仕掛品</td><td class="amt">¥50,000</td><td class="credt">経費</td><td class="amt">¥190,060</td></tr>
+<tr><td class="dept">製造間接費</td><td class="amt">¥140,060</td><td class="credt"></td><td class="amt"></td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">外注加工賃50,000(直接)/減価償却費100,000・電力料38,000・棚卸減耗費2,060(間接)</td></tr>
+</table>
+<div class="tip">💡 問題によっては「外注加工賃」「減価償却費」など個別の経費勘定から振り替える形もあります。勘定科目の指示に従いましょう。</div>
+<h4>📝 例題(問題→手順→計算式→答え→なぜ?)</h4>
 <div class="example">
-<div class="ex-head"><span class="ex-tag">例題</span><b>貢献利益計算書から損益分岐点まで</b></div>
+<div class="ex-head"><span class="ex-tag">例題</span><b>4分類で当月消費額</b></div>
 <div class="ex-body">
-<p class="ex-q">売上高1,000,000円・変動費600,000円・固定費300,000円。</p>
+<p class="ex-q">①工場建物の減価償却費 年額1,200,000円 ②電力料:当月支払額35,000円、当月測定額38,000円 ③修繕料:当月支払額60,000円、前月未払10,000円、当月未払15,000円 ④外注加工賃 当月50,000円 ⑤材料の棚卸減耗費2,060円。直接経費と製造間接費(間接経費)はそれぞれいくら?</p>
 <details class="ansbox"><summary>解答・解説を見る</summary>
 <div class="ansbox-body">
-<ol class="ex-step">
-<li>限界利益=1,000,000−600,000=<b>400,000円</b>(率40%)。営業利益=400,000−300,000=<b>100,000円</b>。</li>
-<li>損益分岐売上高=300,000÷0.4=<b>750,000円</b>。</li>
-<li>安全余裕率=(1,000,000−750,000)÷1,000,000=<b>25%</b>。</li>
-<li>目標利益200,000円に必要な売上=(300,000+200,000)÷0.4=<b>1,250,000円</b>。</li>
-</ol>
-<p class="ex-why"><b>なぜ?</b>「1円売るごとに固定費回収に回せるお金=限界利益」。固定費を回収しきれた点が損益分岐点、その先が利益。<b>公式は全部この1発想から組み立てられる</b>——覚えるのではなく導ける状態にするのが講義の狙い。</p>
+<p class="ex-lbl">① 手順</p>
+<ol class="ex-step"><li>月割:1,200,000÷12</li><li>測定:測定額38,000を使う</li><li>支払:60,000−10,000+15,000</li><li>外注加工賃は直接経費</li></ol>
+<p class="ex-lbl">② 計算式</p>
+<div class="formula">①100,000 ②38,000 ③65,000 ⑤2,060 → 間接経費=100,000+38,000+65,000+2,060=205,060</div>
+<p class="ex-lbl">③ 答え</p>
+<p class="ex-ans">直接経費50,000円/間接経費205,060円</p>
+<p class="ex-why"><b>④ なぜ?</b> 電力料は支払額35,000円ではなく<b>測定額38,000円</b>。この「支払額と測定額の両方が書いてある」資料が定番のひっかけです。</p>
 </div>
 </details>
 </div>
 </div>
-<h4>感度分析(第30回)と高低点法(第31回)</h4>
+<h4>🚫 ひっかけ・よくあるミス</h4>
+<div class="warn"><ul class="ltrap"><li>測定経費に支払額を使う。</li><li>外注加工賃を製造間接費にする → <b>直接経費</b>。</li><li>月割経費を年額のまま計上する。</li></ul></div>
+<div class="lsum"><b>📌 3行まとめ</b><ol><li>直接経費=外注加工賃・特許権使用料</li><li>測定経費は測定額、月割経費は÷12</li><li>支払経費は未払・前払を調整</li></ol></div>
+<p class="lnext">➡ <b>次回へ</b>:第9・10回で製造間接費(基礎⑦⑧)。 　🔗 関連:<a href="ko-boki-1.html">工業簿記①</a></p>
+<label class="lchk"><input type="checkbox" data-lid="ko-kl-08"> この回を復習した(チェックはこの端末に保存)</label>
+</div>
+
+<div class="card acc lec ind" id="kl-09">
+<div class="cardhead"><h3><span class="lno">第9・10回</span> 製造間接費(前半・後半/基礎⑦⑧) — 予定配賦と差異分析(予算差異・操業度差異)</h3><span class="freq s3">第4・5問頻出</span></div>
+<div class="lmeta"><a href="https://www.youtube.com/watch?v=SnzjW3L3RqQ" target="_blank" rel="noopener">▶ 工業簿記⑦【製造間接費(前半)】製造間接費の入門</a> <span class="llen">⏱ 46:58</span> <span class="lbadge f">無料</span><br><a href="https://www.youtube.com/watch?v=RpdwqZqX3jA" target="_blank" rel="noopener">▶ 工業簿記⑧【製造間接費(後半)】配賦差異の分析</a> <span class="llen">⏱ 41:28</span> <span class="lbadge f">無料</span></div>
+<div class="lgoal"><b>🎯 この回のゴール</b><span><b>予定配賦率</b>を作って予定配賦し、製造間接費配賦差異を<b>予算差異と操業度差異</b>に分析できる(公式法変動予算・固定予算)。差異分析の図を描ける。</span></div>
+<h4>📖 用語ミニ辞典</h4>
+<dl class="ldict"><dt>予定配賦率</dt><dd>年間の製造間接費予算 ÷ 年間の基準操業度(直接作業時間など)。</dd><dt>基準操業度</dt><dd>予定配賦率を決めるときの操業度(正常に操業した場合の作業時間など)。</dd><dt>公式法変動予算</dt><dd>製造間接費を変動費と固定費に分け、予算=変動費率×操業度+固定費 とする方法。</dd><dt>予算許容額</dt><dd>実際操業度における予算額(変動費率×実際操業度+固定費予算)。</dd><dt>予算差異</dt><dd>予算許容額−実際発生額。お金の使いすぎ・節約を示す。</dd><dt>操業度差異</dt><dd>固定費率×(実際操業度−基準操業度)。設備を十分に使えたかを示す。</dd></dl>
+<h4>🧭 講義の流れ(この回で扱う順番)</h4>
+<ol class="steps"><li>前半:実際配賦の問題点(月末まで待つ・月によって単価がぶれる)</li><li>前半:予定配賦率と予定配賦額</li><li>前半:製造間接費配賦差異の計算と仕訳</li><li>後半:公式法変動予算の差異分析(予算差異・操業度差異)</li><li>後半:差異分析の図(横軸=操業度、縦軸=金額)</li><li>後半:固定予算の場合</li></ol>
+<h4>💡 なぜ?(理屈)</h4>
+<p>製造間接費は月によって発生額も操業度も変わるので、実際額で配賦すると<b>同じ製品なのに月によって原価が違う</b>ことになります。そこで年間の予算と操業度から1時間あたりの予定配賦率を決め、毎月それで配賦する。予定と実際のズレ(配賦差異)を「お金を使いすぎた(予算差異)」と「設備を遊ばせた(操業度差異)」に分けると、どこに問題があったかがわかる——これが差異分析です。</p>
+<h4>✍️ 仕訳・計算の型</h4>
+<div class="formula">予定配賦率 = 製造間接費予算 ÷ 基準操業度<br>配賦差異 = 予定配賦額 − 実際発生額<br>予算差異 = 予算許容額 − 実際発生額 = (変動費率×実際操業度+固定費予算)− 実際発生額<br>操業度差異 = 固定費率 ×(実際操業度 − 基準操業度)</div>
+<p>例:変動費率@400円、固定費予算月400,000円、基準操業度月1,000h(→固定費率@400、予定配賦率@800)。実際操業度900h、実際発生額770,000円。</p>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">仕掛品</td><td class="amt">¥720,000</td><td class="credt">製造間接費</td><td class="amt">¥720,000</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">予定配賦:@800×900h</td></tr>
+</table>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">製造間接費配賦差異</td><td class="amt">¥50,000</td><td class="credt">製造間接費</td><td class="amt">¥50,000</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">配賦差異:720,000−770,000=−50,000(不利)</td></tr>
+</table>
 <table class="tbl">
-<tr><th>変化</th><th>損益分岐点は?</th></tr>
-<tr><td>固定費が増える</td><td>上がる(分子増)</td></tr>
-<tr><td>単価が上がる</td><td>下がる(限界利益率上昇)</td></tr>
-<tr><td>変動費率が上がる</td><td>上がる(限界利益率低下)</td></tr>
+<tr><th>差異</th><th>計算</th><th>結果</th></tr>
+<tr><td>予算差異</td><td>(400×900+400,000)−770,000 = 760,000−770,000</td><td><b>−10,000 不利</b></td></tr>
+<tr><td>操業度差異</td><td>400×(900−1,000)</td><td><b>−40,000 不利</b></td></tr>
+<tr><td>合計</td><td></td><td>−50,000(配賦差異と一致)</td></tr>
 </table>
-<p>高低点法:2期の実績から変動費率=(費用の増加額)÷(操業度の増加額)。例:操業度200時間で52,000円・600時間で84,000円 → 変動費率=(84,000−52,000)÷400=<b>80円</b>、固定費=52,000−80×200=<b>36,000円</b>。</p>
-</div>
-
-<div class="card acc" id="k17">
-<div class="cardhead"><h3>第32〜33回 直接原価計算 — 全部原価との利益差を数字で</h3><span class="freq s2">頻出★★</span></div>
+<h4>📝 例題(問題→手順→計算式→答え→なぜ?)</h4>
 <div class="example">
-<div class="ex-head"><span class="ex-tag">例題</span><b>2方式の利益を同じデータで比較</b></div>
+<div class="ex-head"><span class="ex-tag">例題</span><b>差異分析</b></div>
 <div class="ex-body">
-<p class="ex-q">当期生産1,000個・販売800個(期末在庫200個)。単価500円・変動製造費300円/個・固定製造間接費200,000円(1個あたり200円)。販売費はなし。</p>
+<p class="ex-q">年間の製造間接費予算:変動費6,000,000円・固定費9,600,000円、年間基準操業度24,000時間(公式法変動予算)。当月の実際直接作業時間1,800時間、実際発生額1,290,000円。予定配賦額・配賦差異・予算差異・操業度差異は?</p>
 <details class="ansbox"><summary>解答・解説を見る</summary>
 <div class="ansbox-body">
-<ol class="ex-step">
-<li><b>全部原価計算</b>:単位原価=300+200=<b>500円</b> → 売上400,000−売上原価800×500=<b>営業利益0円</b>。期末在庫=200×500=<b>100,000円</b>(うち固定費40,000が潜む)。</li>
-<li><b>直接原価計算</b>:限界利益=800×(500−300)=<b>160,000円</b> − 固定費200,000=<b>損失40,000円</b>。期末在庫=200×300=<b>60,000円</b>(変動費のみ)。</li>
-<li>利益差=0−(−40,000)=<b>40,000円</b>=期末在庫200個×固定費率200円 ✓ 在庫に潜った固定費ぶんだけ全部原価の利益が大きい。</li>
-</ol>
-<p class="ex-ans">全部原価:営業利益0円/直接原価:損失40,000円(差40,000円=在庫200個×200円)</p>
-<p class="ex-why"><b>なぜ?</b>全部原価は固定費を「売れたぶん+在庫に残ったぶん」に分配 → 売れ残った固定費は次期へ繰越 → 当期費用が減る → 利益が大きく出る。在庫が減った期は逆。期を越せば合計は同じ。<b>「直接原価計算は内部管理用、財務諸表には使えない」</b>はこの偏りが理由。</p>
+<p class="ex-lbl">① 手順</p>
+<ol class="ex-step"><li>変動費率=6,000,000÷24,000、固定費率=9,600,000÷24,000、予定配賦率=合計</li><li>月間基準操業度=24,000÷12、月間固定費予算=9,600,000÷12</li><li>予算許容額=変動費率×1,800+月間固定費予算</li><li>操業度差異=固定費率×(1,800−2,000)</li></ol>
+<p class="ex-lbl">② 計算式</p>
+<div class="formula">変動費率250・固定費率400・予定配賦率650/予定配賦額=650×1,800=1,170,000/配賦差異=1,170,000−1,290,000=−120,000/予算許容額=250×1,800+800,000=1,250,000 → 予算差異=−40,000/操業度差異=400×(−200)=−80,000</div>
+<p class="ex-lbl">③ 答え</p>
+<p class="ex-ans">予定配賦額1,170,000円/配賦差異120,000円(不利)/予算差異40,000円(不利)/操業度差異80,000円(不利)</p>
+<p class="ex-why"><b>④ なぜ?</b> 年間の数字は<b>月間に直してから</b>計算します(基準操業度2,000h・固定費800,000円)。予算差異+操業度差異=配賦差異になることで検算できます。</p>
 </div>
 </details>
 </div>
 </div>
+<h4>🚫 ひっかけ・よくあるミス</h4>
+<div class="warn"><ul class="ltrap"><li>年間予算を月間に直し忘れる。</li><li>操業度差異に予定配賦率(変動費込み)を掛ける → <b>固定費率</b>だけ。</li><li>予算差異で予算許容額ではなく固定予算全体と比べる(公式法なのに)。</li><li>有利・不利の符号を逆にする。</li></ul></div>
+<div class="lsum"><b>📌 3行まとめ</b><ol><li>予定配賦率=予算÷基準操業度</li><li>予算差異=予算許容額−実際</li><li>操業度差異=固定費率×(実際−基準)</li></ol></div>
+<p class="lnext">➡ <b>次回へ</b>:第11回で個別原価計算(基礎⑨)。 　🔗 関連:<a href="ko-boki-1.html">工業簿記①</a> / <a href="ko-boki-3.html">工業簿記③</a></p>
+<label class="lchk"><input type="checkbox" data-lid="ko-kl-09"> この回を復習した(チェックはこの端末に保存)</label>
 </div>
 
-<div class="card acc" id="k18">
-<div class="cardhead"><h3>第34〜35回 本社と工場の会計・販売費計算</h3><span class="freq s2">頻出★★</span></div>
-<h4>本社工場会計(第34回)</h4>
-<ul>
-<li>本社の帳簿では<b>工場勘定(資産)</b>、工場の帳簿では<b>本社勘定(資本)</b>——必ず対になる(残高は通常一致、差が出たら未達取引)。</li>
-<li>工場から本社へ製品を移す:工場帳簿(借)本社/(貸)製品、本社帳簿(借)製品/(貸)工場。</li>
-<li>本社が工場に利益を乗せて振替(利益計上振替)すると、期末に未実現利益を消す必要がある(内部利益=振替利益率×工場(本社)の期末製品在庫)。</li>
-</ul>
-<h4>販売費計算(第35回)</h4>
-<p>販売費の分類:受注費・販売促進費(広告)・荷送費・荷役費・売掛金回収費など。「どの費目がどの営業活動のためのものか」を分類できれば理論はOK。<b>製造間接費は販売費に入らない</b>(工場の原価)——この混同が唯一のひっかけ。</p>
+<div class="card acc lec ind" id="kl-11">
+<div class="cardhead"><h3><span class="lno">第11回</span> 個別原価計算(基礎⑨) — 製造指図書と原価計算表</h3><span class="freq s3">第4問頻出</span></div>
+<div class="lmeta"><a href="https://www.youtube.com/watch?v=8D2Op_lqWbA" target="_blank" rel="noopener">▶ 工業簿記⑨【個別原価計算】</a> <span class="llen">⏱ 54:40</span> <span class="lbadge f">無料</span></div>
+<div class="lgoal"><b>🎯 この回のゴール</b><span>製造指図書ごとの<b>原価計算表</b>を作り、各指図書の状態(<b>完成・引渡済/完成・未引渡/未完成</b>)から売上原価・製品・仕掛品を判定して勘定に記入できる。</span></div>
+<h4>📖 用語ミニ辞典</h4>
+<dl class="ldict"><dt>個別原価計算</dt><dd>顧客の注文ごとに製品を作る受注生産で使う原価計算(船・機械・家具など)。</dd><dt>製造指図書</dt><dd>注文ごとに発行される製造命令書。番号(#101など)ごとに原価を集計する。</dd><dt>原価計算表</dt><dd>指図書ごとに直接材料費・直接労務費・直接経費・製造間接費配賦額を集計した表。</dd><dt>指図書の状態</dt><dd>完成・引渡済=売上原価/完成・未引渡=製品/未完成=仕掛品。</dd></dl>
+<h4>🧭 講義の流れ(この回で扱う順番)</h4>
+<ol class="steps"><li>個別原価計算の流れ:直接費は指図書に賦課、製造間接費は配賦</li><li>原価計算表の作り方(前月繰越分も含める)</li><li>指図書の状態による振り分け</li><li>仕掛品勘定・製品勘定への記入</li><li>製造間接費の予定配賦との組合せ</li></ol>
+<h4>💡 なぜ?(理屈)</h4>
+<p>受注生産では「この注文の製品にいくらかかったか」が大事(見積・値決めに使う)なので、注文ごとに原価を集めます。月末に指図書の状態を見れば、その原価が今どこにあるか(工場の中=仕掛品、倉庫=製品、顧客のところ=売上原価)が決まる。<b>指図書=原価の住所</b>と考えると振り分けで迷いません。</p>
+<h4>✍️ 仕訳・計算の型</h4>
+<table class="tbl">
+<tr><th></th><th>#101</th><th>#102</th><th>#103</th><th>合計</th></tr>
+<tr><td>前月繰越</td><td>100,000</td><td>—</td><td>—</td><td>100,000</td></tr>
+<tr><td>直接材料費</td><td>50,000</td><td>120,000</td><td>60,000</td><td>230,000</td></tr>
+<tr><td>直接労務費</td><td>80,000</td><td>100,000</td><td>40,000</td><td>220,000</td></tr>
+<tr><td>製造間接費</td><td>40,000</td><td>50,000</td><td>20,000</td><td>110,000</td></tr>
+<tr><td><b>合計</b></td><td><b>270,000</b></td><td><b>270,000</b></td><td><b>120,000</b></td><td>660,000</td></tr>
+<tr><td>状態</td><td>完成・引渡済</td><td>完成・未引渡</td><td>未完成</td><td></td></tr>
+<tr><td>行き先</td><td>売上原価</td><td>製品</td><td>仕掛品(月末)</td><td></td></tr>
+</table>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">製品</td><td class="amt">¥540,000</td><td class="credt">仕掛品</td><td class="amt">¥540,000</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">完成:#101+#102</td></tr>
+</table>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">売上原価</td><td class="amt">¥270,000</td><td class="credt">製品</td><td class="amt">¥270,000</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">引渡:#101</td></tr>
+</table>
+<h4>📝 例題(問題→手順→計算式→答え→なぜ?)</h4>
+<div class="example">
+<div class="ex-head"><span class="ex-tag">例題</span><b>仕掛品勘定を埋める</b></div>
+<div class="ex-body">
+<p class="ex-q">上の原価計算表(#101は前月から製造中、当月完成・引渡済/#102は当月着手・完成・未引渡/#103は当月着手・未完成)について、仕掛品勘定の月初有高・当月製造費用・完成品原価・月末有高と、製品勘定の月末有高を答えよ(製品の月初有高はゼロ)。</p>
+<details class="ansbox"><summary>解答・解説を見る</summary>
+<div class="ansbox-body">
+<p class="ex-lbl">① 手順</p>
+<ol class="ex-step"><li>月初仕掛品=前月繰越の#101分</li><li>当月製造費用=直接材料+直接労務+製造間接費</li><li>完成品原価=#101+#102</li><li>月末仕掛品=#103</li><li>月末製品=#102</li></ol>
+<p class="ex-lbl">② 計算式</p>
+<div class="formula">月初100,000/当月230,000+220,000+110,000=560,000/完成270,000+270,000=540,000/月末仕掛品120,000(検算:100,000+560,000−540,000=120,000)/月末製品270,000</div>
+<p class="ex-lbl">③ 答え</p>
+<p class="ex-ans">月初仕掛品100,000円・当月製造費用560,000円・完成品原価540,000円・月末仕掛品120,000円・月末製品270,000円</p>
+<p class="ex-why"><b>④ なぜ?</b> 「前月から製造中」の指図書は前月繰越が<b>月初仕掛品</b>になります。仕掛品勘定のボックス(月初+当月=完成+月末)で検算できます。</p>
+</div>
+</details>
+</div>
+</div>
+<h4>🚫 ひっかけ・よくあるミス</h4>
+<div class="warn"><ul class="ltrap"><li>前月繰越分を当月製造費用に含める → <b>月初仕掛品</b>。</li><li>完成・未引渡を売上原価にする → <b>製品</b>。</li><li>製造間接費の実際額を配賦する(予定配賦の指示を見落とす)。</li></ul></div>
+<div class="lsum"><b>📌 3行まとめ</b><ol><li>指図書=原価の住所</li><li>完成引渡=売上原価/完成未引渡=製品/未完成=仕掛品</li><li>前月繰越は月初仕掛品</li></ol></div>
+<p class="lnext">➡ <b>次回へ</b>:第12回で個別原価計算の仕損。 　🔗 関連:<a href="ko-boki-1.html">工業簿記①</a></p>
+<label class="lchk"><input type="checkbox" data-lid="ko-kl-11"> この回を復習した(チェックはこの端末に保存)</label>
+</div>
+
+<div class="card acc lec ind" id="kl-12">
+<div class="cardhead"><h3><span class="lno">第12回</span> 個別原価計算の仕損 — 補修と代品製作、仕損費の計算</h3><span class="freq s2">頻出★★</span></div>
+<div class="lmeta"><a href="https://www.youtube.com/watch?v=J_9DAUr-mHw" target="_blank" rel="noopener">▶ 個別原価計算【仕損】</a> <span class="llen">⏱ 24:01</span> <span class="lbadge f">無料</span></div>
+<div class="lgoal"><b>🎯 この回のゴール</b><span>仕損が起きたときに<b>補修で直す場合</b>と<b>代わりを作り直す場合</b>の仕損費を計算し、仕損費を元の指図書に賦課する(または製造間接費とする)仕訳を書ける。</span></div>
+<h4>📖 用語ミニ辞典</h4>
+<dl class="ldict"><dt>仕損</dt><dd>加工に失敗して不合格品が出ること。</dd><dt>補修指図書</dt><dd>仕損品を直すために発行する指図書。その原価=仕損費。</dd><dt>代品製作</dt><dd>仕損品の代わりを新しく作ること(新指図書を発行)。</dd><dt>仕損品評価額</dt><dd>仕損品を売却・利用できる場合の見積額。仕損費から差し引く。</dd><dt>仕損費の処理</dt><dd>①直接経費として元の指図書に賦課 ②製造間接費として配賦。</dd></dl>
+<h4>🧭 講義の流れ(この回で扱う順番)</h4>
+<ol class="steps"><li>仕損の3パターン:補修/全部仕損で代品製作/一部仕損で代品製作</li><li>仕損費の計算</li><li>仕損品評価額の控除</li><li>仕損費の処理(直接経費として賦課 or 製造間接費)</li></ol>
+<h4>💡 なぜ?(理屈)</h4>
+<p>仕損費は「その注文の製品を作るのに追加でかかったコスト」です。補修なら補修にかかった原価、作り直しなら失敗した旧指図書の原価(売れる分=評価額は差し引く)。そのコストを最終的に元の注文の原価に含めれば、<b>その注文の真の原価</b>がわかります。</p>
+<h4>✍️ 仕訳・計算の型</h4>
+<table class="tbl">
+<tr><th>パターン</th><th>仕損費</th></tr>
+<tr><td>補修</td><td>補修指図書に集計された原価</td></tr>
+<tr><td>全部仕損 → 代品製作</td><td>旧指図書の原価 − 仕損品評価額</td></tr>
+<tr><td>一部仕損 → 代品製作</td><td>新指図書(代品)の原価 − 仕損品評価額</td></tr>
+</table>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">仕損品</td><td class="amt">¥30,000</td><td class="credt">仕掛品</td><td class="amt">¥200,000</td></tr>
+<tr><td class="dept">仕損費</td><td class="amt">¥170,000</td><td class="credt"></td><td class="amt"></td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">#201(原価200,000円)が全部仕損、評価額30,000円 → 代品#201-2を製作</td></tr>
+</table>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">仕掛品</td><td class="amt">¥170,000</td><td class="credt">仕損費</td><td class="amt">¥170,000</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">仕損費を直接経費として代品の指図書に賦課</td></tr>
+</table>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">仕損費</td><td class="amt">¥15,000</td><td class="credt">仕掛品</td><td class="amt">¥15,000</td></tr>
+<tr><td class="dept">仕掛品</td><td class="amt">¥15,000</td><td class="credt">仕損費</td><td class="amt">¥15,000</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">#202の補修(補修指図書#202-1の原価15,000円)→ #202へ賦課</td></tr>
+</table>
+<h4>📝 例題(問題→手順→計算式→答え→なぜ?)</h4>
+<div class="example">
+<div class="ex-head"><span class="ex-tag">例題</span><b>仕損費の計算</b></div>
+<div class="ex-body">
+<p class="ex-q">#301(原価集計額400,000円)の一部が仕損となり、代品製作のため#301-2を発行した。#301-2の原価は80,000円、仕損品の評価額は12,000円。仕損費は直接経費として#301に賦課する。仕損費と#301の最終的な製造原価は?</p>
+<details class="ansbox"><summary>解答・解説を見る</summary>
+<div class="ansbox-body">
+<p class="ex-lbl">① 手順</p>
+<ol class="ex-step"><li>一部仕損 → 新指図書の原価−評価額</li><li>#301に仕損費を加算</li></ol>
+<p class="ex-lbl">② 計算式</p>
+<div class="formula">仕損費=80,000−12,000=68,000 → #301=400,000+68,000=468,000</div>
+<p class="ex-lbl">③ 答え</p>
+<p class="ex-ans">仕損費68,000円、#301の製造原価468,000円</p>
+<p class="ex-why"><b>④ なぜ?</b> 一部仕損では旧指図書(#301)はそのまま完成品になるので、仕損費は「代品を作るのにかかった分」。全部仕損との違いは<b>どちらの指図書の原価を使うか</b>だけです。</p>
+</div>
+</details>
+</div>
+</div>
+<h4>🚫 ひっかけ・よくあるミス</h4>
+<div class="warn"><ul class="ltrap"><li>全部仕損で新指図書の原価を仕損費にする → <b>旧指図書の原価</b>。</li><li>仕損品評価額を差し引き忘れる。</li><li>仕損費を二重に計上(旧指図書と代品の両方)する。</li></ul></div>
+<div class="lsum"><b>📌 3行まとめ</b><ol><li>補修=補修原価が仕損費</li><li>全部仕損=旧指図書原価−評価額</li><li>一部仕損=代品原価−評価額</li></ol></div>
+<p class="lnext">➡ <b>次回へ</b>:第13・14回で部門別個別原価計算(基礎⑰・発展)。 　🔗 関連:<a href="ko-boki-1.html">工業簿記①</a></p>
+<label class="lchk"><input type="checkbox" data-lid="ko-kl-12"> この回を復習した(チェックはこの端末に保存)</label>
+</div>
+
+<div class="card acc lec ind" id="kl-13">
+<div class="cardhead"><h3><span class="lno">第13回</span> 部門別個別原価計算の基礎(基礎⑰) — 部門費の集計と補助部門費の配賦</h3><span class="freq s3">第4問頻出</span></div>
+<div class="lmeta"><a href="https://www.youtube.com/watch?v=l4Jb6FZxzO4" target="_blank" rel="noopener">▶ 工業簿記⑰【部門別個別原価計算の基礎】</a> <span class="llen">⏱ 1:34:45</span> <span class="lbadge f">無料</span></div>
+<div class="lgoal"><b>🎯 この回のゴール</b><span>製造間接費を部門ごとに集計し(第1次集計)、補助部門費を<b>直接配賦法・相互配賦法(簡便法)</b>で製造部門に配賦(第2次集計)して部門費配分表を完成できる。</span></div>
+<h4>📖 用語ミニ辞典</h4>
+<dl class="ldict"><dt>製造部門</dt><dd>製品の加工を直接行う部門(切削部・組立部など)。</dd><dt>補助部門</dt><dd>製造部門を支える部門(動力部・修繕部・工場事務部など)。</dd><dt>部門個別費/部門共通費</dt><dd>どの部門で発生したか明らか/複数部門に共通(建物の減価償却費など)→ 配賦基準で配分。</dd><dt>直接配賦法</dt><dd>補助部門費を<b>製造部門だけに</b>配賦する(補助部門間のサービスのやり取りは無視)。</dd><dt>相互配賦法(簡便法)</dt><dd>第1次配賦では補助部門間のやり取りも考慮し、第2次配賦は直接配賦法で製造部門へ。</dd></dl>
+<h4>🧭 講義の流れ(この回で扱う順番)</h4>
+<ol class="steps"><li>なぜ部門別に計算するのか(工場全体の1つの配賦率では不正確)</li><li>第1次集計:部門個別費は直課、部門共通費は配賦基準で配分</li><li>第2次集計:補助部門費を製造部門へ(直接配賦法)</li><li>第2次集計:相互配賦法(簡便法)の2段階</li><li>部門費配分表の完成</li></ol>
+<h4>💡 なぜ?(理屈)</h4>
+<p>切削部は機械中心、組立部は人手中心——こういう工場で「工場全体の直接作業時間」で一律に配賦すると、機械をたくさん使う製品の原価が過小になります。部門ごとに集計して、<b>部門ごとにふさわしい基準(機械時間・作業時間)で配賦</b>すれば、製品原価が正確になる。これが部門別計算の目的です。講師が「わかりづらいので最後に」と勧めているのは、全体像(費目別→個別原価計算)を先に知っている方が理解しやすいからです。</p>
+<h4>✍️ 仕訳・計算の型</h4>
+<p>例:第1次集計後 切削部300,000・組立部200,000・動力部60,000・修繕部40,000。<br>動力部の用役提供:切削600kWh・組立400kWh・修繕200kWh/修繕部:切削30h・組立10h・動力10h。</p>
+<table class="tbl">
+<tr><th>直接配賦法</th><th>切削部</th><th>組立部</th></tr>
+<tr><td>部門費</td><td>300,000</td><td>200,000</td></tr>
+<tr><td>動力部費(600:400)</td><td>36,000</td><td>24,000</td></tr>
+<tr><td>修繕部費(30:10)</td><td>30,000</td><td>10,000</td></tr>
+<tr><td><b>製造部門費</b></td><td><b>366,000</b></td><td><b>234,000</b></td></tr>
+</table>
+<table class="tbl">
+<tr><th>相互配賦法(簡便法)</th><th>切削部</th><th>組立部</th><th>動力部</th><th>修繕部</th></tr>
+<tr><td>部門費</td><td>300,000</td><td>200,000</td><td>60,000</td><td>40,000</td></tr>
+<tr><td>第1次:動力部費(600:400:200)</td><td>30,000</td><td>20,000</td><td>—</td><td>10,000</td></tr>
+<tr><td>第1次:修繕部費(30:10:10)</td><td>24,000</td><td>8,000</td><td>8,000</td><td>—</td></tr>
+<tr><td>第2次:動力部費8,000(600:400)</td><td>4,800</td><td>3,200</td><td></td><td></td></tr>
+<tr><td>第2次:修繕部費10,000(30:10)</td><td>7,500</td><td>2,500</td><td></td><td></td></tr>
+<tr><td><b>製造部門費</b></td><td><b>366,300</b></td><td><b>233,700</b></td><td></td><td></td></tr>
+</table>
+<div class="formula">検算:どちらの方法でも製造部門費の合計は 300,000+200,000+60,000+40,000 = 600,000</div>
+<h4>📝 例題(問題→手順→計算式→答え→なぜ?)</h4>
+<div class="example">
+<div class="ex-head"><span class="ex-tag">例題</span><b>部門共通費の配賦</b></div>
+<div class="ex-body">
+<p class="ex-q">工場建物の減価償却費120,000円(部門共通費)を床面積で配賦する。床面積:切削部500㎡・組立部300㎡・動力部100㎡・修繕部100㎡。各部門への配賦額は?</p>
+<details class="ansbox"><summary>解答・解説を見る</summary>
+<div class="ansbox-body">
+<p class="ex-lbl">① 手順</p>
+<ol class="ex-step"><li>床面積合計=1,000㎡</li><li>各部門=120,000×床面積÷1,000</li></ol>
+<p class="ex-lbl">② 計算式</p>
+<div class="formula">切削120,000×500/1,000=60,000/組立36,000/動力12,000/修繕12,000</div>
+<p class="ex-lbl">③ 答え</p>
+<p class="ex-ans">切削部60,000円・組立部36,000円・動力部12,000円・修繕部12,000円</p>
+<p class="ex-why"><b>④ なぜ?</b> 第1次集計では補助部門にも配賦します(補助部門も建物を使っているから)。製造部門だけに配るのは第2次集計の直接配賦法の話——この2段階を混同しないこと。</p>
+</div>
+</details>
+</div>
+</div>
+<h4>🚫 ひっかけ・よくあるミス</h4>
+<div class="warn"><ul class="ltrap"><li>第1次集計で補助部門を除いて配賦する。</li><li>直接配賦法で補助部門間の用役量(修繕部→動力部など)を配賦基準に含める。</li><li>相互配賦法の第2次配賦で補助部門へも配る → 第2次は<b>製造部門だけ</b>。</li></ul></div>
+<div class="lsum"><b>📌 3行まとめ</b><ol><li>第1次=部門個別費+共通費の配賦</li><li>直接配賦法は製造部門だけに</li><li>相互(簡便法)は1次で相互、2次は直接</li></ol></div>
+<p class="lnext">➡ <b>次回へ</b>:第14回で部門別の予定配賦(発展)。 　🔗 関連:<a href="ko-boki-1.html">工業簿記①</a></p>
+<label class="lchk"><input type="checkbox" data-lid="ko-kl-13"> この回を復習した(チェックはこの端末に保存)</label>
+</div>
+
+<div class="card acc lec ind" id="kl-14">
+<div class="cardhead"><h3><span class="lno">第14回</span> 部門別個別原価計算【発展】 — 部門別予定配賦率と製造部門費配賦差異</h3><span class="freq s2">頻出★★</span></div>
+<div class="lmeta"><a href="https://www.youtube.com/watch?v=PnAo83Dwnic" target="_blank" rel="noopener">▶ 部門別個別原価計算【発展】予定配賦</a> <span class="llen">⏱ 38:36</span> <span class="lbadge f">無料</span></div>
+<div class="lgoal"><b>🎯 この回のゴール</b><span>製造部門ごとに<b>予定配賦率</b>を設定して製品(指図書)に予定配賦し、実際部門費との差を<b>製造部門費配賦差異</b>として処理できる。</span></div>
+<h4>📖 用語ミニ辞典</h4>
+<dl class="ldict"><dt>部門別予定配賦率</dt><dd>製造部門ごとの年間予算(補助部門費配賦後)÷その部門の基準操業度。</dd><dt>製造部門費配賦差異</dt><dd>予定配賦額−実際部門費。部門ごとに計算し、予算差異・操業度差異にも分析できる。</dd><dt>部門別配賦基準</dt><dd>機械中心の部門=機械運転時間、人中心の部門=直接作業時間など。</dd></dl>
+<h4>🧭 講義の流れ(この回で扱う順番)</h4>
+<ol class="steps"><li>予定配賦率を部門ごとに作る(予算は補助部門費配賦後の金額)</li><li>指図書ごとに「部門ごとの配賦基準×予定配賦率」で配賦</li><li>月末:実際部門費を集計(第13回の手続き)</li><li>部門ごとに配賦差異を計算、仕訳</li></ol>
+<h4>💡 なぜ?(理屈)</h4>
+<p>第9・10回の予定配賦を部門ごとに行うだけです。部門別に予定配賦率を作ると、指図書#101が切削部で機械を300時間、組立部で人手を500時間使った——というように、<b>製品がどの部門の資源をどれだけ使ったか</b>を反映した配賦になります。</p>
+<h4>✍️ 仕訳・計算の型</h4>
+<div class="formula">切削部 予定配賦率 = 年間予算4,500,000 ÷ 年間機械時間9,000h = @500<br>組立部 予定配賦率 = 年間予算2,700,000 ÷ 年間直接作業時間10,800h = @250</div>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">仕掛品</td><td class="amt">¥585,000</td><td class="credt">切削部費</td><td class="amt">¥360,000</td></tr>
+<tr><td class="dept"></td><td class="amt"></td><td class="credt">組立部費</td><td class="amt">¥225,000</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">当月実績:切削部720機械時間×@500、組立部900時間×@250</td></tr>
+</table>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">製造部門費配賦差異</td><td class="amt">¥15,000</td><td class="credt">切削部費</td><td class="amt">¥6,300</td></tr>
+<tr><td class="dept"></td><td class="amt"></td><td class="credt">組立部費</td><td class="amt">¥8,700</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">実際部門費(第13回の相互配賦法の結果):切削366,300・組立233,700</td></tr>
+</table>
+<h4>📝 例題(問題→手順→計算式→答え→なぜ?)</h4>
+<div class="example">
+<div class="ex-head"><span class="ex-tag">例題</span><b>指図書への部門別配賦</b></div>
+<div class="ex-body">
+<p class="ex-q">切削部@500円/機械時間、組立部@250円/直接作業時間。指図書#101は切削部300機械時間・組立部500時間、#102は切削部420機械時間・組立部400時間を使った。各指図書への製造間接費配賦額は?</p>
+<details class="ansbox"><summary>解答・解説を見る</summary>
+<div class="ansbox-body">
+<p class="ex-lbl">① 手順</p>
+<ol class="ex-step"><li>#101=300×500+500×250</li><li>#102=420×500+400×250</li></ol>
+<p class="ex-lbl">② 計算式</p>
+<div class="formula">#101=150,000+125,000=275,000/#102=210,000+100,000=310,000(合計585,000=予定配賦額)</div>
+<p class="ex-lbl">③ 答え</p>
+<p class="ex-ans">#101:275,000円、#102:310,000円</p>
+<p class="ex-why"><b>④ なぜ?</b> 工場全体の配賦率で配賦すると両指図書の差は作業時間だけで決まりますが、部門別なら「機械を多く使った#102」に機械部門の費用が多く配賦されます。</p>
+</div>
+</details>
+</div>
+</div>
+<h4>🚫 ひっかけ・よくあるミス</h4>
+<div class="warn"><ul class="ltrap"><li>予定配賦率の予算に補助部門費を含め忘れる(補助部門費配賦後の金額を使う)。</li><li>部門ごとに違う配賦基準(機械時間/作業時間)を取り違える。</li><li>差異を部門別に分けずに合計だけ出す。</li></ul></div>
+<div class="lsum"><b>📌 3行まとめ</b><ol><li>部門ごとに予定配賦率</li><li>指図書は部門ごとの基準×率で配賦</li><li>差異も部門ごと</li></ol></div>
+<p class="lnext">➡ <b>次回へ</b>:第15回から総合原価計算(基礎⑩〜⑫)。 　🔗 関連:<a href="ko-boki-1.html">工業簿記①</a></p>
+<label class="lchk"><input type="checkbox" data-lid="ko-kl-14"> この回を復習した(チェックはこの端末に保存)</label>
+</div>
+
+<div class="card acc lec ind" id="kl-15">
+<div class="cardhead"><h3><span class="lno">第15回</span> 総合原価計算その①/3(基礎⑩) — 完成品換算量と平均法</h3><span class="freq s3">第4問頻出</span></div>
+<div class="lmeta"><a href="https://www.youtube.com/watch?v=SSwnmDnUN8M" target="_blank" rel="noopener">▶ 工業簿記⑩【総合原価計算その①/3】</a> <span class="llen">⏱ 42:07</span> <span class="lbadge f">無料</span></div>
+<div class="lgoal"><b>🎯 この回のゴール</b><span><b>ボックス図</b>を材料費・加工費の2つ描き、<b>完成品換算量</b>を使って<b>平均法</b>で月末仕掛品原価と完成品原価を計算できる。</span></div>
+<h4>📖 用語ミニ辞典</h4>
+<dl class="ldict"><dt>総合原価計算</dt><dd>同じ製品を大量生産する場合に、1か月分の原価をまとめて完成品と月末仕掛品に分ける方法。</dd><dt>加工進捗度</dt><dd>月末仕掛品がどこまで加工されたか(50%など)。</dd><dt>完成品換算量</dt><dd>仕掛品の数量×加工進捗度。「完成品に直すと何個分か」。加工費の配分に使う。</dd><dt>始点投入</dt><dd>材料を工程の最初に全部投入すること。材料費は仕掛品も完成品も1個あたり同じ → 数量で配分。</dd><dt>平均法</dt><dd>月初仕掛品原価と当月製造費用を合計して平均単価を出す方法。</dd></dl>
+<h4>🧭 講義の流れ(この回で扱う順番)</h4>
+<ol class="steps"><li>総合原価計算の考え方(1か月の原価をまとめて按分)</li><li>材料費(始点投入)は数量で、加工費は完成品換算量で按分</li><li>ボックス図:左=月初+当月投入、右=完成+月末</li><li>平均法:(月初+当月)÷(完成+月末)</li><li>完成品原価・完成品単位原価</li></ol>
+<h4>💡 なぜ?(理屈)</h4>
+<p>月末仕掛品は半分しか加工されていないので、加工費を完成品と同じ1個分負担させるのは不公平です。そこで「仕掛品200個×50%=完成品100個分」と<b>完成品に換算</b>して加工費を配ります。一方、材料は最初に全部入れている(始点投入)ので、仕掛品も完成品も1個分ずつ材料を持っている → 材料費は数量で配ります。<b>材料費と加工費で別々のボックス図</b>を描く理由はこれです。</p>
+<h4>✍️ 仕訳・計算の型</h4>
+<div class="formula">平均法の単価 =(月初仕掛品原価 + 当月製造費用)÷(完成品数量 + 月末仕掛品の数量または換算量)<br>月末仕掛品原価 = 単価 × 月末数量(換算量)/完成品原価 = 合計 − 月末仕掛品原価</div>
+<p>例:月初仕掛品200個(進捗50%)材料費36,000・加工費18,000/当月投入1,000個 材料費204,000・加工費202,000/完成1,000個、月末仕掛品200個(進捗50%)。材料は始点投入。</p>
+<table class="tbl">
+<tr><th></th><th>材料費(数量)</th><th>加工費(換算量)</th></tr>
+<tr><td>月初</td><td>200個 36,000</td><td>100個 18,000</td></tr>
+<tr><td>当月投入</td><td>1,000個 204,000</td><td>1,000個 202,000</td></tr>
+<tr><td>合計</td><td>1,200個 240,000</td><td>1,100個 220,000</td></tr>
+<tr><td>単価</td><td>@200</td><td>@200</td></tr>
+<tr><td>月末仕掛品</td><td>200個 → 40,000</td><td>100個 → 20,000</td></tr>
+<tr><td>完成品</td><td>1,000個 → 200,000</td><td>1,000個 → 200,000</td></tr>
+</table>
+<div class="formula">月末仕掛品原価 = 40,000 + 20,000 = 60,000/完成品原価 = 400,000(単位原価@400)</div>
+<h4>📝 例題(問題→手順→計算式→答え→なぜ?)</h4>
+<div class="example">
+<div class="ex-head"><span class="ex-tag">例題</span><b>平均法(別データ)</b></div>
+<div class="ex-body">
+<p class="ex-q">月初仕掛品100個(進捗40%)材料費21,000円・加工費8,400円。当月投入900個:材料費189,000円・加工費175,600円。完成800個、月末仕掛品200個(進捗60%)。材料は始点投入、平均法。月末仕掛品原価と完成品原価は?</p>
+<details class="ansbox"><summary>解答・解説を見る</summary>
+<div class="ansbox-body">
+<p class="ex-lbl">① 手順</p>
+<ol class="ex-step"><li>材料:(21,000+189,000)÷(800+200)</li><li>加工:月末換算量=200×60%=120 → (8,400+175,600)÷(800+120)</li><li>月末=単価×数量・換算量、完成品=合計−月末</li></ol>
+<p class="ex-lbl">② 計算式</p>
+<div class="formula">材料210,000÷1,000=@210 → 月末42,000/加工184,000÷920=@200 → 月末24,000/月末計66,000/完成品=394,000−66,000=328,000</div>
+<p class="ex-lbl">③ 答え</p>
+<p class="ex-ans">月末仕掛品原価66,000円、完成品原価328,000円</p>
+<p class="ex-why"><b>④ なぜ?</b> 本試験の数値は単価が割り切れるように作られています。割り切れなかったら換算量(数量×進捗度)や分母の作り方を読み違えていないか、まず疑いましょう。</p>
+</div>
+</details>
+</div>
+</div>
+<h4>🚫 ひっかけ・よくあるミス</h4>
+<div class="warn"><ul class="ltrap"><li>材料費(始点投入)にも換算量を使う → 材料は<b>数量</b>。</li><li>平均法で月初仕掛品原価を足し忘れる。</li><li>月初仕掛品の換算量を加工費の分母に入れ忘れる(平均法は月初+当月の合計で割る)。</li></ul></div>
+<div class="lsum"><b>📌 3行まとめ</b><ol><li>材料は数量、加工費は換算量</li><li>平均法=(月初+当月)÷(完成+月末)</li><li>ボックス図は材料費・加工費の2つ</li></ol></div>
+<p class="lnext">➡ <b>次回へ</b>:第16回で先入先出法。 　🔗 関連:<a href="ko-boki-2.html">工業簿記②</a></p>
+<label class="lchk"><input type="checkbox" data-lid="ko-kl-15"> この回を復習した(チェックはこの端末に保存)</label>
+</div>
+
+<div class="card acc lec ind" id="kl-16">
+<div class="cardhead"><h3><span class="lno">第16回</span> 総合原価計算その②/3(基礎⑪) — 先入先出法をマスター</h3><span class="freq s3">第4問頻出</span></div>
+<div class="lmeta"><a href="https://www.youtube.com/watch?v=ZwqqsBlMH5M" target="_blank" rel="noopener">▶ 工業簿記⑪【総合原価計算その②/3】先入先出法</a> <span class="llen">⏱ 41:58</span> <span class="lbadge f">無料</span></div>
+<div class="lgoal"><b>🎯 この回のゴール</b><span><b>先入先出法</b>で、月末仕掛品を<b>当月投入分だけ</b>から計算し、完成品原価を差額で出せる。平均法との違いを説明できる。</span></div>
+<h4>📖 用語ミニ辞典</h4>
+<dl class="ldict"><dt>先入先出法</dt><dd>月初仕掛品から先に完成させ、月末仕掛品はすべて当月投入分から成ると考える方法。</dd><dt>当月投入換算量</dt><dd>完成品換算量 − 月初仕掛品換算量 + 月末仕掛品換算量。加工費の分母。</dd><dt>完成品原価(差額)</dt><dd>月初仕掛品原価+当月製造費用−月末仕掛品原価。</dd></dl>
+<h4>🧭 講義の流れ(この回で扱う順番)</h4>
+<ol class="steps"><li>先入先出法の考え方(古いものから完成)</li><li>月末仕掛品=当月投入分の単価×月末数量(換算量)</li><li>当月投入の数量・換算量の出し方(ボックスの差額)</li><li>完成品原価は差額で</li><li>平均法との比較</li></ol>
+<h4>💡 なぜ?(理屈)</h4>
+<p>先入先出法では、月初にあった仕掛品から先に完成させるので、月末に残っている仕掛品は<b>全部当月に投入したもの</b>。だから月末仕掛品の単価は「当月製造費用÷当月投入量」で、月初仕掛品原価は月末の計算に一切使いません(全部完成品へ行く)。分母が「当月投入量」になる点だけが平均法との違いです。</p>
+<h4>✍️ 仕訳・計算の型</h4>
+<div class="formula">材料費単価 = 当月材料費 ÷ 当月投入数量/加工費単価 = 当月加工費 ÷ 当月投入換算量<br>当月投入換算量 = 完成品 − 月初換算量 + 月末換算量</div>
+<p>例(第15回と同じデータ):月初200個(50%)材料36,000・加工18,000/当月投入1,000個 材料204,000・加工202,000/完成1,000個、月末200個(50%)</p>
+<table class="tbl">
+<tr><th></th><th>材料費</th><th>加工費</th></tr>
+<tr><td>当月投入量</td><td>1,000個</td><td>1,000−100+100=1,000個</td></tr>
+<tr><td>当月単価</td><td>204,000÷1,000=@204</td><td>202,000÷1,000=@202</td></tr>
+<tr><td>月末仕掛品</td><td>200×204=40,800</td><td>100×202=20,200</td></tr>
+<tr><td>完成品(差額)</td><td>36,000+204,000−40,800=199,200</td><td>18,000+202,000−20,200=199,800</td></tr>
+</table>
+<div class="formula">月末仕掛品原価 61,000/完成品原価 399,000(平均法では60,000と400,000)</div>
+<h4>📝 例題(問題→手順→計算式→答え→なぜ?)</h4>
+<div class="example">
+<div class="ex-head"><span class="ex-tag">例題</span><b>先入先出法(別データ)</b></div>
+<div class="ex-body">
+<p class="ex-q">月初仕掛品300個(進捗40%)材料費60,000円・加工費24,000円。当月投入1,200個:材料費252,000円・加工費259,600円。完成1,100個、月末仕掛品400個(進捗50%)。材料始点投入、先入先出法。月末仕掛品原価と完成品原価は?</p>
+<details class="ansbox"><summary>解答・解説を見る</summary>
+<div class="ansbox-body">
+<p class="ex-lbl">① 手順</p>
+<ol class="ex-step"><li>材料単価=252,000÷1,200(当月投入数量)</li><li>加工の当月投入換算量=完成1,100−月初120+月末200</li><li>月末=当月単価×月末数量(換算量)</li><li>完成品=合計−月末</li></ol>
+<p class="ex-lbl">② 計算式</p>
+<div class="formula">材料@210 → 月末400×210=84,000/加工換算1,180 → 259,600÷1,180=@220 → 月末200×220=44,000/月末計128,000/完成品=595,600−128,000=467,600</div>
+<p class="ex-lbl">③ 答え</p>
+<p class="ex-ans">月末仕掛品原価128,000円、完成品原価467,600円</p>
+<p class="ex-why"><b>④ なぜ?</b> 先入先出法の加工費の分母「完成−月初換算+月末換算」を正しく出せるかがすべて。月初は数量300個ではなく<b>換算量120個</b>を引きます。</p>
+</div>
+</details>
+</div>
+</div>
+<h4>🚫 ひっかけ・よくあるミス</h4>
+<div class="warn"><ul class="ltrap"><li>月末仕掛品の計算に月初仕掛品原価を混ぜる。</li><li>加工費の分母で月初「換算量」ではなく月初「数量」を引く。</li><li>完成品原価を単価×完成数量で出す(先入先出法では差額で)。</li></ul></div>
+<div class="lsum"><b>📌 3行まとめ</b><ol><li>月末は当月投入分の単価だけ</li><li>分母=当月投入量(完成−月初+月末)</li><li>完成品は差額</li></ol></div>
+<p class="lnext">➡ <b>次回へ</b>:第17回で正常仕損・減損(度外視法)。 　🔗 関連:<a href="ko-boki-2.html">工業簿記②</a></p>
+<label class="lchk"><input type="checkbox" data-lid="ko-kl-16"> この回を復習した(チェックはこの端末に保存)</label>
+</div>
+
+<div class="card acc lec ind" id="kl-17">
+<div class="cardhead"><h3><span class="lno">第17回</span> 総合原価計算その③/3(基礎⑫) — 正常仕損・減損の度外視法</h3><span class="freq s3">第4問頻出</span></div>
+<div class="lmeta"><a href="https://www.youtube.com/watch?v=MsCYB_i-RTM" target="_blank" rel="noopener">▶ 工業簿記⑫【総合原価計算その③/3】正常仕損・減損の度外視法</a> <span class="llen">⏱ 1:19:08</span> <span class="lbadge f">無料</span></div>
+<div class="lgoal"><b>🎯 この回のゴール</b><span>正常仕損・減損の<b>発生点と月末仕掛品の進捗度を比べて</b>「完成品のみ負担」か「両者負担」かを判定し、度外視法で計算できる。</span></div>
+<h4>📖 用語ミニ辞典</h4>
+<dl class="ldict"><dt>正常仕損/正常減損</dt><dd>製造上避けられない程度の失敗品/目減り。その原価は良品(完成品・月末仕掛品)に負担させる。</dd><dt>度外視法</dt><dd>仕損・減損の原価を別に計算せず、計算から「なかったこと」にして自動的に良品に負担させる方法。</dd><dt>完成品のみ負担</dt><dd>仕損の発生点が月末仕掛品の進捗度より<b>後</b> → 月末仕掛品は仕損の地点を通っていない → 完成品だけが負担。</dd><dt>両者負担</dt><dd>発生点が月末仕掛品の進捗度より<b>前</b>(または発生点不明)→ 完成品と月末仕掛品の両方が負担。</dd></dl>
+<h4>🧭 講義の流れ(この回で扱う順番)</h4>
+<ol class="steps"><li>正常仕損は良品のための必要コスト → 良品に負担させる</li><li>判定:仕損の発生点 vs 月末仕掛品の進捗度</li><li>完成品のみ負担:仕損を分母に含めて月末を計算 → 仕損分は完成品へ</li><li>両者負担:仕損を分母から除いて(度外視して)計算 → 自動的に両者に按分</li><li>平均法・先入先出法との組合せ</li></ol>
+<h4>💡 なぜ?(理屈)</h4>
+<p>仕損が工程の終点で見つかるなら、50%までしか進んでいない月末仕掛品は<b>まだ検査地点を通っていない</b>ので、仕損の原価を負担する理由がありません → 完成品のみ負担。逆に仕損が20%地点なら月末仕掛品(50%)もそこを通過して恩恵を受けている → 両者負担。両者負担の「度外視」は、分母から仕損の数量を消すだけで、残った良品全員で原価を割る=自動的に按分されるという便利な計算法です。</p>
+<h4>✍️ 仕訳・計算の型</h4>
+<p>例:月初0、当月投入1,200個(材料264,000・加工231,000、材料始点投入)、完成900個、正常仕損100個、月末仕掛品200個(進捗50%)</p>
+<table class="tbl">
+<tr><th></th><th>ケースA:仕損は終点で発生(完成品のみ負担)</th><th>ケースB:仕損は20%地点で発生(両者負担)</th></tr>
+<tr><td>材料費の分母</td><td>900+100+200=1,200 → @220</td><td>仕損を除く 900+200=1,100 → @240</td></tr>
+<tr><td>月末(材料)</td><td>200×220=44,000</td><td>200×240=48,000</td></tr>
+<tr><td>加工費の分母</td><td>900+100+100=1,100 → @210</td><td>仕損を除く 900+100=1,000 → @231</td></tr>
+<tr><td>月末(加工)</td><td>100×210=21,000</td><td>100×231=23,100</td></tr>
+<tr><td>月末仕掛品原価</td><td><b>65,000</b></td><td><b>71,100</b></td></tr>
+<tr><td>完成品原価</td><td><b>430,000</b></td><td><b>423,900</b></td></tr>
+</table>
+<div class="formula">完成品のみ負担:月末仕掛品は仕損を含めた分母で計算(仕損分は差額で完成品へ)<br>両者負担:仕損を分母から除いて計算(度外視)</div>
+<h4>📝 例題(問題→手順→計算式→答え→なぜ?)</h4>
+<div class="example">
+<div class="ex-head"><span class="ex-tag">例題</span><b>判定と計算</b></div>
+<div class="ex-body">
+<p class="ex-q">当月投入1,000個(材料始点投入:材料費200,000円、加工費169,200円)。完成800個、正常減損50個(工程の終点で発生)、月末仕掛品150個(進捗60%)。月初仕掛品なし。月末仕掛品原価と完成品原価は?</p>
+<details class="ansbox"><summary>解答・解説を見る</summary>
+<div class="ansbox-body">
+<p class="ex-lbl">① 手順</p>
+<ol class="ex-step"><li>判定:減損は終点(100%)、月末は60% → 月末は通過していない → 完成品のみ負担</li><li>材料:分母に減損を含める 800+50+150=1,000</li><li>加工:終点発生の減損は換算量50個(100%)を含める 800+50+90=940</li></ol>
+<p class="ex-lbl">② 計算式</p>
+<div class="formula">材料@200 → 月末30,000/加工169,200÷940=@180 → 月末90×180=16,200/月末計46,200/完成品=369,200−46,200=323,000</div>
+<p class="ex-lbl">③ 答え</p>
+<p class="ex-ans">月末仕掛品原価46,200円、完成品原価323,000円(減損の原価は差額として完成品に含まれる)</p>
+<p class="ex-why"><b>④ なぜ?</b> 「どこで発生したか」の判定を先に済ませてから分母を決める、という順番を守れば迷いません。完成品のみ負担では、減損を分母に<b>含めて</b>月末を計算することで、減損分が差額として完成品へ流れます。</p>
+</div>
+</details>
+</div>
+</div>
+<h4>🚫 ひっかけ・よくあるミス</h4>
+<div class="warn"><ul class="ltrap"><li>判定(発生点 vs 月末進捗度)をせずに計算を始める。</li><li>完成品のみ負担なのに分母から仕損を除く。</li><li>両者負担なのに加工費の分母に仕損の換算量を入れる。</li></ul></div>
+<div class="lsum"><b>📌 3行まとめ</b><ol><li>発生点>月末進捗 → 完成品のみ負担</li><li>発生点<月末進捗(または不明)→ 両者負担</li><li>両者負担=分母から仕損を消す(度外視)</li></ol></div>
+<p class="lnext">➡ <b>次回へ</b>:第18回で仕損品に評価額がある場合。 　🔗 関連:<a href="ko-boki-2.html">工業簿記②</a></p>
+<label class="lchk"><input type="checkbox" data-lid="ko-kl-17"> この回を復習した(チェックはこの端末に保存)</label>
+</div>
+
+<div class="card acc lec ind" id="kl-18">
+<div class="cardhead"><h3><span class="lno">第18回</span> 仕損品評価額がある場合の総合原価計算</h3><span class="freq s2">頻出★★</span></div>
+<div class="lmeta"><a href="https://www.youtube.com/watch?v=b6eizo_rVWc" target="_blank" rel="noopener">▶ 工業簿記 仕損品評価額がある場合</a> <span class="llen">⏱ 26:45</span> <span class="lbadge f">無料</span></div>
+<div class="lgoal"><b>🎯 この回のゴール</b><span>仕損品に売却価値(評価額)があるとき、<b>完成品のみ負担なら完成品原価から</b>、<b>両者負担なら当月の材料費から</b>評価額を差し引く処理ができる。</span></div>
+<h4>📖 用語ミニ辞典</h4>
+<dl class="ldict"><dt>仕損品評価額</dt><dd>仕損品を売却・再利用できる見込額。仕損品勘定(資産)に振り替える。</dd><dt>完成品のみ負担の控除</dt><dd>通常どおり計算した完成品原価から評価額を差し引く。</dd><dt>両者負担の控除</dt><dd>当月製造費用(通常は直接材料費)から評価額を差し引いてから按分。</dd></dl>
+<h4>🧭 講義の流れ(この回で扱う順番)</h4>
+<ol class="steps"><li>仕損品評価額の意味(仕損品にも価値が残る)</li><li>完成品のみ負担:完成品原価 − 評価額</li><li>両者負担:材料費 − 評価額 → 度外視で按分</li><li>仕訳:仕損品/仕掛品</li></ol>
+<h4>💡 なぜ?(理屈)</h4>
+<p>仕損品が売れるなら、その分は損失ではありません。だから「良品に負担させる仕損の原価」から評価額を差し引きます。完成品のみ負担なら仕損の原価は全部完成品に入っているので<b>完成品原価から</b>、両者負担なら按分前の<b>材料費から</b>(仕損品の価値は主に材料の価値だから)差し引く——どこに仕損の原価が行ったかを考えれば控除場所は自然に決まります。</p>
+<h4>✍️ 仕訳・計算の型</h4>
+<p>第17回のデータ(投入1,200個・材料264,000・加工231,000・完成900・仕損100・月末200個50%)に仕損品評価額を加える。</p>
+<table class="tbl">
+<tr><th></th><th>ケースA:完成品のみ負担(評価額5,000)</th><th>ケースB:両者負担(評価額11,000)</th></tr>
+<tr><td>材料費</td><td>264,000(そのまま)</td><td>264,000−11,000=253,000 → ÷1,100=@230</td></tr>
+<tr><td>月末仕掛品</td><td>65,000(第17回と同じ)</td><td>200×230+100×231=46,000+23,100=69,100</td></tr>
+<tr><td>完成品原価</td><td>430,000−5,000=<b>425,000</b></td><td>253,000+231,000−69,100=<b>414,900</b></td></tr>
+</table>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">仕損品</td><td class="amt">¥11,000</td><td class="credt">仕掛品</td><td class="amt">¥11,000</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">仕損品評価額を仕損品勘定へ</td></tr>
+</table>
+<div class="formula">検算(ケースB):完成品414,900 + 月末69,100 + 仕損品11,000 = 495,000 = 材料264,000 + 加工231,000</div>
+<h4>📝 例題(問題→手順→計算式→答え→なぜ?)</h4>
+<div class="example">
+<div class="ex-head"><span class="ex-tag">例題</span><b>完成品のみ負担+評価額</b></div>
+<div class="ex-body">
+<p class="ex-q">月初なし。当月投入500個(材料始点投入 材料費100,000円・加工費94,000円)、完成400個、正常仕損40個(終点発生、評価額@50円)、月末60個(進捗50%)。完成品原価は?</p>
+<details class="ansbox"><summary>解答・解説を見る</summary>
+<div class="ansbox-body">
+<p class="ex-lbl">① 手順</p>
+<ol class="ex-step"><li>終点発生・月末50% → 完成品のみ負担</li><li>材料:100,000÷500=@200 → 月末12,000</li><li>加工:分母400+40+30=470 → @200 → 月末6,000</li><li>完成品=合計−月末−評価額</li></ol>
+<p class="ex-lbl">② 計算式</p>
+<div class="formula">評価額=40×50=2,000/完成品=100,000+94,000−18,000−2,000=174,000</div>
+<p class="ex-lbl">③ 答え</p>
+<p class="ex-ans">完成品原価<b>174,000円</b>(仕損品2,000円・月末仕掛品18,000円)</p>
+<p class="ex-why"><b>④ なぜ?</b> 評価額の控除を忘れると176,000円。「投入原価194,000=完成品174,000+月末18,000+仕損品2,000」が成り立つか確認しましょう。</p>
+</div>
+</details>
+</div>
+</div>
+<h4>🚫 ひっかけ・よくあるミス</h4>
+<div class="warn"><ul class="ltrap"><li>両者負担で評価額を完成品原価から引く → <b>材料費から</b>。</li><li>評価額を差し引き忘れる。</li><li>評価額を加工費から引く(通常は材料費)。</li></ul></div>
+<div class="lsum"><b>📌 3行まとめ</b><ol><li>完成品のみ負担 → 完成品原価から控除</li><li>両者負担 → 材料費から控除してから按分</li><li>検算:完成+月末+仕損品=投入原価</li></ol></div>
+<p class="lnext">➡ <b>次回へ</b>:第19回で仕損・減損の発生点が不明な場合。 　🔗 関連:<a href="ko-boki-2.html">工業簿記②</a></p>
+<label class="lchk"><input type="checkbox" data-lid="ko-kl-18"> この回を復習した(チェックはこの端末に保存)</label>
+</div>
+
+<div class="card acc lec ind" id="kl-19">
+<div class="cardhead"><h3><span class="lno">第19回</span> 仕損・減損の発生点が不明な場合 — 両者負担で計算</h3><span class="freq s2">頻出★★</span></div>
+<div class="lmeta"><a href="https://www.youtube.com/watch?v=Sz5x0d7acWI" target="_blank" rel="noopener">▶ 工業簿記【仕損・減損の発生点が不明な場合】</a> <span class="llen">⏱ 25:28</span> <span class="lbadge f">無料</span></div>
+<div class="lgoal"><b>🎯 この回のゴール</b><span>「発生点不明」「工程を通じて平均的に発生」の指示があれば<b>両者負担(度外視法)</b>で計算できる。</span></div>
+<h4>📖 用語ミニ辞典</h4>
+<dl class="ldict"><dt>発生点不明</dt><dd>どこで仕損・減損が起きたか特定できない場合。月末仕掛品も負担しうるので両者負担。</dd><dt>平均的に発生</dt><dd>工程全体で少しずつ発生する場合(蒸発など)。これも両者負担として扱う。</dd><dt>減損</dt><dd>蒸発・粉散などで投入した材料が目減りすること(仕損品のような形がない)。</dd></dl>
+<h4>🧭 講義の流れ(この回で扱う順番)</h4>
+<ol class="steps"><li>発生点がわからないとき、どちらに負担させるか</li><li>2級の扱い:両者負担</li><li>度外視法:仕損・減損を分母から除く</li><li>平均法・先入先出法どちらでも同じ考え方</li></ol>
+<h4>💡 なぜ?(理屈)</h4>
+<p>発生点が不明なら、月末仕掛品が発生地点を通過したかどうか判断できません。そこで「完成品と月末仕掛品の両方が負担する」と扱うのが簡便で公平。計算は第17回の両者負担と全く同じで、<b>分母から仕損・減損の数量を消す</b>だけです。</p>
+<h4>✍️ 仕訳・計算の型</h4>
+<p>例:当月投入1,000kg(材料始点投入 95,000円・加工費86,000円)、完成800kg、正常減損50kg(発生点不明)、月末150kg(進捗40%)。月初なし。</p>
+<table class="tbl">
+<tr><th></th><th>材料費</th><th>加工費</th></tr>
+<tr><td>分母(減損を除く)</td><td>800+150=950 → @100</td><td>800+60=860 → @100</td></tr>
+<tr><td>月末仕掛品</td><td>150×100=15,000</td><td>60×100=6,000</td></tr>
+<tr><td>完成品</td><td>80,000</td><td>80,000</td></tr>
+</table>
+<div class="formula">月末仕掛品原価 21,000/完成品原価 160,000(@200/kg)</div>
+<h4>📝 例題(問題→手順→計算式→答え→なぜ?)</h4>
+<div class="example">
+<div class="ex-head"><span class="ex-tag">例題</span><b>先入先出法+発生点不明</b></div>
+<div class="ex-body">
+<p class="ex-q">月初仕掛品200kg(進捗50%)材料費20,000円・加工費9,000円。当月投入1,000kg:材料費95,000円・加工費89,100円。完成1,000kg、正常減損50kg(発生点不明)、月末150kg(進捗60%)。先入先出法・両者負担。月末仕掛品原価と完成品原価は?</p>
+<details class="ansbox"><summary>解答・解説を見る</summary>
+<div class="ansbox-body">
+<p class="ex-lbl">① 手順</p>
+<ol class="ex-step"><li>先入先出:月末は当月投入分から</li><li>両者負担=減損を分母から除く。材料分母=完成1,000−月初200+月末150=950</li><li>加工分母=完成1,000−月初換算100+月末換算90=990</li></ol>
+<p class="ex-lbl">② 計算式</p>
+<div class="formula">材料95,000÷950=@100 → 月末15,000/加工89,100÷990=@90 → 月末8,100/月末計23,100/完成品=(20,000+9,000+95,000+89,100)−23,100=190,000</div>
+<p class="ex-lbl">③ 答え</p>
+<p class="ex-ans">月末仕掛品原価23,100円、完成品原価190,000円</p>
+<p class="ex-why"><b>④ なぜ?</b> 分母に減損を入れない(度外視)ことと、先入先出法なので月初分を引くことの2点がポイント。数量の検算:月初200+投入1,000=完成1,000+減損50+月末150。</p>
+</div>
+</details>
+</div>
+</div>
+<h4>🚫 ひっかけ・よくあるミス</h4>
+<div class="warn"><ul class="ltrap"><li>発生点不明なのに完成品のみ負担にする。</li><li>分母に減損の数量を含める。</li></ul></div>
+<div class="lsum"><b>📌 3行まとめ</b><ol><li>発生点不明・平均的発生 → 両者負担</li><li>度外視=分母から消す</li><li>平均法・先入先出法とも同じ考え方</li></ol></div>
+<p class="lnext">➡ <b>次回へ</b>:第20回で追加材料。 　🔗 関連:<a href="ko-boki-2.html">工業簿記②</a></p>
+<label class="lchk"><input type="checkbox" data-lid="ko-kl-19"> この回を復習した(チェックはこの端末に保存)</label>
+</div>
+
+<div class="card acc lec ind" id="kl-20">
+<div class="cardhead"><h3><span class="lno">第20回</span> 追加材料の投入 — 途中点・平均的・終点投入</h3><span class="freq s2">頻出★★</span></div>
+<div class="lmeta"><a href="https://www.youtube.com/watch?v=k1g9nVVTNEA" target="_blank" rel="noopener">▶ 工業簿記【追加材料の投入】総合原価計算</a> <span class="llen">⏱ 57:31</span> <span class="lbadge f">無料</span></div>
+<div class="lgoal"><b>🎯 この回のゴール</b><span>工程の途中で投入する材料について、<b>月末仕掛品がその投入点を通過したか</b>で按分方法を決め、平均的投入・終点投入も処理できる。</span></div>
+<h4>📖 用語ミニ辞典</h4>
+<dl class="ldict"><dt>追加材料</dt><dd>始点以外で投入される材料(途中で入れる部品、仕上げの塗料など)。</dd><dt>途中点投入</dt><dd>工程の◯%地点で一度に投入。月末仕掛品がその地点を過ぎていれば数量で按分、過ぎていなければ全額完成品。</dd><dt>平均的投入</dt><dd>工程を通じて少しずつ投入。加工費と同じく完成品換算量で按分。</dd><dt>終点投入</dt><dd>工程の最後で投入。月末仕掛品には入っていない → 全額完成品。</dd></dl>
+<h4>🧭 講義の流れ(この回で扱う順番)</h4>
+<ol class="steps"><li>追加材料は「材料費のボックス」をもう1つ作る</li><li>途中点投入:月末進捗度と投入点の比較</li><li>平均的投入:換算量で按分</li><li>終点投入:全額完成品</li><li>材料の投入で数量が増える場合(増量)の注意</li></ol>
+<h4>💡 なぜ?(理屈)</h4>
+<p>月末仕掛品(50%)が60%地点で投入する材料を持っていないのは当たり前ですよね。だから<b>まだ入れていない材料の原価を月末仕掛品に負担させてはいけない</b>。逆に40%地点の材料なら、月末仕掛品(50%)はもう全部持っているので、数量で按分します。「その材料が仕掛品の中に入っているか?」を想像するのがコツです。</p>
+<h4>✍️ 仕訳・計算の型</h4>
+<p>例:月初なし、当月投入1,000個、完成800個、月末200個(進捗50%)。</p>
+<table class="tbl">
+<tr><th>追加材料の投入方法</th><th>按分</th><th>月末仕掛品への配分</th></tr>
+<tr><td>60%地点で投入(24,000円)</td><td>月末未通過 → 全額完成品</td><td>0(完成品@30)</td></tr>
+<tr><td>40%地点で投入(24,000円)</td><td>通過済み → 数量で 800:200</td><td>24,000÷1,000×200=4,800</td></tr>
+<tr><td>平均的に投入(27,000円)</td><td>換算量で 800:100</td><td>27,000÷900×100=3,000</td></tr>
+<tr><td>終点で投入</td><td>全額完成品</td><td>0</td></tr>
+</table>
+<h4>📝 例題(問題→手順→計算式→答え→なぜ?)</h4>
+<div class="example">
+<div class="ex-head"><span class="ex-tag">例題</span><b>追加材料を含む完成品原価</b></div>
+<div class="ex-body">
+<p class="ex-q">月初なし。当月投入1,000個。A材料(始点投入)100,000円、B材料(工程の70%で投入)32,000円、加工費90,000円。完成800個、月末200個(進捗50%)。月末仕掛品原価と完成品原価は?</p>
+<details class="ansbox"><summary>解答・解説を見る</summary>
+<div class="ansbox-body">
+<p class="ex-lbl">① 手順</p>
+<ol class="ex-step"><li>A:数量で → 100,000÷1,000×200</li><li>B:70%地点、月末50% → 未通過 → 全額完成品</li><li>加工費:換算900 → 90,000÷900×100</li></ol>
+<p class="ex-lbl">② 計算式</p>
+<div class="formula">A月末20,000/B月末0/加工月末10,000 → 月末30,000/完成品=222,000−30,000=192,000</div>
+<p class="ex-lbl">③ 答え</p>
+<p class="ex-ans">月末仕掛品原価30,000円、完成品原価192,000円</p>
+<p class="ex-why"><b>④ なぜ?</b> B材料の分母を1,000個にして月末に6,400円配分するのが典型ミス。月末仕掛品は70%地点に届いていないので、B材料は1円も持っていません。</p>
+</div>
+</details>
+</div>
+</div>
+<h4>🚫 ひっかけ・よくあるミス</h4>
+<div class="warn"><ul class="ltrap"><li>途中点投入の材料を始点投入と同じく数量で按分する(通過判定を忘れる)。</li><li>平均的投入の材料を数量で按分する → <b>換算量</b>。</li><li>終点投入の材料を月末仕掛品に配分する。</li></ul></div>
+<div class="lsum"><b>📌 3行まとめ</b><ol><li>「その材料は仕掛品の中にあるか?」で判定</li><li>通過済=数量/未通過=完成品のみ</li><li>平均的投入=換算量</li></ol></div>
+<p class="lnext">➡ <b>次回へ</b>:第21回で工程別総合原価計算。 　🔗 関連:<a href="ko-boki-2.html">工業簿記②</a></p>
+<label class="lchk"><input type="checkbox" data-lid="ko-kl-20"> この回を復習した(チェックはこの端末に保存)</label>
+</div>
+
+<div class="card acc lec ind" id="kl-21">
+<div class="cardhead"><h3><span class="lno">第21回</span> 工程別総合原価計算 — 累加法と前工程費</h3><span class="freq s2">頻出★★</span></div>
+<div class="lmeta"><a href="https://www.youtube.com/watch?v=RY_SsLEJJj4" target="_blank" rel="noopener">▶ 工業簿記【工程別総合原価計算】</a> <span class="llen">⏱ 48:04</span> <span class="lbadge f">無料</span></div>
+<div class="lgoal"><b>🎯 この回のゴール</b><span>第1工程の完成品原価を第2工程の<b>前工程費(始点投入の材料と同じ扱い)</b>として引き継ぐ<b>累加法</b>で計算できる。</span></div>
+<h4>📖 用語ミニ辞典</h4>
+<dl class="ldict"><dt>工程別総合原価計算</dt><dd>製造工程が複数ある場合に、工程ごとに総合原価計算を行う方法。</dd><dt>累加法</dt><dd>前工程の完成品原価を次工程に順番に引き継いでいく方法。</dd><dt>前工程費</dt><dd>前の工程から受け入れた完成品原価。次工程では始点で投入される材料と同じく数量で按分。</dd><dt>半製品</dt><dd>前工程は完成したが、次工程に渡さず倉庫に保管しているもの(外部に売ることもある)。</dd></dl>
+<h4>🧭 講義の流れ(この回で扱う順番)</h4>
+<ol class="steps"><li>工程ごとに仕掛品勘定を設ける</li><li>第1工程の計算(普通の総合原価計算)</li><li>第1工程完成品 → 第2工程の前工程費</li><li>第2工程:前工程費は数量、加工費は換算量</li><li>半製品がある場合</li></ol>
+<h4>💡 なぜ?(理屈)</h4>
+<p>第2工程から見ると、第1工程の完成品は「工程の最初に投入される原料」と同じです。だから前工程費は<b>始点投入の材料費と全く同じく数量で按分</b>します。工程が増えても、同じ計算を順番に繰り返すだけ。</p>
+<h4>✍️ 仕訳・計算の型</h4>
+<p>例:第1工程の完成品1,000個(300,000円)をすべて第2工程へ。第2工程:月初なし、加工費171,000円、完成900個、月末100個(進捗50%)。</p>
+<table class="tbl">
+<tr><th>第2工程</th><th>前工程費(数量)</th><th>加工費(換算量)</th></tr>
+<tr><td>当月</td><td>1,000個 300,000</td><td>950個 171,000</td></tr>
+<tr><td>単価</td><td>@300</td><td>@180</td></tr>
+<tr><td>月末</td><td>100×300=30,000</td><td>50×180=9,000</td></tr>
+<tr><td>完成品</td><td>270,000</td><td>162,000</td></tr>
+</table>
+<div class="formula">第2工程の完成品原価 = 432,000(@480)/月末仕掛品 39,000</div>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">第2工程仕掛品</td><td class="amt">¥300,000</td><td class="credt">第1工程仕掛品</td><td class="amt">¥300,000</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">第1工程完成品を第2工程へ振替</td></tr>
+</table>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">製品</td><td class="amt">¥432,000</td><td class="credt">第2工程仕掛品</td><td class="amt">¥432,000</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">第2工程の完成</td></tr>
+</table>
+<h4>📝 例題(問題→手順→計算式→答え→なぜ?)</h4>
+<div class="example">
+<div class="ex-head"><span class="ex-tag">例題</span><b>半製品がある場合</b></div>
+<div class="ex-body">
+<p class="ex-q">第1工程の完成品1,200個(原価360,000円)のうち、200個は半製品として倉庫に保管し、1,000個を第2工程へ投入した。第2工程へ振り替える前工程費と、半製品の金額は?</p>
+<details class="ansbox"><summary>解答・解説を見る</summary>
+<div class="ansbox-body">
+<p class="ex-lbl">① 手順</p>
+<ol class="ex-step"><li>第1工程の完成品単価=360,000÷1,200</li><li>第2工程へ=単価×1,000</li><li>半製品=単価×200</li></ol>
+<p class="ex-lbl">② 計算式</p>
+<div class="formula">@300 → 第2工程300,000/半製品60,000</div>
+<p class="ex-lbl">③ 答え</p>
+<p class="ex-ans">前工程費300,000円、半製品60,000円</p>
+<p class="ex-why"><b>④ なぜ?</b> 半製品は第1工程の完成品原価のまま保管。第2工程の計算には投入した1,000個分だけを使います。</p>
+</div>
+</details>
+</div>
+</div>
+<h4>🚫 ひっかけ・よくあるミス</h4>
+<div class="warn"><ul class="ltrap"><li>前工程費を換算量で按分する → <b>数量</b>(始点投入扱い)。</li><li>前工程費を第2工程の月末に配分し忘れる。</li><li>半製品分まで第2工程に入れてしまう。</li></ul></div>
+<div class="lsum"><b>📌 3行まとめ</b><ol><li>前の工程の完成品=次の工程の前工程費</li><li>前工程費は始点投入と同じく数量で</li><li>工程の数だけ同じ計算を繰り返す</li></ol></div>
+<p class="lnext">➡ <b>次回へ</b>:第22回で組別・等級別総合原価計算。 　🔗 関連:<a href="ko-boki-2.html">工業簿記②</a></p>
+<label class="lchk"><input type="checkbox" data-lid="ko-kl-21"> この回を復習した(チェックはこの端末に保存)</label>
+</div>
+
+<div class="card acc lec ind" id="kl-22">
+<div class="cardhead"><h3><span class="lno">第22回</span> 組別・等級別総合原価計算 — 一緒に学ぶべき2つ</h3><span class="freq s2">頻出★★</span></div>
+<div class="lmeta"><a href="https://www.youtube.com/watch?v=xyY8AbO0cxc" target="_blank" rel="noopener">▶ 工業簿記【組別総合原価計算・等級別総合原価計算】</a> <span class="llen">⏱ 1:20:34</span> <span class="lbadge f">無料</span></div>
+<div class="lgoal"><b>🎯 この回のゴール</b><span><b>組別</b>(異種製品:組直接費は賦課・組間接費は配賦してから組ごとに総合原価計算)と<b>等級別</b>(同種でサイズ等が違う製品:等価係数で按分)を区別して計算できる。</span></div>
+<h4>📖 用語ミニ辞典</h4>
+<dl class="ldict"><dt>組別総合原価計算</dt><dd>種類の異なる製品(A製品・B製品)を同じ工場で作る場合。組ごとに総合原価計算。</dd><dt>組直接費/組間接費</dt><dd>どの組の製品にかかったか明らか/共通にかかる(機械時間などで配賦)。</dd><dt>等級別総合原価計算</dt><dd>同じ種類でサイズ・品質が違う製品(Lサイズ・Mサイズ)を作る場合。</dd><dt>等価係数</dt><dd>各等級製品の原価の比率(重さ・大きさなど)。基準の等級=1。</dd><dt>積数</dt><dd>等価係数×数量。等級別の按分基準。</dd></dl>
+<h4>🧭 講義の流れ(この回で扱う順番)</h4>
+<ol class="steps"><li>なぜ「一緒に学ぶべき」か:どちらも「1つの工場で複数製品」を扱う</li><li>組別:組直接費・組間接費の集計 → 組ごとに総合原価計算</li><li>等級別:まとめて総合原価計算 → 完成品原価を積数で按分</li><li>2つの違いの整理</li></ol>
+<h4>💡 なぜ?(理屈)</h4>
+<p>組別は製品の種類が違うので、組ごとに材料も工程も違う → 組ごとに完全に別の総合原価計算をします。等級別は「同じ製品のサイズ違い」なので、まとめて1つの総合原価計算をして、最後に<b>等価係数(どれくらい原価が違うか)で按分</b>するだけ。違いは「按分するタイミング」(組別は最初、等級別は最後)です。</p>
+<h4>✍️ 仕訳・計算の型</h4>
+<table class="tbl">
+<tr><th></th><th>組別</th><th>等級別</th></tr>
+<tr><td>製品</td><td>異なる種類(机と椅子)</td><td>同じ種類のサイズ違い(L・M)</td></tr>
+<tr><td>按分のタイミング</td><td>最初(組間接費を配賦)</td><td>最後(完成品原価を積数で)</td></tr>
+<tr><td>計算</td><td>組ごとに総合原価計算</td><td>まとめて総合原価計算</td></tr>
+</table>
+<h4>組別:組間接費の配賦</h4>
+<div class="formula">組間接費300,000円を機械時間(A組600h・B組400h)で配賦 → A組180,000・B組120,000<br>→ 各組で、組直接費+配賦額を使って総合原価計算</div>
+<h4>等級別:積数で按分</h4>
+<table class="tbl">
+<tr><th>等級</th><th>等価係数</th><th>完成数量</th><th>積数</th><th>按分額</th><th>単位原価</th></tr>
+<tr><td>A</td><td>1.0</td><td>2,000</td><td>2,000</td><td>300,000</td><td>@150</td></tr>
+<tr><td>B</td><td>0.8</td><td>2,500</td><td>2,000</td><td>300,000</td><td>@120</td></tr>
+<tr><td>合計</td><td></td><td></td><td>4,000</td><td>600,000</td><td></td></tr>
+</table>
+<h4>📝 例題(問題→手順→計算式→答え→なぜ?)</h4>
+<div class="example">
+<div class="ex-head"><span class="ex-tag">例題</span><b>等級別の按分</b></div>
+<div class="ex-body">
+<p class="ex-q">等級製品X・Y・Zの完成品原価合計は1,080,000円。等価係数X1.0・Y0.6・Z0.4、完成数量X1,000個・Y1,500個・Z2,000個。各等級の完成品原価と単位原価は?</p>
+<details class="ansbox"><summary>解答・解説を見る</summary>
+<div class="ansbox-body">
+<p class="ex-lbl">① 手順</p>
+<ol class="ex-step"><li>積数=係数×数量:X1,000・Y900・Z800 合計2,700</li><li>按分=1,080,000×積数÷2,700</li><li>単位原価=按分額÷数量</li></ol>
+<p class="ex-lbl">② 計算式</p>
+<div class="formula">1,080,000÷2,700=400/積数 → X400,000・Y360,000・Z320,000</div>
+<p class="ex-lbl">③ 答え</p>
+<p class="ex-ans">X:400,000円(@400)/Y:360,000円(@240)/Z:320,000円(@160)</p>
+<p class="ex-why"><b>④ なぜ?</b> 単位原価の比が等価係数の比(400:240:160=1:0.6:0.4)になっていることで検算できます。</p>
+</div>
+</details>
+</div>
+</div>
+<h4>🚫 ひっかけ・よくあるミス</h4>
+<div class="warn"><ul class="ltrap"><li>等級別で数量のまま按分する(積数を使わない)。</li><li>組別で組直接費まで配賦してしまう → 組直接費は<b>賦課</b>。</li><li>組別と等級別の按分タイミングを逆にする。</li></ul></div>
+<div class="lsum"><b>📌 3行まとめ</b><ol><li>組別=最初に組ごとに分けて計算</li><li>等級別=まとめて計算し最後に積数で按分</li><li>積数=等価係数×数量</li></ol></div>
+<p class="lnext">➡ <b>次回へ</b>:第23回で原価と非原価(発展)。 　🔗 関連:<a href="ko-boki-2.html">工業簿記②</a></p>
+<label class="lchk"><input type="checkbox" data-lid="ko-kl-22"> この回を復習した(チェックはこの端末に保存)</label>
+</div>
+
+<div class="card acc lec ind" id="kl-23">
+<div class="cardhead"><h3><span class="lno">第23回</span> 原価と非原価【発展】 — 異常仕損・原価差異の会計処理</h3><span class="freq s2">頻出★★</span></div>
+<div class="lmeta"><a href="https://www.youtube.com/watch?v=2LGl7g0aif0" target="_blank" rel="noopener">▶ 工業簿記【発展編】原価と非原価</a> <span class="llen">⏱ 35:57</span> <span class="lbadge f">無料</span></div>
+<div class="lgoal"><b>🎯 この回のゴール</b><span>異常な仕損・減損を原価から除いて<b>非原価(特別損失など)</b>とし、原価差異を<b>会計年度末に売上原価へ賦課</b>する処理ができる。</span></div>
+<h4>📖 用語ミニ辞典</h4>
+<dl class="ldict"><dt>異常仕損費</dt><dd>通常起こりえない程度の仕損の原価。良品に負担させず、非原価(特別損失または営業外費用)。</dd><dt>原価差異の処理</dt><dd>予定・標準と実際の差。原則として会計年度末に売上原価に賦課(不利=加算、有利=減算)。</dd><dt>比較的多額の差異</dt><dd>予定価格などが不適当で生じた多額の差異は、売上原価と期末棚卸資産に配賦することもある(2級では指示に従う)。</dd></dl>
+<h4>🧭 講義の流れ(この回で扱う順番)</h4>
+<ol class="steps"><li>第3回の復習:原価=正常な製造活動のコスト</li><li>異常仕損・異常減損は分離して非原価へ</li><li>総合原価計算での異常仕損(度外視法は使わず別に計算)</li><li>原価差異の月次の繰越と年度末の処理</li><li>PLへの表示(売上原価の内訳に差異を加減)</li></ol>
+<h4>💡 なぜ?(理屈)</h4>
+<p>正常仕損は「良品を作るために避けられないコスト」なので良品に負担させました(第17回)。でも工場の事故のような異常仕損まで良品に負担させると、<b>製品原価がたまたま起きた事故で膨らむ</b>ことになります。だから異常なものは原価計算から外し、PLの特別損失などで「臨時の損」として見せます。原価差異も同じ発想で、正常な範囲の差異は売上原価で調整し、製品原価そのものは予定・標準のままにします。</p>
+<h4>✍️ 仕訳・計算の型</h4>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">売上原価</td><td class="amt">¥10,000</td><td class="credt">製造間接費配賦差異</td><td class="amt">¥10,000</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">年度末:製造間接費配賦差異(不利)10,000円を売上原価に賦課</td></tr>
+</table>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">材料消費価格差異</td><td class="amt">¥3,800</td><td class="credt">売上原価</td><td class="amt">¥3,800</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">年度末:材料消費価格差異(有利)3,800円 → 売上原価から減算</td></tr>
+</table>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">異常仕損費</td><td class="amt">¥50,000</td><td class="credt">仕掛品</td><td class="amt">¥50,000</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">異常仕損の原価を仕掛品から除く → PLでは特別損失など</td></tr>
+</table>
+<table class="tbl">
+<tr><th>PL(一部)</th><th>金額</th></tr>
+<tr><td>売上原価(標準・予定ベース)</td><td>600,000</td></tr>
+<tr><td>原価差異(不利)</td><td>+10,000</td></tr>
+<tr><td>売上原価</td><td><b>610,000</b></td></tr>
+<tr><td>…特別損失:異常仕損費</td><td>50,000</td></tr>
+</table>
+<h4>📝 例題(問題→手順→計算式→答え→なぜ?)</h4>
+<div class="example">
+<div class="ex-head"><span class="ex-tag">例題</span><b>年度末の差異処理</b></div>
+<div class="ex-body">
+<p class="ex-q">年度末の原価差異の残高:材料消費価格差異 不利8,000円/賃率差異 有利5,000円/製造間接費配賦差異 不利12,000円。いずれも正常な範囲。差異を処理する前の売上原価は900,000円。PLの売上原価は?</p>
+<details class="ansbox"><summary>解答・解説を見る</summary>
+<div class="ansbox-body">
+<p class="ex-lbl">① 手順</p>
+<ol class="ex-step"><li>不利差異は売上原価に加算、有利差異は減算</li><li>900,000+8,000−5,000+12,000</li></ol>
+<p class="ex-lbl">② 計算式</p>
+<div class="formula">900,000+8,000−5,000+12,000=915,000</div>
+<p class="ex-lbl">③ 答え</p>
+<p class="ex-ans">売上原価<b>915,000円</b></p>
+<p class="ex-why"><b>④ なぜ?</b> 不利=予定より多くかかった=実際の原価はもっと高い → 加算。有利はその逆。借方差異(不利)・貸方差異(有利)という仕訳上の位置と合わせて覚えます。</p>
+</div>
+</details>
+</div>
+</div>
+<h4>🚫 ひっかけ・よくあるミス</h4>
+<div class="warn"><ul class="ltrap"><li>異常仕損を良品に負担させる(度外視する)。</li><li>有利差異を売上原価に加算する。</li><li>正常な原価差異を特別損失にする。</li></ul></div>
+<div class="lsum"><b>📌 3行まとめ</b><ol><li>異常な仕損・減損は非原価</li><li>原価差異は年度末に売上原価で調整</li><li>不利=加算・有利=減算</li></ol></div>
+<p class="lnext">➡ <b>次回へ</b>:第24・25回で財務諸表(製造原価報告書)。 　🔗 関連:<a href="ko-boki-3.html">工業簿記③</a></p>
+<label class="lchk"><input type="checkbox" data-lid="ko-kl-23"> この回を復習した(チェックはこの端末に保存)</label>
+</div>
+
+<div class="card acc lec ind" id="kl-24">
+<div class="cardhead"><h3><span class="lno">第24・25回</span> 財務諸表(前半・後半) — 製造原価報告書と損益計算書</h3><span class="freq s3">第4問頻出</span></div>
+<div class="lmeta"><a href="https://www.youtube.com/watch?v=KzdEJ7tqlBc" target="_blank" rel="noopener">▶ 工業簿記【財務諸表(製造原価報告書など)】前半</a> <span class="llen">⏱ 49:16</span> <span class="lbadge f">無料</span><br><a href="https://www.youtube.com/watch?v=BBrBF-Xa9yY" target="_blank" rel="noopener">▶ 工業簿記【財務諸表(製造原価報告書など)】後半</a> <span class="llen">⏱ 31:46</span> <span class="lbadge f">無料</span></div>
+<div class="lgoal"><b>🎯 この回のゴール</b><span><b>製造原価報告書</b>(当期総製造費用→当期製品製造原価)を2つの形式で作成し、<b>PLの売上原価</b>(配賦差異の調整を含む)までつなげられる。</span></div>
+<h4>📖 用語ミニ辞典</h4>
+<dl class="ldict"><dt>製造原価報告書</dt><dd>当期の製造原価の明細表。仕掛品勘定の中身を報告書の形にしたもの。</dd><dt>当期総製造費用</dt><dd>当月(当期)に投入した製造原価の合計(材料費+労務費+経費)。</dd><dt>当期製品製造原価</dt><dd>当期総製造費用+期首仕掛品−期末仕掛品。当期に完成した製品の原価。</dd><dt>形態別分類の形式</dt><dd>材料費・労務費・経費ごとに表示し、最後に配賦差異を調整する形式。</dd><dt>直接費・間接費の形式</dt><dd>直接材料費・直接労務費・直接経費・製造間接費(配賦額)で表示する形式。</dd></dl>
+<h4>🧭 講義の流れ(この回で扱う順番)</h4>
+<ol class="steps"><li>前半:勘定連絡図と財務諸表の対応(仕掛品勘定=製造原価報告書、製品勘定=PLの売上原価)</li><li>前半:製造原価報告書の2つの形式</li><li>前半:製造間接費を予定配賦している場合の配賦差異の記載</li><li>後半:PLの売上原価の計算と原価差異の加減</li><li>後半:過去問形式での練習(資料から費目を拾う)</li></ol>
+<h4>💡 なぜ?(理屈)</h4>
+<p>製造原価報告書は<b>仕掛品勘定を縦に並べ直しただけ</b>です。借方(月初+材料費+労務費+経費)と貸方(完成+月末)の関係を報告書にすると「当期総製造費用+期首仕掛品−期末仕掛品=当期製品製造原価」。同じく製品勘定を並べ直すとPLの売上原価になります。勘定連絡図が描ければ、財務諸表は「書き写し」になる——だから講義は勘定連絡図から入るのです。</p>
+<h4>✍️ 仕訳・計算の型</h4>
+<table class="tbl">
+<tr><th>製造原価報告書(直接費・間接費の形式)</th><th>金額</th></tr>
+<tr><td>直接材料費</td><td>250,000</td></tr>
+<tr><td>直接労務費</td><td>200,000</td></tr>
+<tr><td>直接経費</td><td>20,000</td></tr>
+<tr><td>製造間接費(予定配賦額)</td><td>170,000</td></tr>
+<tr><td>当期総製造費用</td><td><b>640,000</b></td></tr>
+<tr><td>期首仕掛品棚卸高</td><td>50,000</td></tr>
+<tr><td>期末仕掛品棚卸高</td><td>△70,000</td></tr>
+<tr><td>当期製品製造原価</td><td><b>620,000</b></td></tr>
+</table>
+<table class="tbl">
+<tr><th>製造原価報告書(形態別の形式)</th><th>金額</th></tr>
+<tr><td>材料費</td><td>290,000</td></tr>
+<tr><td>労務費</td><td>260,000</td></tr>
+<tr><td>経費</td><td>100,000</td></tr>
+<tr><td>合計(実際発生額)</td><td>650,000</td></tr>
+<tr><td>製造間接費配賦差異</td><td>△10,000</td></tr>
+<tr><td>当期総製造費用</td><td><b>640,000</b></td></tr>
+</table>
+<div class="formula">PL:売上原価 = 期首製品40,000 + 当期製品製造原価620,000 − 期末製品60,000 = 600,000<br>+ 製造間接費配賦差異(不利)10,000 = <b>610,000</b></div>
+<div class="tip">💡 形態別の形式では「実際発生額の合計」から不利差異を<b>差し引いて</b>予定配賦ベースの当期総製造費用にします(実際180,000−予定170,000=10,000)。</div>
+<h4>📝 例題(問題→手順→計算式→答え→なぜ?)</h4>
+<div class="example">
+<div class="ex-head"><span class="ex-tag">例題</span><b>資料から製造原価報告書とPL</b></div>
+<div class="ex-body">
+<p class="ex-q">当期の資料:直接材料費180,000円、間接材料費12,000円、直接労務費150,000円、間接労務費40,000円、直接経費8,000円、間接経費68,000円。製造間接費は予定配賦(配賦額115,000円)。期首仕掛品30,000円、期末仕掛品45,000円、期首製品25,000円、期末製品35,000円。配賦差異は売上原価に賦課。当期総製造費用・当期製品製造原価・売上原価は?</p>
+<details class="ansbox"><summary>解答・解説を見る</summary>
+<div class="ansbox-body">
+<p class="ex-lbl">① 手順</p>
+<ol class="ex-step"><li>実際製造間接費=12,000+40,000+68,000=120,000 → 配賦差異=115,000−120,000=−5,000(不利)</li><li>当期総製造費用=直接費+予定配賦額</li><li>当期製品製造原価=総製造費用+期首仕掛−期末仕掛</li><li>売上原価=期首製品+当期製品製造原価−期末製品+不利差異</li></ol>
+<p class="ex-lbl">② 計算式</p>
+<div class="formula">総製造費用=180,000+150,000+8,000+115,000=453,000/製品製造原価=30,000+453,000−45,000=438,000/売上原価=25,000+438,000−35,000+5,000=433,000</div>
+<p class="ex-lbl">③ 答え</p>
+<p class="ex-ans">当期総製造費用453,000円/当期製品製造原価438,000円/売上原価433,000円</p>
+<p class="ex-why"><b>④ なぜ?</b> 予定配賦の場合、製造原価報告書には<b>予定配賦額</b>(115,000)が載り、実際額との差(不利5,000)はPLの売上原価で調整されます。</p>
+</div>
+</details>
+</div>
+</div>
+<h4>🚫 ひっかけ・よくあるミス</h4>
+<div class="warn"><ul class="ltrap"><li>製造原価報告書に製造間接費の実際額を載せる(予定配賦なのに)。</li><li>当期総製造費用と当期製品製造原価を取り違える。</li><li>形態別形式で配賦差異の符号を逆にする(不利は差し引く)。</li><li>PLで配賦差異の調整を忘れる。</li></ul></div>
+<div class="lsum"><b>📌 3行まとめ</b><ol><li>製造原価報告書=仕掛品勘定の書き直し</li><li>総製造費用+期首仕掛−期末仕掛=製品製造原価</li><li>売上原価で原価差異を調整</li></ol></div>
+<p class="lnext">➡ <b>次回へ</b>:第26回から標準原価計算(基礎⑬)。 　🔗 関連:<a href="ko-boki-3.html">工業簿記③</a> / <a href="exam.html">試験の全体像</a></p>
+<label class="lchk"><input type="checkbox" data-lid="ko-kl-24"> この回を復習した(チェックはこの端末に保存)</label>
+</div>
+
+<div class="card acc lec ind" id="kl-26">
+<div class="cardhead"><h3><span class="lno">第26回</span> 標準原価計算の基礎(基礎⑬) — 標準原価カードと差異分析(シュラッター図)</h3><span class="freq s3">第5問頻出</span></div>
+<div class="lmeta"><a href="https://www.youtube.com/watch?v=DT_rPhv87VM" target="_blank" rel="noopener">▶ 工業簿記⑬【標準原価計算の基礎】シュラッター図も</a> <span class="llen">⏱ 1:16:28</span> <span class="lbadge f">無料</span></div>
+<div class="lgoal"><b>🎯 この回のゴール</b><span>標準原価カードから標準原価を計算し、直接材料費(<b>価格差異・数量差異</b>)・直接労務費(<b>賃率差異・時間差異</b>)・製造間接費(<b>予算差異・能率差異・操業度差異</b>)を<b>図</b>で分析できる。</span></div>
+<h4>📖 用語ミニ辞典</h4>
+<dl class="ldict"><dt>標準原価</dt><dd>科学的・統計的に決めた「あるべき原価」。標準単価×標準消費量。</dd><dt>標準原価カード</dt><dd>製品1個あたりの標準原価の内訳表。</dd><dt>価格差異/賃率差異</dt><dd>(標準単価−実際単価)×実際数量(時間)。</dd><dt>数量差異/時間差異</dt><dd>(標準数量−実際数量)×標準単価。</dd><dt>シュラッター図</dt><dd>製造間接費の差異を、横軸=操業度、縦軸=金額の図で分析する方法。</dd><dt>当月投入換算量</dt><dd>標準原価計算で生産量として使う数量(材料=当月投入数量、加工費=当月投入換算量)。</dd></dl>
+<h4>🧭 講義の流れ(この回で扱う順番)</h4>
+<ol class="steps"><li>標準原価計算の目的:原価管理(どこにムダがあったかを差異で見つける)</li><li>標準原価カードと当月の標準原価</li><li>直接材料費差異:価格差異・数量差異(内側が標準、外側が実際の図)</li><li>直接労務費差異:賃率差異・時間差異</li><li>製造間接費差異:シュラッター図で予算差異・能率差異・操業度差異</li></ol>
+<h4>💡 なぜ?(理屈)</h4>
+<p>実際原価計算では「今月は原価が高かった」はわかっても、<b>なぜ高かったのか</b>はわかりません。標準原価(あるべき原価)と比べて、単価が高かったのか(購買部門の責任)、使いすぎたのか(製造現場の責任)に分けると、誰が何を改善すべきかが見えます。差異分析の図で<b>内側に標準、外側に実際</b>を書くのは、どの面積がどの差異かを一目でわかるようにするためです。</p>
+<h4>✍️ 仕訳・計算の型</h4>
+<table class="tbl">
+<tr><th>標準原価カード(製品1個)</th><th>標準単価</th><th>標準消費量</th><th>金額</th></tr>
+<tr><td>直接材料費</td><td>@100円/kg</td><td>5kg</td><td>500</td></tr>
+<tr><td>直接労務費</td><td>@1,200円/h</td><td>2h</td><td>2,400</td></tr>
+<tr><td>製造間接費</td><td>@300円/h</td><td>2h</td><td>600</td></tr>
+<tr><td>合計</td><td></td><td></td><td><b>3,500</b></td></tr>
+</table>
+<p>当月:完成400個(仕掛品なし)。実際:材料2,100kg@102円=214,200円、直接作業850h@1,180円=1,003,000円、製造間接費275,000円。製造間接費は公式法変動予算(変動費率@100・固定費予算200,000円・基準操業度1,000h)。</p>
+<table class="tbl">
+<tr><th>費目</th><th>差異</th><th>計算</th><th>結果</th></tr>
+<tr><td>直接材料費</td><td>価格差異</td><td>(100−102)×2,100</td><td>−4,200 不利</td></tr>
+<tr><td></td><td>数量差異</td><td>(2,000−2,100)×100</td><td>−10,000 不利</td></tr>
+<tr><td>直接労務費</td><td>賃率差異</td><td>(1,200−1,180)×850</td><td>+17,000 有利</td></tr>
+<tr><td></td><td>時間差異</td><td>(800−850)×1,200</td><td>−60,000 不利</td></tr>
+<tr><td>製造間接費</td><td>予算差異</td><td>(100×850+200,000)−275,000</td><td>+10,000 有利</td></tr>
+<tr><td></td><td>能率差異</td><td>(800−850)×300</td><td>−15,000 不利</td></tr>
+<tr><td></td><td>操業度差異</td><td>(850−1,000)×200</td><td>−30,000 不利</td></tr>
+</table>
+<div class="formula">検算:製造間接費 標準配賦240,000(800h×300)−実際275,000 = −35,000 = +10,000−15,000−30,000</div>
+<h4>📝 例題(問題→手順→計算式→答え→なぜ?)</h4>
+<div class="example">
+<div class="ex-head"><span class="ex-tag">例題</span><b>仕掛品がある場合の材料差異</b></div>
+<div class="ex-body">
+<p class="ex-q">標準:直接材料@100円×5kg(始点投入)。生産データ:月初仕掛品50個、当月完成400個、月末仕掛品100個。実際消費量2,300kg、実際単価@98円。価格差異と数量差異は?</p>
+<details class="ansbox"><summary>解答・解説を見る</summary>
+<div class="ansbox-body">
+<p class="ex-lbl">① 手順</p>
+<ol class="ex-step"><li>当月投入数量=完成400−月初50+月末100=450個(材料は始点投入なので数量で)</li><li>標準消費量=450×5=2,250kg</li><li>価格差異=(標準単価−実際単価)×実際数量</li><li>数量差異=(標準数量−実際数量)×標準単価</li></ol>
+<p class="ex-lbl">② 計算式</p>
+<div class="formula">価格差異=(100−98)×2,300=+4,600/数量差異=(2,250−2,300)×100=−5,000/合計=225,000−225,400=−400</div>
+<p class="ex-lbl">③ 答え</p>
+<p class="ex-ans">価格差異4,600円(有利)、数量差異5,000円(不利)</p>
+<p class="ex-why"><b>④ なぜ?</b> 標準原価計算でも、生産量は「当月投入量(材料)・当月投入換算量(加工費)」を使います。完成品数量400個をそのまま使うのが最多のミスです。</p>
+</div>
+</details>
+</div>
+</div>
+<h4>🚫 ひっかけ・よくあるミス</h4>
+<div class="warn"><ul class="ltrap"><li>生産量に完成品数量を使う → <b>当月投入量(換算量)</b>。</li><li>価格差異に標準数量を掛ける → <b>実際数量</b>。</li><li>数量差異に実際単価を掛ける → <b>標準単価</b>。</li><li>操業度差異に変動費率まで掛ける → <b>固定費率</b>。</li></ul></div>
+<div class="lsum"><b>📌 3行まとめ</b><ol><li>価格差異は実際数量、数量差異は標準単価</li><li>内側=標準・外側=実際の図で分析</li><li>製造間接費は予算・能率・操業度の3差異</li></ol></div>
+<p class="lnext">➡ <b>次回へ</b>:第27回でシングル・プランとパーシャル・プラン(記帳方法)。 　🔗 関連:<a href="ko-boki-3.html">工業簿記③</a></p>
+<label class="lchk"><input type="checkbox" data-lid="ko-kl-26"> この回を復習した(チェックはこの端末に保存)</label>
+</div>
+
+<div class="card acc lec ind" id="kl-27">
+<div class="cardhead"><h3><span class="lno">第27回</span> シングル・プランとパーシャル・プラン — 標準原価計算の記帳方法</h3><span class="freq s2">第4問頻出</span></div>
+<div class="lmeta"><a href="https://www.youtube.com/watch?v=hdt6kge4kLg" target="_blank" rel="noopener">▶ 工業簿記【シングル・プランとパーシャル・プラン】</a> <span class="llen">⏱ 1:15:55</span> <span class="lbadge f">無料</span></div>
+<div class="lgoal"><b>🎯 この回のゴール</b><span>標準原価計算で、差異を<b>どの勘定で把握するか</b>(シングル=材料・賃金等の勘定/パーシャル=仕掛品勘定)によって、仕掛品勘定の借方が<b>標準か実際か</b>を書き分けられる。</span></div>
+<h4>📖 用語ミニ辞典</h4>
+<dl class="ldict"><dt>シングル・プラン</dt><dd>原価要素を仕掛品勘定へ振り替える段階で差異を把握。仕掛品勘定は借方・貸方ともすべて<b>標準原価</b>。</dd><dt>パーシャル・プラン</dt><dd>仕掛品勘定の借方は<b>実際原価</b>、貸方(完成品・月末仕掛品)は標準原価。差異は仕掛品勘定で把握。</dd><dt>修正パーシャル・プラン</dt><dd>価格面の差異は材料・賃金勘定で、数量面の差異は仕掛品勘定で把握する方法(参考)。</dd></dl>
+<h4>🧭 講義の流れ(この回で扱う順番)</h4>
+<ol class="steps"><li>標準原価計算の勘定記入の全体像</li><li>シングル・プラン:材料・賃金・製造間接費勘定で差異を出し、仕掛品へは標準原価</li><li>パーシャル・プラン:仕掛品へ実際原価を振り替え、仕掛品勘定の貸借差額が差異</li><li>勘定図での比較</li></ol>
+<h4>💡 なぜ?(理屈)</h4>
+<p>違いは「差異をどこで見つけるか」だけ。シングル・プランは<b>入口(材料を出庫する時点)で</b>標準と比べて差異を出すので、仕掛品勘定には標準原価しか入りません。パーシャル・プランは<b>実際原価をそのまま仕掛品に入れて</b>、出口(完成品を標準で出す)との差で差異を出します。仕掛品勘定を見れば、借方が標準ならシングル、実際ならパーシャルと見分けられます。</p>
+<h4>✍️ 仕訳・計算の型</h4>
+<p>例(第26回):直接材料 標準200,000円・実際214,200円、価格差異4,200円・数量差異10,000円(ともに不利)。</p>
+<h4>シングル・プラン</h4>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">仕掛品</td><td class="amt">¥200,000</td><td class="credt">材料</td><td class="amt">¥214,200</td></tr>
+<tr><td class="dept">材料価格差異</td><td class="amt">¥4,200</td><td class="credt"></td><td class="amt"></td></tr>
+<tr><td class="dept">材料数量差異</td><td class="amt">¥10,000</td><td class="credt"></td><td class="amt"></td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">出庫時に差異を把握 → 仕掛品には標準原価</td></tr>
+</table>
+<h4>パーシャル・プラン</h4>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">仕掛品</td><td class="amt">¥214,200</td><td class="credt">材料</td><td class="amt">¥214,200</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">仕掛品には実際原価</td></tr>
+</table>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">製品</td><td class="amt">¥200,000</td><td class="credt">仕掛品</td><td class="amt">¥200,000</td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">完成品は標準原価で振替</td></tr>
+</table>
+<table class="sw">
+<tr><th class="dh" colspan="2">借方</th><th class="ch" colspan="2">貸方</th></tr>
+<tr><td class="dept">材料価格差異</td><td class="amt">¥4,200</td><td class="credt">仕掛品</td><td class="amt">¥14,200</td></tr>
+<tr><td class="dept">材料数量差異</td><td class="amt">¥10,000</td><td class="credt"></td><td class="amt"></td></tr>
+<tr><td colspan="4" style="background:#fafaf7;font-size:12px;color:#585d63">仕掛品勘定の貸借差額を差異へ</td></tr>
+</table>
+<h4>📝 例題(問題→手順→計算式→答え→なぜ?)</h4>
+<div class="example">
+<div class="ex-head"><span class="ex-tag">例題</span><b>仕掛品勘定の借方</b></div>
+<div class="ex-body">
+<p class="ex-q">直接労務費:実際1,003,000円、標準960,000円(賃率差異17,000円有利・時間差異60,000円不利)。①シングル・プラン ②パーシャル・プランで、仕掛品勘定の借方に記入される直接労務費はいくら?また、②で差異を把握する仕訳は?</p>
+<details class="ansbox"><summary>解答・解説を見る</summary>
+<div class="ansbox-body">
+<p class="ex-lbl">① 手順</p>
+<ol class="ex-step"><li>シングル=仕掛品の借方は標準</li><li>パーシャル=仕掛品の借方は実際</li><li>パーシャルの差異=実際−標準=43,000(不利が大きい)</li></ol>
+<p class="ex-lbl">② 計算式</p>
+<div class="formula">純差異=960,000−1,003,000=−43,000(=+17,000−60,000)</div>
+<p class="ex-lbl">③ 答え</p>
+<p class="ex-ans">①960,000円 ②1,003,000円/②の差異の仕訳:(借)時間差異60,000/(貸)賃率差異17,000・仕掛品43,000</p>
+<p class="ex-why"><b>④ なぜ?</b> 有利差異は貸方、不利差異は借方。2つの差異の純額43,000円が仕掛品勘定から出ていくことで、仕掛品の貸借が標準原価でそろいます。</p>
+</div>
+</details>
+</div>
+</div>
+<h4>🚫 ひっかけ・よくあるミス</h4>
+<div class="warn"><ul class="ltrap"><li>パーシャル・プランの仕掛品借方に標準原価を書く。</li><li>シングル・プランで差異を仕掛品勘定で把握する。</li><li>有利差異を借方に書く。</li></ul></div>
+<div class="lsum"><b>📌 3行まとめ</b><ol><li>シングル=入口で差異、仕掛品はすべて標準</li><li>パーシャル=仕掛品借方は実際、差額が差異</li><li>借方が標準か実際かで見分ける</li></ol></div>
+<p class="lnext">➡ <b>次回へ</b>:第28回で固定予算の差異分析。 　🔗 関連:<a href="ko-boki-3.html">工業簿記③</a></p>
+<label class="lchk"><input type="checkbox" data-lid="ko-kl-27"> この回を復習した(チェックはこの端末に保存)</label>
+</div>
+
+<div class="card acc lec ind" id="kl-28">
+<div class="cardhead"><h3><span class="lno">第28回</span> 固定予算(標準原価計算) — 製造間接費差異の分析</h3><span class="freq s2">第5問頻出</span></div>
+<div class="lmeta"><a href="https://www.youtube.com/watch?v=4YCBNMd3oLM" target="_blank" rel="noopener">▶ 工業簿記【固定予算(標準原価計算)】</a> <span class="llen">⏱ 27:52</span> <span class="lbadge f">無料</span></div>
+<div class="lgoal"><b>🎯 この回のゴール</b><span>製造間接費の予算を<b>操業度に関係なく一定</b>とする固定予算で、予算差異・能率差異・操業度差異を計算でき、公式法変動予算との違いを説明できる。</span></div>
+<h4>📖 用語ミニ辞典</h4>
+<dl class="ldict"><dt>固定予算</dt><dd>製造間接費予算を、基準操業度で設定した金額のまま一定とする方法(変動費・固定費に分けない)。</dd><dt>予算差異(固定予算)</dt><dd>固定予算額 − 実際発生額。</dd><dt>能率差異(固定予算)</dt><dd>標準配賦率 ×(標準操業度 − 実際操業度)。</dd><dt>操業度差異(固定予算)</dt><dd>標準配賦率 ×(実際操業度 − 基準操業度)。</dd></dl>
+<h4>🧭 講義の流れ(この回で扱う順番)</h4>
+<ol class="steps"><li>固定予算と公式法変動予算の違い(予算線の形)</li><li>予算差異:予算額は操業度に関係なく一定</li><li>能率差異・操業度差異:標準配賦率をそのまま使う</li><li>同じデータでの公式法との比較</li></ol>
+<h4>💡 なぜ?(理屈)</h4>
+<p>固定予算は「操業度が変わっても予算は同じ」と考えるので、予算線は水平です。そのため予算差異は単純に「予算−実際」。能率差異と操業度差異には変動費・固定費を分けずに<b>標準配賦率全体</b>を掛けます。公式法と総差異は同じでも、内訳の分け方が変わる点が出題ポイントです。</p>
+<h4>✍️ 仕訳・計算の型</h4>
+<p>例:製造間接費の固定予算300,000円、基準操業度1,000h(標準配賦率@300)。標準操業度800h、実際操業度850h、実際発生額275,000円。</p>
+<table class="tbl">
+<tr><th>差異</th><th>計算</th><th>結果</th></tr>
+<tr><td>予算差異</td><td>300,000 − 275,000</td><td>+25,000 有利</td></tr>
+<tr><td>能率差異</td><td>300 ×(800 − 850)</td><td>−15,000 不利</td></tr>
+<tr><td>操業度差異</td><td>300 ×(850 − 1,000)</td><td>−45,000 不利</td></tr>
+<tr><td>合計</td><td>標準配賦240,000 − 実際275,000</td><td>−35,000 不利</td></tr>
+</table>
+<table class="tbl">
+<tr><th>比較(同じデータ)</th><th>固定予算</th><th>公式法変動予算(第26回)</th></tr>
+<tr><td>予算差異</td><td>+25,000</td><td>+10,000</td></tr>
+<tr><td>能率差異</td><td>−15,000</td><td>−15,000</td></tr>
+<tr><td>操業度差異</td><td>−45,000</td><td>−30,000</td></tr>
+</table>
+<h4>📝 例題(問題→手順→計算式→答え→なぜ?)</h4>
+<div class="example">
+<div class="ex-head"><span class="ex-tag">例題</span><b>固定予算の差異分析</b></div>
+<div class="ex-body">
+<p class="ex-q">製造間接費の月間固定予算480,000円、基準操業度1,200時間。当月の生産に対する標準操業度1,000時間、実際操業度1,100時間、実際発生額470,000円。各差異は?</p>
+<details class="ansbox"><summary>解答・解説を見る</summary>
+<div class="ansbox-body">
+<p class="ex-lbl">① 手順</p>
+<ol class="ex-step"><li>標準配賦率=480,000÷1,200</li><li>予算差異=予算−実際</li><li>能率差異=率×(標準−実際)</li><li>操業度差異=率×(実際−基準)</li></ol>
+<p class="ex-lbl">② 計算式</p>
+<div class="formula">率@400/予算差異=+10,000/能率差異=400×(−100)=−40,000/操業度差異=400×(−100)=−40,000/合計=400,000−470,000=−70,000</div>
+<p class="ex-lbl">③ 答え</p>
+<p class="ex-ans">予算差異10,000円(有利)/能率差異40,000円(不利)/操業度差異40,000円(不利)</p>
+<p class="ex-why"><b>④ なぜ?</b> 検算:標準配賦額(1,000h×400=400,000)−実際470,000=−70,000が3差異の合計と一致します。</p>
+</div>
+</details>
+</div>
+</div>
+<h4>🚫 ひっかけ・よくあるミス</h4>
+<div class="warn"><ul class="ltrap"><li>固定予算なのに予算許容額(変動費率×実際操業度+固定費)を使う。</li><li>操業度差異の「実際−基準」を逆にする。</li></ul></div>
+<div class="lsum"><b>📌 3行まとめ</b><ol><li>固定予算=予算線が水平</li><li>予算差異=予算−実際</li><li>能率・操業度差異は標準配賦率全体を使う</li></ol></div>
+<p class="lnext">➡ <b>次回へ</b>:第29回からCVP分析(基礎⑭)。 　🔗 関連:<a href="ko-boki-3.html">工業簿記③</a></p>
+<label class="lchk"><input type="checkbox" data-lid="ko-kl-28"> この回を復習した(チェックはこの端末に保存)</label>
+</div>
+
+<div class="card acc lec ind" id="kl-29">
+<div class="cardhead"><h3><span class="lno">第29回</span> CVP分析(基礎⑭) — 貢献利益をマスターして損益分岐点を求める</h3><span class="freq s3">第5問頻出</span></div>
+<div class="lmeta"><a href="https://www.youtube.com/watch?v=M7UFgJa6bw8" target="_blank" rel="noopener">▶ 工業簿記⑭【CVP分析】貢献利益をマスターして損益分岐分析をマスター</a> <span class="llen">⏱ 1:09:24</span> <span class="lbadge f">無料</span></div>
+<div class="lgoal"><b>🎯 この回のゴール</b><span>費用を変動費・固定費に分けて<b>貢献利益</b>を出し、<b>損益分岐点・目標利益達成売上高・安全余裕率</b>を計算できる。</span></div>
+<h4>📖 用語ミニ辞典</h4>
+<dl class="ldict"><dt>CVP分析</dt><dd>Cost(原価)・Volume(販売量)・Profit(利益)の関係を分析すること。</dd><dt>変動費/固定費</dt><dd>販売量に比例して増える費用/販売量にかかわらず一定の費用。</dd><dt>貢献利益</dt><dd>売上高−変動費。固定費を回収し利益を生む力。</dd><dt>貢献利益率</dt><dd>貢献利益÷売上高。売上が1円増えると利益がいくら増えるか。</dd><dt>損益分岐点</dt><dd>営業利益がちょうどゼロになる売上高(販売量)。</dd><dt>安全余裕率</dt><dd>(実際売上高−損益分岐点売上高)÷実際売上高。あと何%売上が減っても赤字にならないか。</dd></dl>
+<h4>🧭 講義の流れ(この回で扱う順番)</h4>
+<ol class="steps"><li>直接原価計算のPL(変動費と固定費に分ける)</li><li>貢献利益と貢献利益率</li><li>損益分岐点=固定費÷貢献利益率</li><li>目標利益を達成する売上高=(固定費+目標利益)÷貢献利益率</li><li>安全余裕率・損益分岐点比率</li></ol>
+<h4>💡 なぜ?(理屈)</h4>
+<p>「1個売るといくら残るか(貢献利益)」がわかれば、「固定費を何個で回収できるか」が損益分岐点です。1個1,000円で売って変動費600円なら1個あたり400円残る。固定費300,000円を400円ずつ回収するには750個——これが損益分岐点販売量。<b>すべての公式は「貢献利益で固定費+利益をまかなう」という1本の式</b>から出てきます。</p>
+<h4>✍️ 仕訳・計算の型</h4>
+<div class="formula">貢献利益 − 固定費 = 営業利益<br>損益分岐点売上高 = 固定費 ÷ 貢献利益率<br>目標利益達成売上高 =(固定費 + 目標利益)÷ 貢献利益率<br>安全余裕率 =(売上高 − 損益分岐点売上高)÷ 売上高</div>
+<p>例:販売単価1,000円、変動費@600円、固定費300,000円、実際販売量1,000個。</p>
+<table class="tbl">
+<tr><th>項目</th><th>計算</th><th>結果</th></tr>
+<tr><td>貢献利益率</td><td>(1,000−600)÷1,000</td><td>40%</td></tr>
+<tr><td>損益分岐点売上高</td><td>300,000÷0.4</td><td><b>750,000円(750個)</b></td></tr>
+<tr><td>営業利益100,000円の売上高</td><td>(300,000+100,000)÷0.4</td><td>1,000,000円</td></tr>
+<tr><td>安全余裕率</td><td>(1,000,000−750,000)÷1,000,000</td><td><b>25%</b></td></tr>
+</table>
+<h4>📝 例題(問題→手順→計算式→答え→なぜ?)</h4>
+<div class="example">
+<div class="ex-head"><span class="ex-tag">例題</span><b>目標営業利益率</b></div>
+<div class="ex-body">
+<p class="ex-q">上の例(販売単価1,000円・変動費@600円・固定費300,000円)で、売上高営業利益率20%を達成する売上高は?</p>
+<details class="ansbox"><summary>解答・解説を見る</summary>
+<div class="ansbox-body">
+<p class="ex-lbl">① 手順</p>
+<ol class="ex-step"><li>売上高をSとおく</li><li>営業利益=0.4S−300,000</li><li>営業利益=0.2Sとなる条件</li></ol>
+<p class="ex-lbl">② 計算式</p>
+<div class="formula">0.4S−300,000=0.2S → 0.2S=300,000 → S=1,500,000</div>
+<p class="ex-lbl">③ 答え</p>
+<p class="ex-ans">売上高<b>1,500,000円</b>(1,500個)</p>
+<p class="ex-why"><b>④ なぜ?</b> 目標が「金額」ではなく「利益率」のときは、売上高をSとおいて方程式を立てるのが確実。検算:貢献利益600,000−固定費300,000=300,000=1,500,000×20%。</p>
+</div>
+</details>
+</div>
+</div>
+<h4>🚫 ひっかけ・よくあるミス</h4>
+<div class="warn"><ul class="ltrap"><li>損益分岐点を固定費÷販売単価で計算する → <b>貢献利益率(単位あたり貢献利益)</b>で割る。</li><li>全部原価計算のPL(売上総利益)の数字でCVPを計算する。</li><li>安全余裕率の分母を損益分岐点売上高にする → 分母は<b>実際売上高</b>。</li></ul></div>
+<div class="lsum"><b>📌 3行まとめ</b><ol><li>貢献利益=売上−変動費</li><li>BEP=固定費÷貢献利益率</li><li>目標利益は(固定費+利益)÷貢献利益率</li></ol></div>
+<p class="lnext">➡ <b>次回へ</b>:第30回で感度分析(条件が変わったら?)。 　🔗 関連:<a href="ko-boki-3.html">工業簿記③</a></p>
+<label class="lchk"><input type="checkbox" data-lid="ko-kl-29"> この回を復習した(チェックはこの端末に保存)</label>
+</div>
+
+<div class="card acc lec ind" id="kl-30">
+<div class="cardhead"><h3><span class="lno">第30回</span> CVP分析(感度分析) — 条件が変わったときの利益と経営レバレッジ</h3><span class="freq s2">第5問頻出</span></div>
+<div class="lmeta"><a href="https://www.youtube.com/watch?v=sU3mGKtNCxc" target="_blank" rel="noopener">▶ 工業簿記【CVP分析(感度分析)】</a> <span class="llen">⏱ 55:12</span> <span class="lbadge f">無料</span></div>
+<div class="lgoal"><b>🎯 この回のゴール</b><span>販売単価・変動費・固定費・販売量が変化したときの<b>損益分岐点と利益の変化</b>を計算し、<b>経営レバレッジ係数</b>で利益の変化率を求められる。</span></div>
+<h4>📖 用語ミニ辞典</h4>
+<dl class="ldict"><dt>感度分析</dt><dd>前提条件(単価・変動費・固定費など)が変わると利益がどう変わるかを分析すること。</dd><dt>経営レバレッジ係数</dt><dd>貢献利益÷営業利益。売上高が1%変化すると営業利益が何%変化するか。</dd><dt>損益分岐点比率</dt><dd>損益分岐点売上高÷実際売上高(=1−安全余裕率)。</dd></dl>
+<h4>🧭 講義の流れ(この回で扱う順番)</h4>
+<ol class="steps"><li>基本のCVP(第29回)の数字を出しておく</li><li>販売単価が下がったら?(貢献利益率が変わる)</li><li>変動費・固定費が変わったら?</li><li>経営レバレッジ係数と利益の変化率</li></ol>
+<h4>💡 なぜ?(理屈)</h4>
+<p>固定費が大きい会社ほど、売上が少し増えただけで利益が大きく増えます(逆も同じ)。これを数字にしたのが経営レバレッジ係数。貢献利益400,000・営業利益100,000なら係数4で、<b>売上が10%増えると営業利益は40%増える</b>。感度分析は「条件を1つ変えて、第29回の式をもう一度解く」だけです。</p>
+<h4>✍️ 仕訳・計算の型</h4>
+<p>基本:販売単価1,000円・変動費@600円・固定費300,000円・販売量1,000個 → 売上1,000,000・貢献利益400,000・営業利益100,000</p>
+<table class="tbl">
+<tr><th>条件の変化</th><th>新しい損益分岐点/利益</th></tr>
+<tr><td>販売単価を10%値下げ(@900)</td><td>貢献利益@300 → BEP=300,000÷300=<b>1,000個(900,000円)</b></td></tr>
+<tr><td>変動費を@550に削減</td><td>貢献利益@450 → BEP=300,000÷450=666.7個 → 667個</td></tr>
+<tr><td>固定費を10%削減(270,000)</td><td>BEP=270,000÷0.4=<b>675,000円</b></td></tr>
+<tr><td>販売量が10%増加(1,100個)</td><td>営業利益=440,000−300,000=<b>140,000(+40%)</b></td></tr>
+</table>
+<div class="formula">経営レバレッジ係数 = 貢献利益400,000 ÷ 営業利益100,000 = 4<br>営業利益の変化率 = 売上高の変化率10% × 4 = 40%</div>
+<h4>📝 例題(問題→手順→計算式→答え→なぜ?)</h4>
+<div class="example">
+<div class="ex-head"><span class="ex-tag">例題</span><b>値下げと販売量の関係</b></div>
+<div class="ex-body">
+<p class="ex-q">基本データで販売単価を10%値下げ(@900円)すると、現在と同じ営業利益100,000円を確保するには何個売る必要がある?</p>
+<details class="ansbox"><summary>解答・解説を見る</summary>
+<div class="ansbox-body">
+<p class="ex-lbl">① 手順</p>
+<ol class="ex-step"><li>値下げ後の貢献利益=900−600=300</li><li>必要販売量=(固定費+目標利益)÷単位貢献利益</li></ol>
+<p class="ex-lbl">② 計算式</p>
+<div class="formula">(300,000+100,000)÷300=1,333.3… → 1,334個</div>
+<p class="ex-lbl">③ 答え</p>
+<p class="ex-ans"><b>1,334個</b>(現在の1,000個から約33%増)</p>
+<p class="ex-why"><b>④ なぜ?</b> 10%の値下げで、利益を維持するには販売量を3割以上増やさなければならない——値下げの怖さが数字でわかる、感度分析の典型問題です。個数は切り上げ(1,333個だと利益が100,000円にわずかに届かない)。</p>
+</div>
+</details>
+</div>
+</div>
+<h4>🚫 ひっかけ・よくあるミス</h4>
+<div class="warn"><ul class="ltrap"><li>値下げ後も元の貢献利益率40%を使う。</li><li>経営レバレッジ係数を営業利益÷貢献利益と逆にする。</li><li>販売量の端数を切り捨てて目標に届かない。</li></ul></div>
+<div class="lsum"><b>📌 3行まとめ</b><ol><li>条件を1つ変えて第29回の式を解き直す</li><li>経営レバレッジ係数=貢献利益÷営業利益</li><li>利益の変化率=売上の変化率×係数</li></ol></div>
+<p class="lnext">➡ <b>次回へ</b>:第31回で固変分解(高低点法)。 　🔗 関連:<a href="ko-boki-3.html">工業簿記③</a></p>
+<label class="lchk"><input type="checkbox" data-lid="ko-kl-30"> この回を復習した(チェックはこの端末に保存)</label>
+</div>
+
+<div class="card acc lec ind" id="kl-31">
+<div class="cardhead"><h3><span class="lno">第31回</span> 固変分解 — 高低点法で変動費率と固定費を求める</h3><span class="freq s2">第5問頻出</span></div>
+<div class="lmeta"><a href="https://www.youtube.com/watch?v=Nm0T_qTit_A" target="_blank" rel="noopener">▶ 工業簿記【固変分解】高低点法</a> <span class="llen">⏱ 40:41</span> <span class="lbadge f">無料</span></div>
+<div class="lgoal"><b>🎯 この回のゴール</b><span>過去の実績データから<b>高低点法</b>で原価を変動費(率)と固定費に分解できる。正常操業圏外のデータを除外できる。</span></div>
+<h4>📖 用語ミニ辞典</h4>
+<dl class="ldict"><dt>固変分解</dt><dd>実際の原価を変動費と固定費に分けること。CVP分析・直接原価計算の前提。</dd><dt>高低点法</dt><dd>最高操業度と最低操業度の2点を結んだ直線から変動費率と固定費を求める方法。</dd><dt>正常操業圏</dt><dd>通常あり得る操業度の範囲。圏外のデータ(異常値)は高低点法に使わない。</dd><dt>準変動費/準固定費</dt><dd>固定費+変動費の性質を持つ費用(電力料の基本料+従量料金など)/一定範囲で固定、超えると段階的に増える費用。</dd></dl>
+<h4>🧭 講義の流れ(この回で扱う順番)</h4>
+<ol class="steps"><li>なぜ固変分解が必要か(CVPは変動費・固定費が分かれていないと使えない)</li><li>高低点法の手順</li><li>正常操業圏外のデータの除外</li><li>分解結果を使ったCVP分析・予算の作成</li></ol>
+<h4>💡 なぜ?(理屈)</h4>
+<p>原価の実績は「変動費と固定費の合計」でしか記録されていません。そこで操業度がいちばん高い月と低い月を比べると、<b>増えた原価はすべて変動費が増えた分</b>(固定費は一定だから)。原価の増加額÷操業度の増加量=変動費率、と出せます。ただし異常な月(ストライキ・繁忙期の残業)を使うと直線がゆがむので、正常操業圏外のデータは必ず除きます。</p>
+<h4>✍️ 仕訳・計算の型</h4>
+<div class="formula">変動費率 =(最高点の原価 − 最低点の原価)÷(最高操業度 − 最低操業度)<br>固定費 = 最高点(最低点)の原価 − 変動費率 × その操業度</div>
+<table class="tbl">
+<tr><th>月</th><th>操業度</th><th>製造間接費</th><th>備考</th></tr>
+<tr><td>4月</td><td>1,200h</td><td>140,000</td><td></td></tr>
+<tr><td>5月</td><td>1,500h</td><td>156,000</td><td>正常圏内の最高</td></tr>
+<tr><td>6月</td><td>1,000h</td><td>116,000</td><td>正常圏内の最低</td></tr>
+<tr><td>7月</td><td>1,700h</td><td>190,000</td><td><b>正常操業圏(900〜1,600h)外 → 除外</b></td></tr>
+</table>
+<div class="formula">変動費率 =(156,000 − 116,000)÷(1,500 − 1,000)= <b>@80</b><br>固定費 = 116,000 − 80 × 1,000 = <b>36,000</b>(最高点で検算:156,000 − 120,000 = 36,000)</div>
+<h4>📝 例題(問題→手順→計算式→答え→なぜ?)</h4>
+<div class="example">
+<div class="ex-head"><span class="ex-tag">例題</span><b>高低点法から予算へ</b></div>
+<div class="ex-body">
+<p class="ex-q">上の分解結果(変動費率@80円・固定費36,000円)を使って、操業度1,300時間の月の製造間接費予算を求めよ。また、7月(1,700h)のデータを誤って使った場合の変動費率は?</p>
+<details class="ansbox"><summary>解答・解説を見る</summary>
+<div class="ansbox-body">
+<p class="ex-lbl">① 手順</p>
+<ol class="ex-step"><li>予算=80×1,300+36,000</li><li>誤り:最高点を7月にすると (190,000−116,000)÷(1,700−1,000)</li></ol>
+<p class="ex-lbl">② 計算式</p>
+<div class="formula">予算=104,000+36,000=140,000/誤った変動費率=74,000÷700=@105.7…</div>
+<p class="ex-lbl">③ 答え</p>
+<p class="ex-ans">予算<b>140,000円</b>/7月を使うと変動費率が約@105.7円と大きくゆがむ</p>
+<p class="ex-why"><b>④ なぜ?</b> 高低点法は2点しか使わないので、異常値1つで結果が大きく変わります。問題文の「正常操業圏」の指示は必ずチェック。</p>
+</div>
+</details>
+</div>
+</div>
+<h4>🚫 ひっかけ・よくあるミス</h4>
+<div class="warn"><ul class="ltrap"><li>正常操業圏外のデータを最高点・最低点に使う。</li><li>原価が最高・最低の月を選ぶ → 選ぶのは<b>操業度</b>が最高・最低の月。</li><li>固定費の計算で変動費率を掛け忘れる。</li></ul></div>
+<div class="lsum"><b>📌 3行まとめ</b><ol><li>操業度の最高点・最低点を結ぶ</li><li>変動費率=原価差÷操業度差</li><li>正常操業圏外は除外</li></ol></div>
+<p class="lnext">➡ <b>次回へ</b>:第32・33回で直接原価計算(基礎⑮⑯)。 　🔗 関連:<a href="ko-boki-3.html">工業簿記③</a></p>
+<label class="lchk"><input type="checkbox" data-lid="ko-kl-31"> この回を復習した(チェックはこの端末に保存)</label>
+</div>
+
+<div class="card acc lec ind" id="kl-32">
+<div class="cardhead"><h3><span class="lno">第32・33回</span> 直接原価計算(前半・後半/基礎⑮⑯) — 損益計算書と固定費調整</h3><span class="freq s3">第5問頻出</span></div>
+<div class="lmeta"><a href="https://www.youtube.com/watch?v=AmXHv-MkVNE" target="_blank" rel="noopener">▶ 工業簿記⑮【直接原価計算(前半)】改訂版</a> <span class="llen">⏱ 1:44:09</span> <span class="lbadge f">無料</span><br><a href="https://www.youtube.com/watch?v=b-SfFoXZC_Y" target="_blank" rel="noopener">▶ 工業簿記⑯【直接原価計算(後半)】固定費調整</a> <span class="llen">⏱ 38:06</span> <span class="lbadge f">無料</span></div>
+<div class="lgoal"><b>🎯 この回のゴール</b><span>直接原価計算の<b>損益計算書</b>(変動製造マージン・貢献利益)を作り、全部原価計算との<b>営業利益の差</b>を<b>固定費調整</b>で説明・計算できる。</span></div>
+<h4>📖 用語ミニ辞典</h4>
+<dl class="ldict"><dt>直接原価計算</dt><dd>変動製造原価だけを製品原価とし、固定製造原価は発生した期間の費用(期間原価)とする方法。</dd><dt>全部原価計算</dt><dd>固定製造原価も含めたすべての製造原価を製品原価とする方法(外部報告用)。</dd><dt>変動製造マージン</dt><dd>売上高−変動売上原価。</dd><dt>貢献利益</dt><dd>変動製造マージン−変動販売費。</dd><dt>固定費調整</dt><dd>直接原価計算の営業利益に、期末・期首在庫に含まれる固定製造原価を加減して全部原価計算の営業利益に直すこと。</dd></dl>
+<h4>🧭 講義の流れ(この回で扱う順番)</h4>
+<ol class="steps"><li>前半:全部原価計算の問題点(生産量を増やすと在庫に固定費が繰り越され利益が増える)</li><li>前半:直接原価計算のPLの形</li><li>前半:全部原価計算のPLとの比較</li><li>後半:利益の差の原因=在庫に含まれる固定製造原価</li><li>後半:固定費調整の計算(期首在庫がある場合)</li></ol>
+<h4>💡 なぜ?(理屈)</h4>
+<p>全部原価計算では、作りすぎて在庫が増えると、固定製造原価の一部が在庫として来期に繰り越され、今期の費用が減って<b>売れていないのに利益が増える</b>という現象が起きます。直接原価計算は固定製造原価を全額その期の費用にするので、利益が販売量だけで決まり、CVP分析と相性がいい。両者の利益の差は<b>在庫に入っている固定製造原価の分だけ</b>です。</p>
+<h4>✍️ 仕訳・計算の型</h4>
+<p>例:生産1,000個・販売800個(期首在庫なし)、販売単価1,000円、変動製造原価@400円、変動販売費@50円、固定製造原価200,000円、固定販売費・一般管理費100,000円。</p>
+<table class="tbl">
+<tr><th>直接原価計算</th><th>金額</th><th>全部原価計算</th><th>金額</th></tr>
+<tr><td>売上高</td><td>800,000</td><td>売上高</td><td>800,000</td></tr>
+<tr><td>変動売上原価(800×400)</td><td>320,000</td><td>売上原価(800×600)</td><td>480,000</td></tr>
+<tr><td>変動製造マージン</td><td>480,000</td><td>売上総利益</td><td>320,000</td></tr>
+<tr><td>変動販売費(800×50)</td><td>40,000</td><td>販売費・一般管理費</td><td>140,000</td></tr>
+<tr><td>貢献利益</td><td>440,000</td><td></td><td></td></tr>
+<tr><td>固定費(200,000+100,000)</td><td>300,000</td><td></td><td></td></tr>
+<tr><td><b>営業利益</b></td><td><b>140,000</b></td><td><b>営業利益</b></td><td><b>180,000</b></td></tr>
+</table>
+<div class="formula">差額40,000 = 期末在庫200個 × 固定製造原価@200(200,000÷1,000個)<br>全部原価の営業利益 = 直接原価の営業利益 + 期末在庫の固定製造原価 − 期首在庫の固定製造原価</div>
+<h4>📝 例題(問題→手順→計算式→答え→なぜ?)</h4>
+<div class="example">
+<div class="ex-head"><span class="ex-tag">例題</span><b>期首在庫がある固定費調整</b></div>
+<div class="ex-body">
+<p class="ex-q">直接原価計算による営業利益140,000円。期首製品100個(1個あたり固定製造原価@180円を含む)、期末製品200個(1個あたり固定製造原価@200円を含む)。全部原価計算による営業利益は?</p>
+<details class="ansbox"><summary>解答・解説を見る</summary>
+<div class="ansbox-body">
+<p class="ex-lbl">① 手順</p>
+<ol class="ex-step"><li>期末在庫の固定製造原価=200×200(来期へ繰越 → 全部原価の方が費用が少ない → 加算)</li><li>期首在庫の固定製造原価=100×180(前期から繰り越されて今期費用化 → 減算)</li></ol>
+<p class="ex-lbl">② 計算式</p>
+<div class="formula">140,000+40,000−18,000=162,000</div>
+<p class="ex-lbl">③ 答え</p>
+<p class="ex-ans">全部原価計算の営業利益<b>162,000円</b></p>
+<p class="ex-why"><b>④ なぜ?</b> 「期末は足す、期首は引く」。期末在庫に入った固定費は全部原価計算では今期の費用にならない(来期へ)から全部原価の利益が大きくなる、期首在庫の固定費は前期の分が今期費用になるから小さくなる、と理由で覚えます。</p>
+</div>
+</details>
+</div>
+</div>
+<h4>🚫 ひっかけ・よくあるミス</h4>
+<div class="warn"><ul class="ltrap"><li>直接原価計算で固定製造原価を製品原価に含める。</li><li>固定費調整の加減を逆にする(期末=加算、期首=減算)。</li><li>変動販売費を変動売上原価に含める(変動製造マージンの段階を飛ばす)。</li></ul></div>
+<div class="lsum"><b>📌 3行まとめ</b><ol><li>直接原価=変動費だけが製品原価</li><li>PL:変動製造マージン→貢献利益→営業利益</li><li>全部原価利益=直接原価利益+期末固定費−期首固定費</li></ol></div>
+<p class="lnext">➡ <b>次回へ</b>:第34回で本社工場会計。 　🔗 関連:<a href="ko-boki-3.html">工業簿記③</a></p>
+<label class="lchk"><input type="checkbox" data-lid="ko-kl-32"> この回を復習した(チェックはこの端末に保存)</label>
+</div>
+
+<div class="card acc lec ind" id="kl-34">
+<div class="cardhead"><h3><span class="lno">第34回</span> 本社工場会計 — 工場元帳と本社勘定・工場勘定</h3><span class="freq s2">第4問頻出</span></div>
+<div class="lmeta"><a href="https://www.youtube.com/watch?v=Ofz07mZVXT8" target="_blank" rel="noopener">▶ 工業簿記【本社工場会計】</a> <span class="llen">⏱ 49:51</span> <span class="lbadge f">無料</span></div>
+<div class="lgoal"><b>🎯 この回のゴール</b><span>工場の帳簿を独立させた場合に、<b>工場に置かれている勘定</b>を確認し、本社・工場それぞれの仕訳(本社勘定・工場勘定)を書ける。</span></div>
+<h4>📖 用語ミニ辞典</h4>
+<dl class="ldict"><dt>工場会計の独立</dt><dd>工場に帳簿(工場元帳)を置き、製造に関する取引を工場で記帳すること。</dd><dt>本社勘定(工場側)/工場勘定(本社側)</dt><dd>本社と工場の間の取引を記録する照合勘定。貸借逆で一致(本支店会計と同じ)。</dd><dt>工場に置かれる勘定</dt><dd>問題文で指定される(材料・賃金・製造間接費・仕掛品・製品など)。指定のない勘定は本社にある。</dd></dl>
+<h4>🧭 講義の流れ(この回で扱う順番)</h4>
+<ol class="steps"><li>本支店会計(商業簿記第32回)と同じ構造であることを確認</li><li>問題文で「工場の勘定」を最初にチェック</li><li>工場にない勘定(現金・買掛金・売上など)が絡む取引は本社勘定で処理</li><li>本社側の仕訳(工場勘定)</li></ol>
+<h4>💡 なぜ?(理屈)</h4>
+<p>工場には現金も銀行口座もない(本社が支払う)ことが多いので、工場で材料を受け入れても「買掛金」は工場の帳簿にありません。そこで工場は相手科目を<b>本社</b>にしておき、本社は相手科目を<b>工場</b>にする。問題を解くときは、<b>仕訳の各科目が工場にあるかないかを1つずつ確認し、ない科目を「本社」(または「工場」)に置き換える</b>だけです。</p>
+<h4>✍️ 仕訳・計算の型</h4>
+<p>工場の勘定:材料・賃金・製造間接費・仕掛品・本社(製品は本社にある場合)</p>
+<table class="tbl">
+<tr><th>取引</th><th>工場の仕訳</th><th>本社の仕訳</th></tr>
+<tr><td>本社が材料300,000円を掛で購入、工場の倉庫へ直送</td><td>(借)材料300,000/(貸)本社300,000</td><td>(借)工場300,000/(貸)買掛金300,000</td></tr>
+<tr><td>本社が工場の賃金200,000円を現金で支払</td><td>(借)賃金200,000/(貸)本社200,000</td><td>(借)工場200,000/(貸)現金200,000</td></tr>
+<tr><td>工場で完成した製品500,000円を本社へ納入</td><td>(借)本社500,000/(貸)仕掛品500,000</td><td>(借)製品500,000/(貸)工場500,000</td></tr>
+</table>
+<h4>📝 例題(問題→手順→計算式→答え→なぜ?)</h4>
+<div class="example">
+<div class="ex-head"><span class="ex-tag">例題</span><b>工場の仕訳</b></div>
+<div class="ex-body">
+<p class="ex-q">工場の勘定:材料・賃金・製造間接費・仕掛品・製品・本社。本社が工場の機械の減価償却費80,000円を計上した(減価償却累計額は本社)。工場と本社の仕訳は?</p>
+<details class="ansbox"><summary>解答・解説を見る</summary>
+<div class="ansbox-body">
+<p class="ex-lbl">① 手順</p>
+<ol class="ex-step"><li>もとの仕訳:(借)製造間接費80,000/(貸)機械減価償却累計額80,000</li><li>工場:製造間接費はある・累計額はない → 本社に置き換え</li><li>本社:製造間接費はない → 工場に置き換え</li></ol>
+<p class="ex-lbl">③ 答え</p>
+<p class="ex-ans">工場:(借)製造間接費80,000/(貸)本社80,000 本社:(借)工場80,000/(貸)機械減価償却累計額80,000</p>
+<p class="ex-why"><b>④ なぜ?</b> まず「会社全体として1本の仕訳」を書き、それを工場の勘定にあるものとないもので切り分ける——この2段階で解くと、どんな取引でも迷いません。</p>
+</div>
+</details>
+</div>
+</div>
+<h4>🚫 ひっかけ・よくあるミス</h4>
+<div class="warn"><ul class="ltrap"><li>工場の仕訳に工場にない勘定(買掛金・現金)を書く。</li><li>本社勘定と工場勘定を逆に使う。</li><li>製品勘定がどちらにあるかの指定を見落とす。</li></ul></div>
+<div class="lsum"><b>📌 3行まとめ</b><ol><li>まず全社の仕訳を書く</li><li>工場にない科目は「本社」に置き換え</li><li>本社勘定と工場勘定は貸借逆で一致</li></ol></div>
+<p class="lnext">➡ <b>次回へ</b>:第35回で営業費計算。 　🔗 関連:<a href="ko-boki-1.html">工業簿記①</a></p>
+<label class="lchk"><input type="checkbox" data-lid="ko-kl-34"> この回を復習した(チェックはこの端末に保存)</label>
+</div>
+
+<div class="card acc lec ind" id="kl-35">
+<div class="cardhead"><h3><span class="lno">第35回</span> 営業費計算 — 販売費・一般管理費の分類と配賦</h3><span class="freq s1">頻出★</span></div>
+<div class="lmeta"><a href="https://www.youtube.com/watch?v=3n-mTdfqPfA" target="_blank" rel="noopener">▶ 工業簿記【営業費計算】</a> <span class="llen">⏱ 19:23</span> <span class="lbadge f">無料</span></div>
+<div class="lgoal"><b>🎯 この回のゴール</b><span>営業費(販売費・一般管理費)の分類(<b>形態別・機能別・直接/間接</b>)を理解し、製品別に配賦して<b>製品別の営業利益</b>を出せる。</span></div>
+<h4>📖 用語ミニ辞典</h4>
+<dl class="ldict"><dt>営業費</dt><dd>販売費と一般管理費の総称。</dd><dt>注文獲得費</dt><dd>注文をとるための費用(広告宣伝費・販売員の給料など)。</dd><dt>注文履行費</dt><dd>注文を果たすための費用(運送費・保管費・集金費など)。</dd><dt>直接営業費/間接営業費</dt><dd>特定の製品・地域に直接かかった/共通にかかった(配賦が必要)。</dd></dl>
+<h4>🧭 講義の流れ(この回で扱う順番)</h4>
+<ol class="steps"><li>営業費の分類(形態別・機能別・製品との関連)</li><li>直接営業費は製品別に賦課、間接営業費は売上高などで配賦</li><li>製品別・地域別の営業利益の計算</li></ol>
+<h4>💡 なぜ?(理屈)</h4>
+<p>製造原価だけでなく営業費まで製品別に配ると、「売上は大きいが広告費がかさんで実は儲かっていない製品」が見えてきます。営業費計算は、製造原価計算と同じ「直接費は賦課・間接費は配賦」の発想を販売・管理の領域に広げたものです。</p>
+<h4>✍️ 仕訳・計算の型</h4>
+<table class="tbl">
+<tr><th>分類の視点</th><th>例</th></tr>
+<tr><td>形態別</td><td>給料・広告宣伝費・運賃・減価償却費</td></tr>
+<tr><td>機能別</td><td>注文獲得費(広告・販売員給料)/注文履行費(運送・保管・集金)/一般管理費</td></tr>
+<tr><td>製品との関連</td><td>直接営業費(製品A専用の広告)/間接営業費(本社の総務費)</td></tr>
+</table>
+<div class="formula">間接営業費の配賦:600,000円を売上高(A製品3,000,000円・B製品1,000,000円)で配賦 → A 450,000/B 150,000</div>
+<h4>📝 例題(問題→手順→計算式→答え→なぜ?)</h4>
+<div class="example">
+<div class="ex-head"><span class="ex-tag">例題</span><b>製品別の営業利益</b></div>
+<div class="ex-body">
+<p class="ex-q">A製品:売上高3,000,000円・売上原価1,800,000円・直接営業費300,000円。B製品:売上高1,000,000円・売上原価500,000円・直接営業費100,000円。間接営業費600,000円は売上高の比で配賦。製品別の営業利益は?</p>
+<details class="ansbox"><summary>解答・解説を見る</summary>
+<div class="ansbox-body">
+<p class="ex-lbl">① 手順</p>
+<ol class="ex-step"><li>間接営業費の配賦:3,000,000:1,000,000=3:1</li><li>営業利益=売上高−売上原価−直接営業費−配賦額</li></ol>
+<p class="ex-lbl">② 計算式</p>
+<div class="formula">A:3,000,000−1,800,000−300,000−450,000=450,000/B:1,000,000−500,000−100,000−150,000=250,000</div>
+<p class="ex-lbl">③ 答え</p>
+<p class="ex-ans">A製品450,000円、B製品250,000円</p>
+<p class="ex-why"><b>④ なぜ?</b> 売上高はAが3倍でも、営業利益は1.8倍。売上高営業利益率はA15%・B25%で、実はBの方が効率がいい——製品別に営業費を配る意味がここにあります。</p>
+</div>
+</details>
+</div>
+</div>
+<h4>🚫 ひっかけ・よくあるミス</h4>
+<div class="warn"><ul class="ltrap"><li>直接営業費まで配賦基準で配る。</li><li>営業費を製造原価に含める。</li></ul></div>
+<div class="lsum"><b>📌 3行まとめ</b><ol><li>営業費=販売費+一般管理費</li><li>直接は賦課・間接は配賦(製造原価と同じ発想)</li><li>製品別営業利益で収益性を比較</li></ol></div>
+<p class="lnext">➡ <b>次回へ</b>:これで工業簿記35回が完了。<a href="drill.html">実戦ドリル</a>・<a href="mock.html">模試</a>で仕上げへ。 　🔗 関連:<a href="ko-boki-3.html">工業簿記③</a></p>
+<label class="lchk"><input type="checkbox" data-lid="ko-kl-35"> この回を復習した(チェックはこの端末に保存)</label>
 </div>
 
 <div class="card acc" id="kfinal">
@@ -464,6 +1610,31 @@
 <li>まちがえた論点は各リンク先の丁寧版+例題で戻り学習</li>
 </ol>
 </div>
+
+<script>
+(function(){
+var KEY='boki2-lec-done';
+function load(){try{return JSON.parse(localStorage.getItem(KEY)||'{}');}catch(e){return {};}}
+function save(o){try{localStorage.setItem(KEY,JSON.stringify(o));}catch(e){}}
+function upd(){
+ document.querySelectorAll('.lprog').forEach(function(p){
+  var kind=p.getAttribute('data-kind');
+  var boxes=document.querySelectorAll('.lchk input[data-lid^="'+kind+'-"]');
+  var n=0;boxes.forEach(function(b){if(b.checked)n++;});
+  p.querySelector('b').textContent=n+' / '+boxes.length;
+  p.querySelector('i').style.width=(boxes.length?Math.round(n/boxes.length*100):0)+'%';
+ });
+}
+var st=load();
+document.querySelectorAll('.lchk input:not([data-bound])').forEach(function(b){
+ b.setAttribute('data-bound','1');
+ var id=b.getAttribute('data-lid');
+ b.checked=!!st[id];
+ b.addEventListener('change',function(){var o=load();o[id]=b.checked;save(o);upd();if(b.checked&&window.showToast)showToast('復習済みにしました ✅');});
+});
+upd();
+})();
+</script>
 
 <div class="pager" data-pager></div>
 </main>

@@ -52,6 +52,77 @@
 <div class="warn">⚠️ 利益は<b>上から順に小さくなるとは限らない</b>:売上総利益→営業利益は必ず減るが、営業外収益が大きければ経常利益は増え得る。特別利益が大きければ税引前も増え得る。「段階がある」ことだけが確実。</div>
 </div>
 
+<div class="card acc" id="f1b">
+<div class="cardhead"><h3>🔑 暗記チェック① PL虫食い — 声に出して埋める</h3><span class="freq s3">暗記の試金石</span></div>
+<p>動画のゴールは「<b>上から順に何も見ないで言える</b>」。虫食いを埋めて、全部正解になるまで繰り返しましょう。</p>
+<div class="membox">
+<p class="memline">売上高 から <input class="mblank" data-a="売上原価" style="width:110px;font-size:16px"> を引いて <input class="mblank" data-a="売上総利益" style="width:130px;font-size:16px">。</p>
+<p class="memline">そこから <input class="mblank" data-a="販売費および一般管理費|販売費及び一般管理費" style="width:210px;font-size:16px"> を引いて <input class="mblank" data-a="営業利益" style="width:110px;font-size:16px">。</p>
+<p class="memline">営業外収益を足し、営業外費用を引いて <input class="mblank" data-a="経常利益" style="width:110px;font-size:16px">。</p>
+<p class="memline">特別利益を足し、特別損失を引いて <input class="mblank" data-a="税引前当期純利益" style="width:160px;font-size:16px">。</p>
+<p class="memline"><input class="mblank" data-a="法人税、住民税及び事業税|法人税住民税及び事業税|法人税等" style="width:190px;font-size:16px"> を引いて <input class="mblank" data-a="当期純利益" style="width:110px;font-size:16px">。</p>
+</div>
+<div class="chips" style="margin-top:10px">
+<button class="btn-score" id="mem-score" type="button">🔍 採点する</button>
+<button class="btn-score" id="mem-reset" type="button">🔄 クリア</button>
+</div>
+<p id="mem-result" style="font-weight:800;margin-top:8px"></p>
+<div class="tip">💡 順番も大事:「<b>売上総利益→営業利益→経常利益→税引前当期純利益→当期純利益</b>」の5段階利益だけを縦に言えれば半分できたも同然。</div>
+</div>
+
+<div class="card acc" id="f3b">
+<div class="cardhead"><h3>🔑 暗記チェック② BS分類虫食い — ルールを埋める</h3><span class="freq s3">分類の型</span></div>
+<div class="membox">
+<p class="memline">資産の部は <input class="mblank" data-a="流動資産" style="width:110px;font-size:16px"> と <input class="mblank" data-a="固定資産" style="width:110px;font-size:16px"> と <input class="mblank" data-a="繰延資産" style="width:110px;font-size:16px"> に分かれる。</p>
+<p class="memline">負債の部は <input class="mblank" data-a="流動負債" style="width:110px;font-size:16px"> と <input class="mblank" data-a="固定負債" style="width:110px;font-size:16px"> に分かれる。</p>
+<p class="memline">分類のルール①は <input class="mblank" data-a="営業循環基準" style="width:140px;font-size:16px">(主たる営業活動のサイクル内にあるか)。</p>
+<p class="memline">分類のルール②は <input class="mblank" data-a="1年基準|一年基準" style="width:110px;font-size:16px">(決算日から1年以内か)。</p>
+<p class="memline">資産・負債を流動性の高い順に並べる決まりを <input class="mblank" data-a="流動性配列法" style="width:140px;font-size:16px"> という。</p>
+</div>
+<div class="chips" style="margin-top:10px">
+<button class="btn-score" id="mem2-score" type="button">🔍 採点する</button>
+<button class="btn-score" id="mem2-reset" type="button">🔄 クリア</button>
+</div>
+<p id="mem2-result" style="font-weight:800;margin-top:8px"></p>
+<div class="warn">⚠️ ひっかけ:営業循環基準は「1年を超えても流動」。<b>ルール①が先</b>(売掛金など)。ルール①で流動にならなかったものだけルール②へ。</div>
+</div>
+
+<script>
+(function(){
+function nrm(s){return (s==null?'':String(s)).replace(/[\s\u3000]/g,'');}
+function bindMem(btnId,resId){
+ var btn=document.getElementById(btnId),res=document.getElementById(resId);
+ if(!btn)return;
+ btn.addEventListener('click',function(){
+  var total=0,ok=0,bad=[];
+  document.querySelectorAll('.mblank').forEach(function(el){
+   total++;
+   var alts=(el.dataset.a+'|'+(el.dataset.alt||'')).split('|').map(nrm);
+   var v=nrm(el.value);
+   var hit=v!==''&&alts.indexOf(v)>=0;
+   el.classList.remove('ok','bad');el.classList.add(hit?'ok':'bad');
+   if(hit)ok++;else bad.push(alts[0]);
+  });
+  res.textContent=total+'問中 '+ok+'問正解'+(bad.length?' — 正解: '+bad.join(' / '):' 🎉 完璧!');
+  if(window.showToast)showToast(ok+' / '+total+'問正解');
+ });
+}
+bindMem('mem-score','mem-result');
+bindMem('mem2-score','mem2-result');
+document.getElementById('mem-reset').addEventListener('click',function(){document.querySelectorAll('.mblank').forEach(function(e){e.value='';e.classList.remove('ok','bad');});document.getElementById('mem-result').textContent='';});
+document.getElementById('mem2-reset').addEventListener('click',function(){document.querySelectorAll('.mblank').forEach(function(e){e.value='';e.classList.remove('ok','bad');});document.getElementById('mem2-result').textContent='';});
+})();
+</script>
+<style>
+.mblank{border:1.5px solid #cfcfc4;border-bottom:2.5px solid #925f0a;border-radius:6px;background:#fffdf8;padding:6px 8px;font-family:inherit}
+.mblank.ok{border-color:#3a8f5a;background:#eef7f0;border-bottom-color:#3a8f5a}
+.mblank.bad{border-color:#c04747;background:#fbeeec;border-bottom-color:#c04747}
+.membox{background:#fffdf8;border:1px dashed #cfcfc4;border-radius:12px;padding:14px 16px}
+.memline{margin:9px 0;font-size:15px;line-height:2.1}
+.btn-score{font-size:14px;padding:8px 14px;border:1px solid #cfcfc4;border-radius:999px;background:#fffdf8;cursor:pointer;margin-right:8px}
+@media print{.mblank{border-style:solid}}
+</style>
+
 <div class="card acc" id="f2">
 <div class="cardhead"><h3>利益の段階イメージ図 — 「日常か非日常か」で縦に割る</h3><span class="freq s3">理解の核</span></div>
 <div class="stairmap">

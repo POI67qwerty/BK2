@@ -442,6 +442,7 @@ qsrc = open('/home/user/js/quiz.js', encoding='utf-8').read()
 swq = json.loads(re.search(r'var SWQ\s*=\s*(\[.*?\]);\n', qsrc, re.S).group(1))
 qaq = json.loads(re.search(r'var QAQ\s*=\s*(\[.*?\]);\n', qsrc, re.S).group(1))
 fq = json.loads(re.search(r'var FQ\s*=\s*(\[.*?\]);\n', qsrc, re.S).group(1))
+kq = json.loads(re.search(r'var KQ\s*=\s*(\[.*?\]);\n', qsrc, re.S).group(1))
 
 story.append(Paragraph('A. 仕訳問題(%d問)' % len(swq), S['h2']))
 for i, q in enumerate(swq, 1):
@@ -469,6 +470,15 @@ CATL3 = {'商':'商業簿記','連':'連結会計','工':'工業簿記'}
 for i, q in enumerate(fq, 1):
     story.append(KeepTogether([
         Paragraph('[%d] %s(%s) → %s' % (i, q['t'], CATL3[q['cat']], FDL[q['a']]), S['q']),
+        Paragraph('MEMO:%s' % q['exp'], S['memo']),
+    ]))
+
+story.append(Paragraph('D. 区分ドリル — これはP/Lのどこ?流動?固定?(%d問)' % len(kq), S['h2']))
+story.append(Paragraph('P/L区分:売上原価/販売費および一般管理費/営業外収益/営業外費用/特別利益/特別損失 — BS区分:流動資産/固定資産/流動負債/固定負債', S['sub']))
+CATLK = {'pl':'P/L区分','bs':'BS流動・固定'}
+for i, q in enumerate(kq, 1):
+    story.append(KeepTogether([
+        Paragraph('[%d] %s(%s) → %s' % (i, q['q'], CATLK[q['g']], q['a']), S['q']),
         Paragraph('MEMO:%s' % q['exp'], S['memo']),
     ]))
 

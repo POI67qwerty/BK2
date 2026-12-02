@@ -174,8 +174,111 @@ function fqResult(box){
 }
 document.getElementById("fq-start").addEventListener("click",fqStart);
 
+/* ---- 区分ドリル(P/Lのどこ?・流動か固定か?) ---- */
+var KOPT={"pl":["売上原価","販売費および一般管理費","営業外収益","営業外費用","特別利益","特別損失"],"bs":["流動資産","固定資産","流動負債","固定負債"]};
+var KQ=[
+{"g": "pl", "q": "商品評価損", "a": "売上原価", "exp": "必ず売上原価に含めて表示(精算表では仕入に振替)。販管費・営業外費用にしない。"},
+{"g": "pl", "q": "仕入割引", "a": "売上原価", "exp": "早期支払の見返りだが、売上原価の控除として表示する(売上割引は収益控除とセットで覚える)。"},
+{"g": "pl", "q": "棚卸減耗損(正常なもの)", "a": "売上原価", "exp": "原価性あり=売上原価(または販管費)表示。異常なものは営業外費用・特別損失へ。"},
+{"g": "pl", "q": "本社従業員の給料", "a": "販売費および一般管理費", "exp": "営業活動の人件費。工場の給料なら製造原価(工業簿記)。"},
+{"g": "pl", "q": "広告宣伝費", "a": "販売費および一般管理費", "exp": "販売促進の典型費用。"},
+{"g": "pl", "q": "貸倒引当金繰入額(売上債権分)", "a": "販売費および一般管理費", "exp": "売上債権の貸倒は商品販売の付随コスト=販管費。"},
+{"g": "pl", "q": "貸倒引当金繰入額(営業外債権分)", "a": "営業外費用", "exp": "貸付金などの貸倒は財務活動のコスト=営業外費用。"},
+{"g": "pl", "q": "貸倒損失(売掛金の回収不能)", "a": "販売費および一般管理費", "exp": "売上債権分は販管費。営業外債権分なら営業外費用。"},
+{"g": "pl", "q": "商品保証引当金繰入額", "a": "販売費および一般管理費", "exp": "修理保証=売上に付随する費用。"},
+{"g": "pl", "q": "賞与引当金繰入額", "a": "販売費および一般管理費", "exp": "労務費として販管費に表示。"},
+{"g": "pl", "q": "返品調整引当金繰入額", "a": "販売費および一般管理費", "exp": "返品見込額の原価ぶん=販管費。"},
+{"g": "pl", "q": "減価償却費(事務所の備品)", "a": "販売費および一般管理費", "exp": "営業用資産の償却は販管費。"},
+{"g": "pl", "q": "支払利息", "a": "営業外費用", "exp": "「利息は営業外」——講義が最強調するルール。"},
+{"g": "pl", "q": "受取利息", "a": "営業外収益", "exp": "利息は営業外。預金利息・貸付金の利息も同じ。"},
+{"g": "pl", "q": "受取配当金", "a": "営業外収益", "exp": "財務的収益=営業外収益。"},
+{"g": "pl", "q": "償却債権取立益", "a": "営業外収益", "exp": "貸倒れにした債権が後から回収できたときの営業外収益。"},
+{"g": "pl", "q": "有価証券売却損(その他有価証券)", "a": "営業外費用", "exp": "売却損益は営業外損益。子会社株式なら特別損失。"},
+{"g": "pl", "q": "為替差損(外貨建買掛金・円安)", "a": "営業外費用", "exp": "債務+円安=払う円が増える=損。営業外損益に表示。"},
+{"g": "pl", "q": "為替差益(外貨建売掛金・円安)", "a": "営業外収益", "exp": "債権+円安=受け取る円が増える=益。"},
+{"g": "pl", "q": "社債発行費", "a": "営業外費用", "exp": "社債発行の直接費用=営業外費用。"},
+{"g": "pl", "q": "繰延資産償却費(開業費)", "a": "営業外費用", "exp": "創立費・開業費・社債発行費などの償却は営業外費用。"},
+{"g": "pl", "q": "修繕引当金繰入額", "a": "営業外費用", "exp": "2〜3年に1回の大修理=営業外費用(商品保証とは逆)。"},
+{"g": "pl", "q": "退職給付引当金繰入額", "a": "営業外費用", "exp": "2級では営業外費用に表示。"},
+{"g": "pl", "q": "固定資産売却益", "a": "特別利益", "exp": "固定資産の売買損益=特別損益(本業でも営業外でもない非日常)。"},
+{"g": "pl", "q": "固定資産除却損", "a": "特別損失", "exp": "除却損=帳簿価額をゼロにしたときの損=特別損失。"},
+{"g": "pl", "q": "火災による棚卸資産の喪失", "a": "特別損失", "exp": "異常な状態を原因とする損失=特別損失(または営業外費用)。"},
+{"g": "pl", "q": "投資不動産売却損", "a": "特別損失", "exp": "投資不動産の売却損益も特別損益。"},
+{"g": "pl", "q": "子会社株式売却損", "a": "特別損失", "exp": "子会社・関連会社株式の売却損益は必ず特別損益(ひっかかりやすい)。"},
+{"g": "pl", "q": "地震による工場の損失", "a": "特別損失", "exp": "自然災害=非日常の代表。ニュースの「特別損失を計上」の正体。"},
+{"g": "bs", "q": "普通預金", "a": "流動資産", "exp": "いつでも引き出せる=流動性が高い。"},
+{"g": "bs", "q": "当座預金", "a": "流動資産", "exp": "小切手決済用だが現金化は即=流動資産。"},
+{"g": "bs", "q": "通知預金", "a": "流動資産", "exp": "解約すればすぐ現金化できる=流動資産。"},
+{"g": "bs", "q": "定期預金(預入期間9か月)", "a": "流動資産", "exp": "1年基準:1年以内に現金化できる=流動。"},
+{"g": "bs", "q": "定期預金(預入期間2年)", "a": "固定資産", "exp": "1年基準:現金化まで1年超=固定資産(投資その他の資産)。"},
+{"g": "bs", "q": "売掛金", "a": "流動資産", "exp": "営業循環基準:現金→商品→売掛金→現金の輪の中。1年を超えても流動。"},
+{"g": "bs", "q": "受取手形", "a": "流動資産", "exp": "営業循環基準で流動。"},
+{"g": "bs", "q": "商品・繰越商品", "a": "流動資産", "exp": "棚卸資産=営業循環の中。"},
+{"g": "bs", "q": "貯蔵品", "a": "流動資産", "exp": "棚卸資産として流動資産に表示(2級)。"},
+{"g": "bs", "q": "前払費用", "a": "流動資産", "exp": "1年以内に費用化する未経過分=流動資産。"},
+{"g": "bs", "q": "未収収益", "a": "流動資産", "exp": "すでに発生済み・翌期に受け取る=1年以内=流動。"},
+{"g": "bs", "q": "短期貸付金", "a": "流動資産", "exp": "1年以内に返済が来る貸付=流動。"},
+{"g": "bs", "q": "長期貸付金", "a": "固定資産", "exp": "返済が1年超先=固定資産(投資その他の資産)。"},
+{"g": "bs", "q": "長期貸付金のうち1年以内に返済期限が来る分", "a": "流動資産", "exp": "1年基準で「貸付金」として流動資産へ振り替える。"},
+{"g": "bs", "q": "建物・機械装置", "a": "固定資産", "exp": "有形固定資産の代表。"},
+{"g": "bs", "q": "土地", "a": "固定資産", "exp": "減価償却しない有形固定資産。"},
+{"g": "bs", "q": "建設仮勘定", "a": "固定資産", "exp": "建設中の資産=有形固定資産の最後に独立表示。"},
+{"g": "bs", "q": "のれん・ソフトウェア", "a": "固定資産", "exp": "無形固定資産=固定資産の一区分。"},
+{"g": "bs", "q": "その他有価証券", "a": "固定資産", "exp": "「その他」は原則固定資産(投資その他の資産)に分類。市場性があっても固定(ひっかけ)。"},
+{"g": "bs", "q": "子会社株式・関連会社株式", "a": "固定資産", "exp": "支配・影響力目的の長期保有=固定資産(投資その他の資産)。"},
+{"g": "bs", "q": "買掛金・支払手形", "a": "流動負債", "exp": "営業循環基準:仕入→買掛金→支払の輪の中。1年超でも流動負債。"},
+{"g": "bs", "q": "未払金・預り金", "a": "流動負債", "exp": "概ね1年以内に支払う=流動負債。"},
+{"g": "bs", "q": "前受収益・契約負債", "a": "流動負債", "exp": "翌期に収益化する(サービス提供する)=流動負債。"},
+{"g": "bs", "q": "未払費用・未払法人税等", "a": "流動負債", "exp": "1年以内に支払=流動負債。"},
+{"g": "bs", "q": "短期借入金", "a": "流動負債", "exp": "名前のとおり1年以内=流動負債。"},
+{"g": "bs", "q": "長期借入金", "a": "固定負債", "exp": "返済が1年超先=固定負債。"},
+{"g": "bs", "q": "長期借入金のうち1年以内に返済する分", "a": "流動負債", "exp": "1年基準で「要返済長期借入金」として流動負債へ。"},
+{"g": "bs", "q": "社債(償還が3年後)", "a": "固定負債", "exp": "償還まで1年超=固定負債。"},
+{"g": "bs", "q": "社債(1年以内に償還)", "a": "流動負債", "exp": "1年基準で流動負債へ振り替える。"},
+{"g": "bs", "q": "退職給付引当金", "a": "固定負債", "exp": "支払が長期先=固定負債の代表。"},
+{"g": "bs", "q": "修繕引当金", "a": "固定負債", "exp": "2〜3年に1回の大修理=1年超=固定負債。"},
+{"g": "bs", "q": "賞与引当金・事業税引当金", "a": "流動負債", "exp": "翌期に支払・納付=1年以内=流動負債。"}
+];
+/* ---- 区分ドリル(P/L区分・流動固定) ---- */
+var kDeck=[],kIdx=0,kScore=0,kStreak=0,kBest=0,kWrong=[],kLock=false;
+function kBar(){return '<div class="qprog"><span>第 '+(kIdx+1)+" 問 / "+kDeck.length+" 問</span><span>正解 "+kScore+" ・ 連続正解 "+kStreak+"(最高 "+kBest+")</span></div><div class=\"qbar\"><i style=\"width:"+Math.round(kIdx/kDeck.length*100)+"%\"></i></div>";}
+function kStart(){var cat=document.getElementById("kq-cat").value;var pool=KQ.filter(function(x){return cat==="all"||x.g===cat;});pool=pool.map(function(x){return x;});sh(pool);kDeck=pool;kIdx=0;kScore=0;kStreak=0;kWrong=[];kLock=false;kRender(null);}
+function kRender(res){
+ var box=document.getElementById("kq-play");
+ if(kIdx>=kDeck.length){kResult(box);return;}
+ var q=kDeck[kIdx],opts=KOPT[q.g],h=kBar();
+ h+='<p class="fqtopic">'+(kIdx+1)+". <b>"+esc(q.q)+"</b> は、どこに載る?"+"</p>";
+ h+='<div class="fqgrid'+(opts.length>4?" fg6":"")+'">';
+ opts.forEach(function(o,i){var n=i,cls="fqopt";
+  if(res){if(o===q.a)cls+=" ok";else if(res.pick===i)cls+=" ng";else cls+=" dim";}
+  h+='<button type="button" class="'+cls+'" data-n="'+n+'"><span class="fqt">'+esc(o)+"</span></button>";});
+ h+='</div>';
+ if(res){h+='<div class="qjudge '+(res.ok?"ok":"ng")+'">'+(res.ok?"⭕ 正解!":"❌ 正解: "+esc(q.a))+'</div><div class="qexp">💡 '+esc(q.exp)+'</div><div style="margin-top:12px"><button class="btn primary" id="kq-next">'+(kIdx+1<kDeck.length?"次の問題へ ▶":"結果を見る ▶")+"</button></div>";}
+ box.innerHTML=h;
+ if(!res){box.querySelectorAll(".fqopt").forEach(function(b){b.addEventListener("click",function(){if(kLock)return;kLock=true;kJudge(parseInt(b.getAttribute("data-n"),10));});});}
+ else{document.getElementById("kq-next").addEventListener("click",function(){kIdx++;kLock=false;kRender(null);});}
+}
+function kJudge(pick){
+ var q=kDeck[kIdx],opts=KOPT[q.g],ok=opts[pick]===q.a;
+ if(ok){q._ok=true;kScore++;kStreak++;if(kStreak>kBest)kBest=kStreak;if(window.showToast)showToast("連続正解 "+kStreak+"問 🔥");}
+ else{q._ok=false;kStreak=0;kWrong.push(q);}
+ kRender({pick:pick,ok:ok});
+}
+function kResult(box){
+ var pct=kDeck.length?Math.round(kScore/kDeck.length*100):0;
+ var h='<div class="card"><h3>結果発表 🎉</h3><p style="font-size:17px"><b>'+kDeck.length+" 問中 "+kScore+" 問正解("+pct+"%)</b> ・ 連続正解最高 "+kBest+" 問</p><div class=\"qsummary\"><div class=\"stline\">";
+ kDeck.forEach(function(q,i){h+='<span class="stpill '+(q._ok?"good":"bad")+'">'+(i+1)+"問目 "+(q._ok?"○":"×")+"</span>";});
+ h+='</div></div><div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap"><button class="btn primary" id="kq-again">もう一度(全問)</button>';
+ if(kWrong.length)h+='<button class="btn ghost" id="kq-wrong">まちがいだけ再テスト('+kWrong.length+"問)</button>";
+ h+="</div></div>";
+ box.innerHTML=h;
+ document.getElementById("kq-again").addEventListener("click",kStart);
+ var w=document.getElementById("kq-wrong");
+ if(w)w.addEventListener("click",function(){kDeck=kWrong.concat();sh(kDeck);kIdx=0;kScore=0;kStreak=0;kWrong=[];kLock=false;kRender(null);if(window.showToast)showToast("まちがえた"+kDeck.length+"問に再挑戦!");});
+}
+document.getElementById("kq-start").addEventListener("click",kStart);
 /* モード切替 */
-var MODES=[["mode-sw","sw-box"],["mode-qa","qa-box"],["mode-fq","fq-box"]];
+var MODES=[["mode-sw","sw-box"],["mode-qa","qa-box"],["mode-fq","fq-box"],["mode-kq","kq-box"]];
 MODES.forEach(function(m){
  var btn=document.getElementById(m[0]),box=document.getElementById(m[1]);
  if(!btn||!box)return;

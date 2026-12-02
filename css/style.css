@@ -523,3 +523,49 @@ footer{background:#141416;color:#9a9ea6;font-size:12px;padding:36px 20px 24px;ma
 .figjump:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(28,28,30,.14);color:var(--accent)}
 @media(max-width:700px){.figjump{bottom:calc(78px + env(safe-area-inset-bottom));left:12px;padding:9px 14px;font-size:12px}}
 @media print{.figjump{display:none!important}}
+
+/* 区分ドリルの6択グリッド */
+.fqgrid.fg6{grid-template-columns:repeat(3,1fr)}
+@media(max-width:560px){.fqgrid.fg6{grid-template-columns:repeat(2,1fr)}}
+
+/* ===== 講義ノート(1回=1ページ) ===== */
+.card.lec{scroll-margin-top:72px}
+.lec .cardhead h3{line-height:1.45}
+.lno{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.06em;color:#fff;background:var(--accent);border-radius:6px;padding:2px 9px;margin-right:6px;vertical-align:2px}
+.card.ind .lno{background:var(--ind)}
+.lmeta{font-size:13.5px;line-height:1.9;background:#fafaf7;border:1px solid var(--line);border-radius:9px;padding:8px 14px;margin:6px 0 12px}
+.lmeta a{font-weight:700;text-decoration:none;color:var(--accent)}
+.card.ind .lmeta a{color:var(--ind)}
+.lmeta a:hover{text-decoration:underline}
+.llen{font-size:12px;color:var(--faint);white-space:nowrap}
+.lbadge{display:inline-block;font-size:10.5px;font-weight:800;border-radius:99px;padding:1px 8px;vertical-align:1px;white-space:nowrap}
+.lbadge.f{background:var(--ok-soft);color:#14532d}
+.lbadge.m{background:#f5e9c8;color:#7a5200}
+.lgoal{display:flex;gap:10px;align-items:flex-start;background:var(--accent-soft);border-radius:10px;padding:11px 15px;margin:0 0 6px;font-size:14px}
+.card.ind .lgoal{background:var(--ind-soft)}
+.lgoal b{white-space:nowrap;color:var(--accent)}
+.card.ind .lgoal b{color:var(--ind)}
+.ldict{display:grid;grid-template-columns:minmax(120px,max-content) 1fr;gap:0;margin:8px 0 4px;border:1px solid var(--line);border-radius:10px;overflow:hidden;font-size:13.5px}
+.ldict dt{font-weight:800;padding:8px 12px;background:#fafaf7;border-bottom:1px solid var(--line)}
+.ldict dd{margin:0;padding:8px 12px;border-bottom:1px solid var(--line);color:var(--sub)}
+.ldict dt:last-of-type,.ldict dd:last-of-type{border-bottom:0}
+.ltrap{margin:0;padding-left:20px}
+.ltrap li{margin:4px 0}
+.lsum{border:1.5px solid var(--accent);border-radius:10px;padding:10px 16px;margin:16px 0 8px;background:#fff}
+.card.ind .lsum{border-color:var(--ind)}
+.lsum ol{margin:6px 0 0;padding-left:22px;font-weight:700}
+.lnext{font-size:13.5px;color:var(--sub);margin:10px 0 4px}
+.lchk{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--sub);margin-top:8px;cursor:pointer;user-select:none}
+.lchk input{width:18px;height:18px;accent-color:var(--ok)}
+.lprog{display:flex;align-items:center;gap:12px;font-size:13px;color:var(--sub);background:#fff;border:1px solid var(--line);border-radius:10px;padding:9px 14px;margin:0 0 12px}
+.lprog .lbar{flex:1;height:8px;background:var(--line);border-radius:99px;overflow:hidden}
+.lprog .lbar i{display:block;height:100%;width:0;background:var(--ok);border-radius:99px;transition:width .3s}
+.lprog b{color:var(--ink);white-space:nowrap}
+.ex-lbl{font-size:12px;font-weight:800;color:var(--faint);letter-spacing:.1em;margin:12px 0 2px}
+@media (max-width:640px){
+ .ldict{grid-template-columns:1fr}
+ .ldict dt{border-bottom:0;padding-bottom:2px}
+ .ldict dd{padding-top:2px}
+ .lgoal{flex-direction:column;gap:4px}
+ .lchk input{width:22px;height:22px}
+}
