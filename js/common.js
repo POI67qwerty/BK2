@@ -135,6 +135,18 @@ function navJump(e){
  closeDrawer();
 }
 document.addEventListener('click',navJump);
+/* allinone:本文中の「ページ名.html#id」リンクもセクション切替+該当カードへスクロールに変換 */
+document.addEventListener('click',function(e){
+ if(!IS_ALLINONE||e.defaultPrevented)return;
+ var a=e.target.closest?e.target.closest('main a[href]'):null;if(!a||a.hasAttribute('data-href'))return;
+ var h=a.getAttribute('href')||'';
+ var m=h.match(/^(?:\.\.\/)?(?:pages\/)?([\w-]+)\.html(?:#([\w-]+))?$/);if(!m)return;
+ var key=m[1]==='index'?'index.html':'pages/'+m[1]+'.html';
+ var id=SECID[key];if(!id)return;
+ e.preventDefault();
+ gotoAllinone(id);
+ if(m[2]){setTimeout(function(){var el=document.getElementById(m[2]);if(el){el.scrollIntoView({behavior:'smooth',block:'start'});el.classList.add('flash');setTimeout(function(){el.classList.remove('flash');},1600);}},350);}
+});
 
 /* ドロワー本体を生成 */
 var dOv=document.createElement('div');dOv.className='drawer-ov';

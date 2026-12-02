@@ -482,6 +482,30 @@ for i, q in enumerate(kq, 1):
         Paragraph('MEMO:%s' % q['exp'], S['memo']),
     ]))
 
+# ============ 用語辞典(glossary_src) ============
+import sys as _sys, html as _html
+_sys.path.insert(0, '/home/user/glossary_src')
+from glib import G as _G, CATS as _CATS
+import gl_sho as _gs, gl_ko as _gk  # noqa
+story.append(PageBreak())
+story.append(Paragraph('⑦ 用語辞典 — 2級で初めて出る用語(全%d語)' % len(_G), S['h1']))
+story.append(Paragraph('[3級] は3級で習った語のうち2級で使い方が広がるもの。それ以外はすべて2級で初めて出る用語。サイトの用語集ではひらがな検索・講義ノートへのリンクが使えます。', S['sub']))
+for _k, _lab, _g, _ic in _CATS:
+    _xs = [x for x in _G if x['cat'] == _k]
+    if not _xs:
+        continue
+    story.append(Paragraph('%s(%d語)' % (_lab, len(_xs)), S['h2']))
+    _rows = [['用語(よみ)', '意味・表示区分・仕訳']]
+    for x in _xs:
+        _n = '<b>%s</b>%s<br/><font size="6.8" color="#64748b">%s</font>' % (_html.escape(x['name']), ' <font size="6.8" color="#1d4ed8">[3級]</font>' if x['v'] == 3 else '', _html.escape(x['yomi']))
+        _d = _html.escape(x['d'])
+        if x['k']:
+            _d += ' <font color="#64748b">【%s】</font>' % _html.escape(x['k'])
+        if x['j']:
+            _d += '<br/><font color="#1d4ed8">仕訳:%s</font>' % _html.escape(x['j'])
+        _rows.append([_n, _d])
+    story.append(table(_rows, [128, 371]))
+
 doc = SimpleDocTemplate('/home/user/簿記2級合格まとめノート.pdf', pagesize=A4,
                         leftMargin=48, rightMargin=48, topMargin=46, bottomMargin=40,
                         title='簿記2級 合格まとめノート', author='合格まとめノート')
